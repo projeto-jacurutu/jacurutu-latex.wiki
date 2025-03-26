@@ -1,0 +1,19 @@
+# Links e referências
+* Página do pacote: [https://ctan.org/pkg/copyrightbox](https://ctan.org/pkg/copyrightbox)
+* Manual do pacote: https://br.mirrors.cicku.me/ctan/macros/latex/contrib/copyrightbox/copyrightbox.pdf
+
+# Motivo da utilização:
+Para atender a padronização das figuras do manual de publicações da SIBI. A figura deve possuir duas informações. Um título (que é centralizada na parte superior) e uma Fonte, que indica se ela foi criada pelo autor, ou se foi extraída ou adaptada de outro trabalho/livro.
+
+# Utilização básica:
+
+`
+\begin{figure}[ht]
+    \centering
+    \caption{Processo iterativo usado no desenvolvimento}
+    \copyrightbox[b]
+  		{\includegraphics[width=0.4\linewidth]{figuras/metodologia.png}}
+        {Fonte: O autor (2025)}
+    \label{fig:metodologia}
+\end{figure}
+`
