@@ -10,8 +10,15 @@ Em todas as imagens do texto.
 
 # Utilização básica
 
+> [!NOTE]
+> o parâmetro ´[b]´ (bottom), utilizado no início do comando, indica que a legenda será colocada na parte inferior da figura.
+
+> [!CAUTION]
+> Se na figura, for utilizado o comando `\label`, ele deve ser declarado imediatamente antes do comando `\end{figure}`, de fechamento da figura. Colocar o label em outros lugares, pode atrapalhar na numeração das figuras, durante as referencias utilizadas no texto.
+
+
 ```
-\begin{figure}[ht]
+\begin{figure}
     \centering
     \caption{Processo iterativo usado no desenvolvimento}
     \copyrightbox[b]
