@@ -1,7 +1,7 @@
 Bem vindos a wiki do projeto template-dissertacao-ppgi-ufrj!
 
 # Pacotes utilizados
-## [copyrightbox][copyrightbox] 
+## [copyrightbox][PacoteCopyrightbox] 
 * Página do pacote: [https://ctan.org/pkg/copyrightbox](https://ctan.org/pkg/copyrightbox)
 * Manual do pacote: https://br.mirrors.cicku.me/ctan/macros/latex/contrib/copyrightbox/copyrightbox.pdf
 * Utilização do pacote no projeto: Para atender a padronização das figuras do manual de publicações da SIBI
