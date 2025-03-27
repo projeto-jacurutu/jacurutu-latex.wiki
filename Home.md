@@ -1,55 +1,42 @@
 Bem vindos a wiki do projeto template-dissertacao-ppgi-ufrj!
 
 # Pacotes utilizados
-* [[copyrightbox|pacote-copyrightbox]]: Adiciona as fontes das imagens
-* [[babel|pacote-babel]]:
-* [[geometry|pacote-geometry]]:
+
+Lista contendo informações de todos os pacotes utilizados no template, com seus motivos e detalhes da utilização no template
+
+## Pacotes básicos do LaTeX (utilizados na maioria dos textos)
+
+Pacotes de uso genérico, que são comumente utilizados por vários templates LaTeX
+
+* [[color|pacote-color]]: Define nomenclaturas de cores que podem ser utilizadas em diversos pacotes
+* [[microtype|pacote-microtype]]: Usado na melhoria de justificação (alinhamento) de texto
+* [[float|pacote-float]]: Necessario para posicionar as figuras e tabelas de forma flutuante
 * [[fontenc|pacote-fontenc]]:
 * [[inputenc|pacote-inputenc]]: Define o encode utilizado no documento
-* [opensans[|pacote-opensans]]: Pacote da fonte utilizada no texto
 * [[graphicx|pacote-graphicx]]: Permite adicionar figuras nos formato gif, jpeg, entre outros
 * [[svg|pacote-svg]]: Permite adicionar figuras no formato svg
-* [[|pacote-]]: 
-* [[|pacote-]]: 
-* [[|pacote-]]: 
-* [[|pacote-]]: 
-* [[|pacote-]]: 
-* [[|pacote-]]: 
-* [[|pacote-]]: 
-* [[|pacote-]]: 
-* [[|pacote-]]: 
-* [[|pacote-]]: 
+* [[opensans|pacote-opensans]]: Pacote da fonte utilizada no texto
+* [[lscape|pacote-lscape]]: Permite colocar um conteudo em formato paisagem (rotacionar)
+* [[adjustbox|pacote-adjustbox]]: 
+* [[url|pacote-url]]: Usado para formatar URLs no texto
+* [[enumitem|pacote-enumitem]]: Permite alterar a formatação das listas enumeradas 
+* [[booktabs|pacote-booktabs]]: Usado para personalizar elementos em tabelas, como \toprule e \midrule
+* [[arydshln|pacote-arydshln]]: Usado para personalizar elementos em tabelas, como \cdashline (linha pontinlhada)
+* [[amsmath|pacote-amsmath]]: Usado nas referencias de equações, através do comando \eqref
+* [[hypersetup|pacote-hypersetup]]: Criar links internos e externos do documento
+
+## Pacotes usados para atender a formatação ABNT do template
+
+Pacotes que foram utilizados para atender alguma norma do manual
+
+* [[babel|pacote-babel]]: Usado por diversos pacotes para tradução de termos
+* [[geometry|pacote-geometry]]: Usado para definir as margens do documento
+* [[copyrightbox|pacote-copyrightbox]]: Adiciona as fontes das imagens
+* [[quoting|pacote-quoting]]: Usado para recuar um bloco de texto
+* [[setspace|pacote-setspace]]: Usado para definir espaçaento no texto
+* [[tocloft|pacote-tocloft]]: Pacote para formatar sumário, lista de figuras e tabelas
+* [[fancyhdr|pacote-fancyhdr]]: Move a paginação para a parte superior direita
 
 
 
 
-\usepackage[T1]{fontenc}		% Selecao de codigos de fonte.
-\usepackage{lscape} % permite colocar um conteudo em formato paisagem (rotacionar)
-\usepackage{adjustbox}
-\usepackage{color}
-\usepackage{microtype} 			% para melhorias de justificação
-\usepackage[indentfirst=false]{quoting} % Usado para citação
-\usepackage{setspace} % define o espacamento entre linhas do texto e de partes especificas
-\usepackage{url} %Usado para formatar URLs no texto
-\usepackage{enumitem} % Permite alterar o formato das listas enumeradas 
-\usepackage{booktabs} % Usado para personalizar elementos em tabelas, como \toprule e \midrule
-\usepackage{arydshln} % Usado para personalizar elementos em tabelas, como \cdashline
-\usepackage{amsmath} % Usado nas referencias de equações, através do comando \eqref
-\usepackage{tocloft} % Pacote para formatar sumário, lista de figuras e tabelas
-\usepackage{float} % Necessario para posicionar as figuras e tabelas de forma flutuante
-
-
-%%%%% Configurações de links das referencias internas e externos - INICIO  %%%%%%%%%%%%%%%%%%%%%%%%
-\usepackage{hyperref} % Cria os links das referencias internas e para links externos tb
-\makeatletter
-\hypersetup{
-    pdftitle={\@title},
-    pdfpagemode=FullScreen,
-}
-\makeatother
-%%%%% Configurações de links das referencias internas e externos - FIM  %%%%%%%%%%%%%%%%%%%%%%%%
-
-
-
-%%%%% Redefinindo localização da paginação - INICIO %%%%%%%%%%%%%%%%%%%%%%%%
-\usepackage{fancyhdr} % Pacote utilizado para alterar a posicao da paginação
