@@ -10,7 +10,7 @@ Em todas as imagens do texto.
 
 # Utilização básica
 
-```
+```tex
 \begin{figure}
     \centering
     \caption{Processo iterativo usado no desenvolvimento}
