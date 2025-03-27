@@ -1,10 +1,12 @@
 Bem vindos a wiki do projeto template-dissertacao-ppgi-ufrj!
 
-# Pacotes utilizados
+# Recursos utilizados para atender as regras do Manual de Trabalhos Acadêmicos do SIBI
+
+## Pacotes
 
 Lista contendo informações de todos os pacotes utilizados no template, com seus motivos e detalhes da utilização no template
 
-## Pacotes básicos do LaTeX (utilizados na maioria dos textos)
+### Pacotes básicos do LaTeX (utilizados na maioria dos textos)
 
 Pacotes de uso genérico, que são comumente utilizados por vários templates LaTeX
 
@@ -25,7 +27,7 @@ Pacotes de uso genérico, que são comumente utilizados por vários templates La
 * [[amsmath|pacote-amsmath]]: Usado nas referencias de equações, através do comando \eqref
 * [[hypersetup|pacote-hypersetup]]: Criar links internos e externos do documento
 
-## Pacotes usados para atender a formatação ABNT do template
+### Pacotes usados para atender a formatação ABNT do template
 
 Pacotes que foram utilizados para atender alguma norma do manual
 
@@ -37,6 +39,8 @@ Pacotes que foram utilizados para atender alguma norma do manual
 * [[tocloft|pacote-tocloft]]: Pacote para formatar sumário, lista de figuras e tabelas
 * [[fancyhdr|pacote-fancyhdr]]: Move a paginação para a parte superior direita
 
+## Informação de fonte das Tabelas utilizadas no texto
 
+* [[Fontes das tabelas texto|tabelas-texto]]
 
 
