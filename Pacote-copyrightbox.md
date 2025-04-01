@@ -1,4 +1,4 @@
-# Links e referências
+# Informações importantes
 * Página do pacote: [https://ctan.org/pkg/copyrightbox](https://ctan.org/pkg/copyrightbox)
 * Manual do pacote: https://br.mirrors.cicku.me/ctan/macros/latex/contrib/copyrightbox/copyrightbox.pdf
 
