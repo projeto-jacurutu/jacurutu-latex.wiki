@@ -1,5 +1,5 @@
 # Links e referências
-* Página do pacote: [https://ctan.org/pkg/copyrightbox](https://ctan.org/pkg/copyrightbox)
+* Página do pacote: https://ctan.org/pkg/chngcntr
 * Manual do pacote: https://br.mirrors.cicku.me/ctan/macros/latex/contrib/chngcntr/chngcntr.pdf
 
 # Motivo da utilização
