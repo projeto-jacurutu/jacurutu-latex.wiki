@@ -12,7 +12,7 @@ O _document class_ **report** tem dois comportamentos que não são desejados co
 * Seção 3.2.1.2.6 - Lista de tabelas, do Manual (Edição 8), página 27
 
 # Onde foi utilizado no template
-A configuração foi feita no arquivo inicial de configurações: config/configuracao.tex e não precisa realizar configurações no texto.
+A configuração foi feita no arquivo inicial de configurações: [`config/configuracao.tex`](config/configuracao.tex) e não precisa realizar configurações no texto.
 
 # Utilização básica
 
