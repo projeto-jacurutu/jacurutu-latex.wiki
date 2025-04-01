@@ -34,6 +34,7 @@ Pacotes que foram utilizados para atender alguma norma do manual
 * [[babel|pacote-babel]]: Usado por diversos pacotes para tradução de termos
 * [[geometry|pacote-geometry]]: Usado para definir as margens do documento
 * [[copyrightbox|pacote-copyrightbox]]: Adiciona as fontes das imagens
+* [[chngcntr|pacote-chngcntr]]: Ajusta contagem das Figuras, Tabelas e Equações
 * [[quoting|pacote-quoting]]: Usado para recuar um bloco de texto
 * [[setspace|pacote-setspace]]: Usado para definir espaçaento no texto
 * [[tocloft|pacote-tocloft]]: Pacote para formatar sumário, lista de figuras e tabelas
