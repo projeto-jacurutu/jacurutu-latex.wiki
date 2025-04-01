@@ -6,7 +6,7 @@
 Para atender a padronização das figuras do manual de publicações da SIBI. A figura deve possuir duas informações. Um título (que é centralizada na parte superior) e uma Fonte, que indica se ela foi criada pelo autor, ou se foi extraída ou adaptada de outro trabalho/livro.
 
 # Seção atendida do manual
-* Seção 2.10 do Manual (Edição 8), página 19
+* Seção 2.10 - ILUSTRAÇÕES, do Manual (Edição 8), página 19
 
 # Onde foi utilizado no template
 Em todas as imagens do texto.
