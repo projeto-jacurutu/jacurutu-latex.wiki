@@ -1,0 +1,1 @@
+* [[copyrightbox|pacote-copyrightbox]]: Adiciona as fontes das imagens
