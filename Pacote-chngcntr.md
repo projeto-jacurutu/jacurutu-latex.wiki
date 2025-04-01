@@ -3,29 +3,27 @@
 * Manual do pacote: https://br.mirrors.cicku.me/ctan/macros/latex/contrib/chngcntr/chngcntr.pdf
 
 # Motivo da utilização
-Para atender a padronização das figuras do manual de publicações da SIBI. A figura deve possuir duas informações. Um título (que é centralizada na parte superior) e uma Fonte, que indica se ela foi criada pelo autor, ou se foi extraída ou adaptada de outro trabalho/livro.
+O _document class_ **report** tem dois comportamentos que não são desejados com relação a contagem das Figuras, Tabelas e Equações. Ele adiciona a informação de capítulo na contagem, e reinicia contagem para cada capítulo. Para atender as padronizações  de contagem das figuras e tabelas do manual de publicações da SIBI, a contagem precisa ser sequencial, não pode apresentar a informação do capítulo e não pode ser influenciada pela mudança do capítulo.
 
 # Seção atendida do manual
-* Seção 2.10 do Manual (Edição 8), página 19
+* Seção 2.10 - ILUSTRAÇÕES, do Manual (Edição 8), página 19
+* Seção 2.11 - TABELAS, QUADROS E FIGURAS, do Manual (Edição 8), página 20
+* Seção 3.2.1.2.5 - Lista de ilustrações, do Manual (Edição 8), página 27
+* Seção 3.2.1.2.6 - Lista de tabelas, do Manual (Edição 8), página 27
 
 # Onde foi utilizado no template
-Em todas as imagens do texto.
+A configuração foi feita no arquivo inicial de configurações: config/configuracao.tex e não precisa realizar configurações no texto.
 
 # Utilização básica
 
 ```tex
-\begin{figure}
-    \centering
-    \caption{Processo iterativo usado no desenvolvimento}
-    \copyrightbox[b]
-  	{\includegraphics[width=0.4\linewidth]{figuras/metodologia.png}}
-        {Fonte: O autor (2025)}
-    \label{fig:metodologia}
-\end{figure}
+\usepackage{chngcntr} % Permite modificar a numeração dos contadores
+
+% Comando remove a reinicialização da numeração de cada contador, para cada capítulo
+\counterwithout{equation}{chapter}
+\counterwithout{figure}{chapter}
+\counterwithout{table}{chapter}
 ```
 
 > [!NOTE]
-> o parâmetro ´[b]´ (bottom), utilizado no início do comando, indica que a legenda será colocada na parte inferior da figura.
-
-> [!CAUTION]
-> Se na figura, for utilizado o comando `\label`, ele deve ser declarado imediatamente antes do comando `\end{figure}`, de fechamento da figura. Colocar o label em outros lugares, pode atrapalhar na numeração das figuras, durante as referencias utilizadas no texto.
+> Uma vez configurado, não é necessário realizar ajustes no texto. Essa ajuste já virá configurado por padrão
