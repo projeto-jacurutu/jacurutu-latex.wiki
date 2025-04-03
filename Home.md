@@ -2,6 +2,11 @@ Bem vindos a wiki do projeto template-dissertacao-ppgi-ufrj!
 
 # Recursos utilizados para atender as regras do Manual de Trabalhos Acadêmicos do SIBI
 
+## Materiais de referência da SIBI
+
+* Link da pagina da SIBI: https://www.sibi.ufrj.br/index.php/inicio/700-atualizacao-do-manual-de-trabalhos-academicos-da-ufrj
+* Link do manual: https://drive.google.com/file/d/1IfNy51_qMf8cXEabOlm1U6zMXcH10FWL/view?usp=sharing
+
 ## Pacotes
 
 Lista contendo informações de todos os pacotes utilizados no template, com seus motivos e detalhes da utilização no template
