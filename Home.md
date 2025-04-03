@@ -49,6 +49,6 @@ Pacotes que foram utilizados para atender alguma norma do manual
 
 ## Informação de fonte das Tabelas utilizadas no texto
 
-* [[Fontes das tabelas texto|tabelas-texto]]
+* [[Informação das Fontes nas tabelas texto|tabelas-texto]]
 
 
