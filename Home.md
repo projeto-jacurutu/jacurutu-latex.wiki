@@ -8,11 +8,17 @@ Bem vindos a wiki do projeto template-dissertacao-ppgi-ufrj!
 * Link da página do manual: https://www.sibi.ufrj.br/index.php/inicio/700-atualizacao-do-manual-de-trabalhos-academicos-da-ufrj
 * Link do manual: https://drive.google.com/file/d/1IfNy51_qMf8cXEabOlm1U6zMXcH10FWL/view?usp=sharing
 
-## Pacotes
+## Formatações
+
+### Formatações utilizando comandos nativos
+
+* [[Informação das Fontes nas tabelas texto|tabelas-texto]]
+
+### Formatações feitas com pacotes
 
 Lista contendo informações de todos os pacotes utilizados no template, com seus motivos e detalhes da utilização no template
 
-### Pacotes básicos do LaTeX (utilizados na maioria dos textos)
+#### Pacotes básicos do LaTeX (utilizados na maioria dos textos)
 
 Pacotes de uso genérico, que são comumente utilizados por vários templates LaTeX
 
@@ -33,7 +39,7 @@ Pacotes de uso genérico, que são comumente utilizados por vários templates La
 * [[amsmath|pacote-amsmath]]: Usado nas referencias de equações, através do comando \eqref
 * [[hypersetup|pacote-hypersetup]]: Criar links internos e externos do documento
 
-### Pacotes usados para atender a formatação ABNT do template
+#### Pacotes usados para atender a formatação ABNT do template
 
 Pacotes que foram utilizados para atender alguma norma do manual
 
@@ -45,10 +51,3 @@ Pacotes que foram utilizados para atender alguma norma do manual
 * [[quoting|pacote-quoting]]: Usado para recuar um bloco de texto
 * [[setspace|pacote-setspace]]: Usado para definir espaçaento no texto
 * [[tocloft|pacote-tocloft]]: Pacote para formatar sumário, lista de figuras e tabelas
-
-
-## Informação de fonte das Tabelas utilizadas no texto
-
-* [[Informação das Fontes nas tabelas texto|tabelas-texto]]
-
-
