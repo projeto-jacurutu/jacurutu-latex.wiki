@@ -6,10 +6,10 @@
 > Uma vez configurado, não é necessário realizar ajustes no texto. Essa ajuste já virá configurado por padrão
 
 # Motivo da utilização
-O _document class_ **report** não possui as margens solicitadas pelo manual da padrões de trabalhos acadêmicos da SIBI da UFRJ. Esse pacote permite com facilidade a adequação para esse padrão.
+Formatar as margens do documento, no tamanho definido no manual do SIBI.
 
 # Seção atendida do manual
-* Seção 2.10 - ILUSTRAÇÕES, do Manual (Edição 8), página 19
+* Seção 2.3 - MARGEM, do Manual (Edição 8), página 13
 
 # Onde foi utilizado no template
 A configuração foi feita no arquivo inicial de configurações: [`config/configuracao.tex`](../blob/master/config/configuracoes.tex) e não precisa realizar configurações extras no texto.
