@@ -38,13 +38,14 @@ Pacotes de uso genérico, que são comumente utilizados por vários templates La
 Pacotes que foram utilizados para atender alguma norma do manual
 
 * [[babel|pacote-babel]]: Usado por diversos pacotes para tradução de termos
-* [[geometry|pacote-geometry]]: Usado para definir as margens do documento
-* [[copyrightbox|pacote-copyrightbox]]: Adiciona as fontes das imagens
 * [[chngcntr|pacote-chngcntr]]: Ajusta contagem das Figuras, Tabelas e Equações
+* [[copyrightbox|pacote-copyrightbox]]: Adiciona as fontes das imagens
+* [[fancyhdr|pacote-fancyhdr]]: Move a paginação para a parte superior direita
+* [[geometry|pacote-geometry]]: Usado para definir as margens do documento
 * [[quoting|pacote-quoting]]: Usado para recuar um bloco de texto
 * [[setspace|pacote-setspace]]: Usado para definir espaçaento no texto
 * [[tocloft|pacote-tocloft]]: Pacote para formatar sumário, lista de figuras e tabelas
-* [[fancyhdr|pacote-fancyhdr]]: Move a paginação para a parte superior direita
+
 
 ## Informação de fonte das Tabelas utilizadas no texto
 
