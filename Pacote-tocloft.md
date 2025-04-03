@@ -6,7 +6,7 @@
 > Uma vez configurado, não é necessário realizar ajustes no texto. Essa ajuste já virá configurado por padrão
 
 # Motivo da utilização
-O _document class_ **report** não possui as margens solicitadas pelo manual da padrões de trabalhos acadêmicos da SIBI da UFRJ. Esse pacote permite com facilidade a adequação para esse padrão.
+O objetivo do uso desse pacote é permitir realizar ajustes relacionado com a formatação do sumário, saída do comando `\tableofcontents`.
 
 # Seção atendida do manual
 * Seção 2.10 - ILUSTRAÇÕES, do Manual (Edição 8), página 19
@@ -17,8 +17,5 @@ A configuração foi feita no arquivo inicial de configurações: [`config/confi
 # Utilização básica
 
 ```tex
-\usepackage[top=3cm,
-            bottom=2cm,
-            left=3cm,
-            right=2cm]{geometry}
+\usepackage{tocloft}
 ```
