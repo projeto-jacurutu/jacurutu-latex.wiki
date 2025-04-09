@@ -51,4 +51,4 @@ Pacotes que foram utilizados para atender alguma norma do manual
 * [[geometry|pacote-geometry]]: Usado para definir as margens do documento
 * [[quoting|pacote-quoting]]: Usado para recuar um bloco de texto
 * [[setspace|pacote-setspace]]: Usado para definir espaçaento no texto
-* [[tocloft|pacote-tocloft]]: Pacote para formatar sumário, lista de figuras e tabelas
+* [[titletoc|pacote-titletoc]]: Pacote para formatar sumário, lista de figuras e tabelas
