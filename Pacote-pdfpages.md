@@ -6,7 +6,7 @@
 > Já vem configurado por padrão, não é necessário realizar ajustes no texto.
 
 # Motivo da utilização
-O site da SIBI que cria a ficha catalográfica, já gera essa informação em formato PDF. A maneira mais simples para adicionar esse documento ao trabalho. é apenas incluir esse PDF criado pelo site da SIBI no documento que está sendo criado. O pacote pdfpages permite esse tipo de inclusão, onde é possível adicionar uma página PDF inteira no seu texto.
+O site da SIBI que cria a ficha catalográfica, já gera essa informação em formato PDF. A maneira mais simples para adicionar esse documento ao trabalho é apenas incluir esse PDF criado pelo site da SIBI no documento que está sendo criado. O pacote pdfpages permite esse tipo de inclusão, onde é possível adicionar uma página PDF inteira no seu texto.
 
 Caso seja necessário incluir um pdf, mas em um contexto de uma imagem, como um gráfico por exemplo, o pacote graphicx já resolve esse problema.
 
