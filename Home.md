@@ -52,5 +52,5 @@ Pacotes que foram utilizados para atender alguma norma do manual
 * [[geometry|pacote-geometry]]: Usado para definir as margens do documento
 * [[pdfpages|pacote-pdfpages]]: Usado para incluir paginas pdf no documento (ficha catalográfica)
 * [[quoting|pacote-quoting]]: Usado para recuar um bloco de texto
-* [[setspace|pacote-setspace]]: Usado para definir espaçaento no texto
+* [[setspace|pacote-setspace]]: Usado para definir espaçamento no texto
 * [[titletoc|pacote-titletoc]]: Pacote para formatar sumário, lista de figuras e tabelas
