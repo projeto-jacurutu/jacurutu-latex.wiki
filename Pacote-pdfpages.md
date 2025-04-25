@@ -18,7 +18,7 @@ Esse recurso também poderá ser utilizado durante outros momentos no texto (a d
 # Onde foi utilizado no template
 A configuração foi feita no arquivo inicial de configurações: [`config/configuracao.tex`](../blob/master/config/configuracoes.tex) e não precisa realizar configurações no texto.
 
-Para adicionaa sua ficha catalográfica, basta substituir a existente na pasta metadados: [`metadados/ficha_catalografica.pdf`](../blob/master/metadado/ficha_catalografica.pdf)
+Para adicionaa sua ficha catalográfica, basta substituir a existente na pasta metadados: [`metadados/ficha_catalografica.pdf`](../blob/master/metadados/ficha_catalografica.pdf)
 
 # Utilização básica
 
