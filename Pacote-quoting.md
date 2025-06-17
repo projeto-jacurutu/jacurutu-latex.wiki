@@ -5,7 +5,7 @@
 > Esse recurso já vem configurado e com isso não é necessário realizar configurações no texto de quem utiliza o template, a não ser que queira utilizar esse tipo de recurso em outro ponto do seu próprio texto.
 
 # Motivo da utilização
-Para atender a formatação de textos recuados em formato de bloco.
+Para atender a formatação de textos recuados em estilo de bloco.
 
 # Seção atendida do manual
 
