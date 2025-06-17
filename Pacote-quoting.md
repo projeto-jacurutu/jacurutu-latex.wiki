@@ -6,7 +6,11 @@
 Para atender a formatação de textos recuados em formato de bloco.
 
 # Seção atendida do manual
-* Seção 2.10 - ILUSTRAÇÕES, do Manual (Edição 8), página 19
+
+* Seção 3.2.1.1.1 - Folha de rosto, do Manual (Edição 8), 23
+* Seção 3.2.1.1.2 - Folha de aprovação, do Manual (Edição 8), 24
+* Seção 3.2.1.2.2 - Dedicatória, do Manual (Edição 8), página 26
+* Seção 3.2.1.2.4 - Epígrafe, do Manual (Edição 8), 27
 
 # Onde foi utilizado no template
 No template foram utilizados basicamente em elementos pré-textuais: 
