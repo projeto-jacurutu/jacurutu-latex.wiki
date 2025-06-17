@@ -1,6 +1,8 @@
 # Informações importantes
 * Página do pacote: [https://ctan.org/pkg/quoting](https://ctan.org/pkg/quoting)
 * Manual do pacote: https://br.mirrors.cicku.me/ctan/macros/latex/contrib/quoting/quoting.pdf
+> [!NOTE]
+> Esse recurso já vem configurado e com isso não é necessário realizar configurações no texto de quem utiliza o template, a não ser que queira utilizar esse tipo de recurso em outro ponto do seu próprio texto.
 
 # Motivo da utilização
 Para atender a formatação de textos recuados em formato de bloco.
@@ -28,6 +30,3 @@ No template foram utilizados basicamente em elementos pré-textuais:
     Dedico esse trabalho ao meus pais, por todo amor, dedicação e compreensão. Amo vocês.
 \end{quoting}
 ```
-
-> [!NOTE]
-> Esse recurso já vem configurado e com isso não é necessário realizar configurações no texto de quem utiliza o template, a não ser que queira utilizar esse tipo de recurso em outro ponto do seu próprio texto.
