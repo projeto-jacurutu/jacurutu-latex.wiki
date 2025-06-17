@@ -19,7 +19,7 @@ No template foram utilizados basicamente em elementos pré-textuais:
 # Utilização básica
 
 ```tex
-#Exemplo de utilização na dedicatória
+%Exemplo de utilização na dedicatória
 \begin{quoting}[leftmargin=6.5cm, rightmargin=1cm]
     Dedico esse trabalho ao meus pais, por todo amor, dedicação e compreensão. Amo vocês.
 \end{quoting}
