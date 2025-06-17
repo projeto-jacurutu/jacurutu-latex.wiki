@@ -9,19 +9,19 @@ Para atender a formatação de textos recuados em formato de bloco.
 * Seção 2.10 - ILUSTRAÇÕES, do Manual (Edição 8), página 19
 
 # Onde foi utilizado no template
-No Epígrafe, na folha de rosto e na folha de aprovação.
+Notemplate foram utilizados basicamente em elementos pré-textuais:
+* [`1-pre-textuais/dedicatoria.tex`](../blob/master/1-pre-textuais/dedicatoria.tex); 
+* [`1-pre-textuais/epigrafe.tex`](../blob/master/1-pre-textuais/epigrafe.tex); 
+* [`1-pre-textuais/folha_aprovacao.tex`](../blob/master/1-pre-textuais/folha_aprovacao.tex); 
+* [`1-pre-textuais/folha_rosto.tex`](../blob/master/1-pre-textuais/folha_rosto.tex);
 
 # Utilização básica
 
 ```tex
-\begin{figure}
-    \centering
-    \caption{Processo iterativo usado no desenvolvimento}
-    \copyrightbox[b]
-  	{\includegraphics[width=0.4\linewidth]{figuras/metodologia.png}}
-        {Fonte: O autor (2025)}
-    \label{fig:metodologia}
-\end{figure}
+#Exemplo de utilização na dedicatória
+\begin{quoting}[leftmargin=6.5cm, rightmargin=1cm]
+    Dedico esse trabalho ao meus pais, por todo amor, dedicação e compreensão. Amo vocês.
+\end{quoting}
 ```
 
 > [!NOTE]
