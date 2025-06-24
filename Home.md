@@ -54,3 +54,5 @@ Pacotes que foram utilizados para atender alguma norma do manual
 * [[quoting|pacote-quoting]]: Usado para recuar um bloco de texto
 * [[setspace|pacote-setspace]]: Usado para definir espaçamento no texto
 * [[titletoc|pacote-titletoc]]: Pacote para formatar sumário, lista de figuras e tabelas
+* [[titletoc|pacote-titlesec]]: Pacote para formatar os títulos e seções no texto
+* [[citation-style-language|pacote-csl]]: Pacote para formatar as citações e referência bibliográficas no estilo IBICT
