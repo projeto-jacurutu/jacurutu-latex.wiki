@@ -13,10 +13,11 @@ Essa configuração deve ser feita diretamente em cada tabela criada pelo usuár
 
 # Utilização básica
 
-```tex
-A Tabela \ref{tab:tabelaexemplo1}, apresenta as informações \lipsum[9]
 
-Foram descartadas as observações que possuíam valores nulos, e os atributos que não não eram do tipo numérico.  
+> [!NOTE]
+> No exemplo que segue, temos uma tabela com 5 colunas, e como última linha através do comando *\multicolumn*, com os parâmetros {5}{1}, que significam respectivamente a mesclagem de 5 colunas em apenas 1 linha.
+
+```tex
 \begin{table}[H]
 \caption{Exemplo de tabela de uso genérico}
 \begin{center}
