@@ -13,7 +13,7 @@ Bem vindos a wiki do projeto template-dissertacao-ppgi-ufrj!
 
 ### Formatações utilizando comandos nativos
 
-* [[Informação das Fontes nas tabelas texto|tabelas-texto]]
+* [[Informação das Fontes nas tabelas|fontes-tabelas]]
 * [[Configurações dos níveis do sumário|Níveis-sumario]]
 
 ### Formatações feitas com pacotes
