@@ -9,7 +9,7 @@ Para atender a padronização das figuras do manual de publicações da SIBI. A 
 * Seção 2.10 - ILUSTRAÇÕES, do Manual (Edição 8), página 19
 
 # Onde foi utilizado no template
-Em todas as imagens do texto.
+Em todas as imagens do texto, e um exemplo pode ser visto em [`2-textos/introducao.tex`](../blob/master/2-textos/introducao.tex)
 
 # Utilização básica
 
