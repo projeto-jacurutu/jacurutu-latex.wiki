@@ -6,8 +6,7 @@
 A informação da fonte da tabela deve atende ao padrão estabelecido no manual do SIBI. A informação da Fonte da tabela, indica se ela foi criada pelo autor, ou se foi extraída ou adaptada de outro trabalho.
 
 # Seção atendida do manual
-* Seção 3.2.1.1.5 - Sumário, do Manual (Edição 8), página 25
-* Exemplo do próprio Manual (Edição 8), página 7
+* Seção 3.2.1.1.5 - TABELAS, QUADROS E FIGURAS, do Manual (Edição 8), página 20
 
 # Onde foi utilizado no template
 Essa configuração deve ser feita diretamente em cada tabela criada pelo usuário. Um exemplo de utilização pode ser vista em: 
