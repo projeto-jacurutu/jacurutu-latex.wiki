@@ -17,6 +17,9 @@ Essa configuração deve ser feita diretamente em cada tabela criada pelo usuár
 > [!NOTE]
 > No exemplo que segue, temos uma tabela com 5 colunas, e como última linha através do comando *\multicolumn*, com os parâmetros {5}{1}, que significam respectivamente a mesclagem de 5 colunas em apenas 1 linha.
 
+> [!CAUTION]
+> Se na tabela, for utilizado o comando `\label`, ele deve ser declarado imediatamente antes do comando `\end{tabelar}`, de fechamento da tabela. Colocar o label em outros lugares, pode atrapalhar na numeração das tabelas, durante as referencias utilizas.
+
 ```tex
 \begin{table}[H]
 \caption{Exemplo de tabela de uso genérico}
