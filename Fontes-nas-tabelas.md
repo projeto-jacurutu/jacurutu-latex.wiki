@@ -1,9 +1,9 @@
 # Informações importantes
 > [!NOTE]
-> Não foi utilizado pacotes extras para adequar o formato do template à essa regra do manual. 
+> Não foi utilizado pacotes extras para adequar o formato do template à essa regra do manual. A estratégia utilizada foi adicionar mais uma linha para a tabela, e mesclar todas as células, para obter a informação da Fonte da Tabela, alinhada a esquerda com a própria tabela.
 
 # Motivo da utilização
-Configura os níveis 4 e 5 para serem apresentados na tableofcontents, tanto os nomes quantos os números
+A informação da fonte da tabela deve atende ao padrão estabelecido no manual do SIBI.
 
 # Seção atendida do manual
 * Seção 3.2.1.1.5 - Sumário, do Manual (Edição 8), página 25
