@@ -2,6 +2,9 @@
 > [!NOTE]
 > Não foi utilizado pacotes extras para adequar o formato do template à essa regra do manual. A estratégia utilizada foi adicionar mais uma linha para a tabela, e mesclar todas as células, para obter a informação da Fonte da Tabela, alinhada a esquerda com a própria tabela.
 
+> [!NOTE]
+> Apesar de não ser uma determinação expressa no manual do SIBI, foi uma solicitação da equipe da biblioteca do NCE. 
+
 # Motivo da utilização
 A informação da fonte da tabela deve atende ao padrão estabelecido no manual do SIBI. A informação da Fonte da tabela, indica se ela foi criada pelo autor, ou se foi extraída ou adaptada de outro trabalho.
 
@@ -9,7 +12,7 @@ A informação da fonte da tabela deve atende ao padrão estabelecido no manual 
 * Seção 3.2.1.1.5 - TABELAS, QUADROS E FIGURAS, do Manual (Edição 8), página 20
 
 # Onde foi utilizado no template
-Essa configuração deve ser feita diretamente em cada tabela criada pelo usuário. Um exemplo de utilização pode ser vista em: 
+Essa configuração deve ser feita diretamente em cada tabela criada pelo usuário. Um exemplos de sua utilização podem ser vista em [`2-textos/experimentos.tex`](../blob/master/2-textos/experimentos.tex) e em [`2-textos/resultados.tex`](../blob/master/2-textos/resultados.tex) 
 
 # Utilização básica
 
