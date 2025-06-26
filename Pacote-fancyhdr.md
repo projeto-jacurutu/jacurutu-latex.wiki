@@ -1,5 +1,5 @@
 # Informações importantes
-Pacote tem por objetivo alterar configurações de cabeçalho (headers) e Rpdapé (footer) dos documentos.
+Pacote tem por objetivo alterar configurações de cabeçalho (headers) e ropdapé (footer) dos documentos.
 
 * Página do pacote: https://ctan.org/pkg/fancyhdr
 * Manual do pacote: http://mirrors.ctan.org/macros/latex/contrib/fancyhdr/fancyhdr.pdf
