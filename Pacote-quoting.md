@@ -1,4 +1,6 @@
 # Informações importantes
+Pacote utilizado para criar blocos de textos recuados.
+
 * Página do pacote: [https://ctan.org/pkg/quoting](https://ctan.org/pkg/quoting)
 * Manual do pacote: https://br.mirrors.cicku.me/ctan/macros/latex/contrib/quoting/quoting.pdf
 > [!NOTE]
