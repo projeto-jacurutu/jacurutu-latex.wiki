@@ -6,6 +6,9 @@ Pacote tem por objetivo alterar a formatação do sumário do documento.
 > [!NOTE]
 > Uma vez configurado, não é necessário realizar ajustes no texto. Essa ajuste já virá configurado por padrão
 
+> [!IMPORTANT]
+> Foi feita uma alteração sobre a formatação dos níveis 4 e 5 do sumário, a pedido da equipe de biblioteca do NCE, e com isso ficou um popuco diferente na estabelecida no manual. A solicitação foi para tratar a partir do nível 4, como um texto simples sem negritou e nem itálico
+
 # Motivo da utilização
 O objetivo do uso desse pacote é permitir realizar ajustes relacionado com a formatação do sumário, saída do comando `\tableofcontents`.
 
@@ -19,5 +22,23 @@ A configuração foi feita no arquivo inicial de configurações: [`config/confi
 # Utilização básica
 
 ```tex
-\usepackage{tocloft}
+\usepackage{titletoc} % Pacote para formatar sumário, lista de figuras e tabelas
+
+%a configuração só funciona se for antes do documentclass
+
+%Lista de Tabelas
+\titlecontents{figure}[0pt]
+{}
+{\figurename\ \thecontentslabel\ - }
+{}
+{\titlerule*[0.4pc]{.}\contentspage}
+[\addvspace{5pt}]
+
+%Lista de Tabelas
+\titlecontents{table}[0pt]
+{}
+{\tablename\ \thecontentslabel\ - }
+{ }
+{\titlerule*[0.4pc]{.}\contentspage}
+[\addvspace{5pt}]
 ```
