@@ -11,7 +11,7 @@ Bem vindos a wiki do projeto template-dissertacao-ppgi-ufrj!
 
 ## Estrutura das pastas desse template
 
-## Como utilizar
+## Como utilizar esse modelo
 ### Diretamente em um Sistema Operacional Linux
 #### Requisitos necessários
 #### Ambiente testado
