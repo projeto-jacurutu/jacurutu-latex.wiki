@@ -1,4 +1,6 @@
 # Informações importantes
+Pacote utilizada para definir as margens do documento.
+
 * Página do pacote: https://ctan.org/pkg/geometry
 * Manual do pacote: http://mirrors.ctan.org/macros/latex/contrib/geometry/geometry.pdf
 
