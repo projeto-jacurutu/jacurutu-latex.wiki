@@ -17,17 +17,15 @@ O objetivo do uso desse pacote é permitir realizar ajustes relacionado com a fo
 * Exemplo do próprio Manual (Edição 8), página 7
 
 # Onde foi utilizado no template
-A configuração foi feita no arquivo inicial de configurações: [`config/configuracao.tex`](../blob/master/config/configuracoes.tex) e não precisa realizar configurações extras no texto.
+A configuração foi feita no arquivo inicial de configurações: [`config/configuracao.tex`](../blob/master/config/configuracoes.tex) e no próprio arquivo [`1-pre-textuais/sumario.tex`](../blob/master/1-pre-textuais/sumario) e não precisa realizar configurações extras no texto.
 
 # Utilização básica
 
-Declaração do pacote
+Declaração do pacote e configuração das listas de Figuras e de Tabelas em [`config/configuracao.tex`](../blob/master/config/configuracoes.tex)
+
 ```tex
 \usepackage{titletoc} % Pacote para formatar sumário, lista de figuras e tabelas
-```
 
-Configuração da lista de figuras e de tabelas
-```tex
 %a configuração só funciona se for antes do documentclass
 
 %Lista de Figuras
@@ -45,4 +43,40 @@ Configuração da lista de figuras e de tabelas
 { }
 {\titlerule*[0.4pc]{.}\contentspage}
 [\addvspace{5pt}]
+```
+
+Configuração do sumário foi feita no próprio arquivo do sumário, em  [`1-pre-textuais/sumario.tex`](../blob/master/1-pre-textuais/sumario)
+
+```tex
+% titletoc - Configuração da formatação dos títulos (em seus vários níveis) no sumário. 
+% A formatação desses mesmos títulos dentro do texto, precisa ser feito antes do begin{document} e ficou no arquivo: config/configuracoes.tex
+\titlecontents{chapter}[12pt]
+  {\normalfont\normalsize\bfseries}
+  {\contentslabel{12pt}\uppercase} % removido \MakeUppercase
+  {}
+  {\titlerule*[0.4pc]{.}\contentspage} % aqui sim!
+
+\titlecontents{section}[20pt]
+  {\normalfont\normalsize}
+  {\contentslabel{20pt}\uppercase}
+  {}
+  {\titlerule*[0.4pc]{.}\contentspage}
+
+\titlecontents{subsection}[32pt]
+  {\normalfont\normalsize\bfseries}
+  {\contentslabel{32pt}}
+  {}
+  {\titlerule*[0.4pc]{.}\contentspage}
+
+\titlecontents{subsubsection}[38pt]
+  {\normalfont\normalsize}
+  {\contentslabel{38pt}}
+  {}
+  {\titlerule*[0.4pc]{.}\contentspage}
+
+\titlecontents{paragraph}[46pt]
+  {\normalfont\normalsize}
+  {\contentslabel{46pt}}
+  {}
+  {\titlerule*[0.4pc]{.}\contentspage}
 ```
