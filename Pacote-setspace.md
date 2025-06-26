@@ -1,4 +1,6 @@
 # Informações importantes
+* Página do pacote: https://ctan.org/pkg/setspace
+* Manual do pacote: http://mirrors.ctan.org/macros/latex/contrib/setspace/setspace-doc.pdf
 > [!NOTE]
 > Uma vez configurado, não é necessário realizar ajustes no texto. Essa ajuste já virá configurado por padrão
 
