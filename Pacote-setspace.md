@@ -23,6 +23,6 @@ Definindo o espaçamento padrão para todo o texto, em [`config/configuracao.tex
 Ou em uma parte do texto, delimitando o início e o final do trecho
 ```tex
 \begin{spacing}{1}
-Conteúdo do texto que utilizará o espaçamento definido no parâmetro do comando: \begin{spacing}****{1}****
+Conteúdo do texto que utilizará o espaçamento definido no parâmetro do comando: \begin{spacing}**{1}**
 \end{spacing}
 ```
