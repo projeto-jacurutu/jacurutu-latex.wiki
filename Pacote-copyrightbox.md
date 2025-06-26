@@ -15,6 +15,19 @@ Em todas as imagens do texto, e exemplos podes ser vistos em [`2-textos/introduc
 
 # Utilização básica
 
+Declaração do pacote e configuração inicial, para ajustar o formato dos textos das fontes 
+
+```tex
+\usepackage{copyrightbox} % Necessario para adicionar origem das imagem e das tabelas
+\makeatletter
+\renewcommand{\CRB@setcopyrightfont}{%
+\color{black}
+}
+\makeatother
+```
+
+Exemplo de utilização
+
 ```tex
 \begin{figure}
     \centering
