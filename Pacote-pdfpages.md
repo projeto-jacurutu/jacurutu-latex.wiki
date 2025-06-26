@@ -1,4 +1,6 @@
 # Informações importantes
+Pacote utilizado para incluir pdfs no texto.
+
 * Página do pacote: https://ctan.org/pkg/pdfpages
 * Manual do pacote: http://mirrors.ctan.org/macros/latex/contrib/pdfpages/pdfpages.pdf
 
@@ -10,7 +12,7 @@ O site da SIBI que cria a ficha catalográfica, já gera essa informação em fo
 
 Caso seja necessário incluir um pdf, mas em um contexto de uma imagem, como um gráfico por exemplo, o pacote graphicx já resolve esse problema.
 
-Esse recurso também poderá ser utilizado durante outros momentos no texto (a depender da necessidade de cada um). Um exemplo seria durante a inclusão de documentos na parte pós textual, como anexos. 
+Esse recurso também poderá ser utilizado durante outros momentos no texto (a depender da necessidade de cada um). Um exemplo seria durante a inclusão de documentos na parte pós textual, como anexos e apêndices. 
 
 # Seção atendida do manual
 * Anexo C - Ficha Catalográfica, do Manual (Edição 8), página 117
