@@ -1,4 +1,5 @@
 # Informações importantes
+Pacote tem por objetivo alterar a formatação do sumário do documento.
 * Página do pacote: https://ctan.org/pkg/tocloft
 * Manual do pacote: http://mirrors.ctan.org/macros/latex/contrib/tocloft/tocloft.pdf
 
