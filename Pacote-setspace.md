@@ -1,4 +1,5 @@
 # Informações importantes
+Pacote utilizado para definir os espaçamento entre linhas no documento.
 * Página do pacote: https://ctan.org/pkg/setspace
 * Manual do pacote: http://mirrors.ctan.org/macros/latex/contrib/setspace/setspace-doc.pdf
 > [!NOTE]
