@@ -15,7 +15,7 @@ Bem vindos a wiki do projeto template-dissertacao-ppgi-ufrj!
 
 * [[Informação das Fontes nas tabelas|Fontes-nas-tabelas]]
 * [[Configurações dos níveis do sumário|Níveis-sumario]]
-* [[Removendo a capa e a ficha catalográfica da contagem do sumário|Contagem-do-sumario]]
+* [[Removendo a capa e a ficha catalográfica da contagem do sumário|Contagem-do-sumário]]
 
 ### Formatações feitas com pacotes
 
