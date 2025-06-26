@@ -1,5 +1,5 @@
 # Informações importantes
-Pacote tem por objetivo alterar a formatação do sumário do documento.
+Pacote tem por objetivo alterar a formatação do sumário, lista de figuras e lista de tabelas do documento.
 * Página do pacote: https://ctan.org/pkg/tocloft
 * Manual do pacote: http://mirrors.ctan.org/macros/latex/contrib/tocloft/tocloft.pdf
 
@@ -21,12 +21,16 @@ A configuração foi feita no arquivo inicial de configurações: [`config/confi
 
 # Utilização básica
 
+Declaração do pacote
 ```tex
 \usepackage{titletoc} % Pacote para formatar sumário, lista de figuras e tabelas
+```
 
+Configuração da lista de figuras e de tabelas
+```tex
 %a configuração só funciona se for antes do documentclass
 
-%Lista de Tabelas
+%Lista de Figuras
 \titlecontents{figure}[0pt]
 {}
 {\figurename\ \thecontentslabel\ - }
