@@ -9,6 +9,18 @@ Bem vindos a wiki do projeto template-dissertacao-ppgi-ufrj!
 * Link do manual: https://drive.google.com/file/d/1IfNy51_qMf8cXEabOlm1U6zMXcH10FWL/view?usp=sharing
 * Link da página de criação da ficha catalográfica: https://fichacatalografica.sibi.ufrj.br/
 
+## Estrutura das pastas desse template
+
+## Como utilizar
+### Diretamente em um Sistema Operacional Linux
+#### Requisitos necessários
+#### Ambiente testado
+
+### No Overleaf
+#### Configuração necessária
+#### Modelo disponível no Overleaf
+
+
 ## Formatações
 
 ### Formatações utilizando comandos nativos
