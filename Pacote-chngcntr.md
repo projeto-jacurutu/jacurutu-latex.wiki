@@ -1,5 +1,5 @@
 # Informações importantes
-Pacote tem por objetivo alterar configurações de cabeçalho (headers) e Rpdapé (footer) dos documentos.
+Pacote tem por objetivo alterar o comportamento dos contadores de elementos do documento, como a lista de figuras e de tabelas e euqções dos documentos.
 
 * Página do pacote: https://ctan.org/pkg/chngcntr
 * Manual do pacote: https://br.mirrors.cicku.me/ctan/macros/latex/contrib/chngcntr/chngcntr.pdf
