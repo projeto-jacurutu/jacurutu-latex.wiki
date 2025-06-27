@@ -7,7 +7,7 @@ Pacote tem por objetivo alterar a formatação dos títulos dos capítulos, seç
 > Uma vez configurado, não é necessário realizar ajustes no texto. Essa ajuste já virá configurado por padrão
 
 > [!NOTE]
-> Deve seguir a mesma formatação utilizada no sumário
+> Os títulos dos diversos níveis do documento devem seguir a mesma formatação utilizada no sumário
 
 > [!IMPORTANT]
 > Foi feita uma alteração sobre a formatação dos níveis 4 e 5, para ficar da mesma forma que o sumário, a pedido da equipe de biblioteca do NCE, e com isso ficou um pouco diferente na estabelecida no manual. A solicitação foi para tratar a partir do nível 4, como um texto simples sem negrito e nem itálico
