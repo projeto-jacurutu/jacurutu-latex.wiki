@@ -1,13 +1,13 @@
 # Informações importantes
 Pacote tem por objetivo alterar a formatação do sumário, lista de figuras e lista de tabelas do documento.
-* Página do pacote: https://ctan.org/pkg/tocloft
-* Manual do pacote: http://mirrors.ctan.org/macros/latex/contrib/tocloft/tocloft.pdf
+* Página do pacote: https://ctan.org/pkg/titletoc
+* Manual do pacote: http://mirrors.ctan.org/macros/latex/contrib/titlesec/titlesec.pdf
 
 > [!NOTE]
 > Uma vez configurado, não é necessário realizar ajustes no texto. Essa ajuste já virá configurado por padrão
 
 > [!IMPORTANT]
-> Foi feita uma alteração sobre a formatação dos níveis 4 e 5 do sumário, a pedido da equipe de biblioteca do NCE, e com isso ficou um popuco diferente na estabelecida no manual. A solicitação foi para tratar a partir do nível 4, como um texto simples sem negritou e nem itálico
+> Foi feita uma alteração sobre a formatação dos níveis 4 e 5 do sumário, a pedido da equipe de biblioteca do NCE, e com isso ficou um pouco diferente na estabelecida no manual. A solicitação foi para tratar a partir do nível 4, como um texto simples sem negritou e nem itálico
 
 # Motivo da utilização
 O objetivo do uso desse pacote é permitir realizar ajustes relacionado com a formatação do sumário, saída do comando `\tableofcontents`.
