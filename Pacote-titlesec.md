@@ -1,16 +1,14 @@
 # Informações importantes
-Pacote tem por objetivo alterar a formatação dos títulos dos capítulos, seções, subseções e demais níveis do documento no corpo do documento.
-* Página do pacote: https://ctan.org/pkg/titlesec
-* Manual do pacote: http://mirrors.ctan.org/macros/latex/contrib/titlesec/titlesec.pdf
+Pacote tem por objetivo utilizar a linguagem de formatações de referencias bibliográficas "Citation Style Language - CSL" em um Documento LaTeX. O Padrão esta definido em https://citationstyles.org e possui um grande repositório, coma mais de 10.000 estilos, mantidos pela comunidade Zotero, em: https://www.zotero.org/styles 
+
+* Página do pacote: https://ctan.org/pkg/citation-style-language
+* Manual do pacote: http://mirrors.ctan.org/biblio/citation-style-language/citation-style-language-doc.pdf
 
 > [!NOTE]
 > Uma vez configurado, não é necessário realizar ajustes no texto. Essa ajuste já virá configurado por padrão
 
-> [!NOTE]
-> Os títulos dos diversos níveis do documento devem seguir a mesma formatação utilizada no sumário
-
 > [!IMPORTANT]
-> Foi feita uma alteração sobre a formatação dos níveis 4 e 5, para ficar da mesma forma que o sumário, a pedido da equipe de biblioteca do NCE, e com isso ficou um pouco diferente na estabelecida no manual. A solicitação foi para tratar a partir do nível 4, como um texto simples sem negrito e nem itálico
+> A pedido da equipe da biblioteca do NCE, foi utilizado o modelo IBICT Completo, mantido pelo Instituto de Tecnologia do Brasil, que possui uma formataçãi unificada para os diversos tipos de documentos, e está dentro das normas ABNT de referências bibliográficas.
 
 # Motivo da utilização
 Realizar ajustes relacionado com a formatação do alterar a formatação dos capítulos, seções, subseções e demais níveis do documento no corpo do documento.
