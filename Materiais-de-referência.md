@@ -6,3 +6,9 @@
 * Link da página de criação da ficha catalográfica: https://fichacatalografica.sibi.ufrj.br/
 
 # Materiais de referência LaTeX
+1. [Wikibook do LaTeX](https://en.wikibooks.org/wiki/LaTeX)
+Possui bastante informação sobre funcionamento básico e o que já é disponível por padrão no LaTeX. 
+1. [Repositório de pacotes LaTeX](https://ctan.org)
+Repositório oficial de pacotes LaTeX
+1. [Fontes disponíveis no CTAN](https://ctan.org/topic/font)
+Lista com fontes disponíveis em pacotes para o LaTeX
