@@ -18,60 +18,20 @@ Pacote tem por objetivo utilizar a linguagem de formatações de referencias bib
 
 
 # Motivo da utilização
-Realizar ajustes relacionado com a formatação do alterar a formatação dos capítulos, seções, subseções e demais níveis do documento no corpo do documento.
+Os estilos em CSL estão mais atualizados e permitem uma atualização simplificado para etilos de citação e referências bibliográficas.
 
 # Seção atendida do manual
-* Seção 3.2.1.1.5 - Sumário, do Manual (Edição 8), página 25
-* Exemplo do próprio Manual (Edição 8), página 7
+* Seção 3.2.3.1 - Referências, do Manual (Edição 8), página 29
+* Todo o Capítulo 4 - REGRAS GERAIS DE APRESENTAÇÃO DAS CITAÇÕES E DAS REFERÊNCIAS, (Edição 8), página 32
 
 # Onde foi utilizado no template
 A configuração foi feita no arquivo inicial de configurações: [`config/configuracao.tex`](../blob/master/config/configuracoes.tex) .
 
 # Utilização básica
 
-Declaração do pacote e configuração das listas de Figuras e de Tabelas em [`config/configuracao.tex`](../blob/master/config/configuracoes.tex)
+Declaração do pacote e configuração do arquivo de referências em [`config/configuracao.tex`](../blob/master/config/configuracoes.tex)
 
 ```tex
-\usepackage{titlesec}
-
-\titlespacing{\chapter}
-  {0pt}   % Espaço à esquerda
-  {-17pt}   % Espaço acima do título do capítulo (é aqui que se reduz)
-  {15pt}  % Espaço abaixo do título do capítulo
-
-\titleformat{\chapter}[hang] % shape
-{\normalsize\bfseries\uppercase} % format
-{\thechapter}
-{10pt}
-{}
-
-\titleformat{\section}[hang] % shape
-{\normalsize\normalfont\uppercase} % format
-{\thesection}
-{10pt}
-{}
-
-\titleformat{\subsection}[hang] % shape
-{\normalsize\bfseries} % format
-{\thesubsection}
-{10pt}
-{}
-
-\titleformat{\subsubsection}[hang] % shape
-{\normalfont\normalsize} % format
-{\thesubsubsection}
-{10pt}
-{}
-
-\titleformat{\paragraph}[hang] % shape
-{\normalfont\normalsize} % format
-{\theparagraph}
-{10pt}
-{}
-
-\titleformat{\subparagraph}[hang] % shape
-{\normalfont\normalsize} % format
-{\thesubparagraph}
-{}
-{}
+\usepackage[style=3-pos-textuais/instituto-brasileiro-de-informacao-em-ciencia-e-tecnologia-abnt]{citation-style-language}
+\addbibresource{3-pos-textuais/referencias_bibliograficas.bib}
 ```
