@@ -13,6 +13,9 @@ Pacote tem por objetivo utilizar a linguagem de formatações de referencias bib
 > [!NOTE]
 > Esse possui uma formatação unificada para os diversos tipos de documentos, e está dentro das normas ABNT de referências bibliográficas.
 
+> [!IMPORTANT]
+> O estilo utilizado precisou ser adicionado no template. Ele está sendo mantido na pasta de elementos pós-textuais em: [`3-pos-textuais/3-pos-textuais/instituto-brasileiro-de-informacao-em-ciencia-e-tecnologia-abnt.csl`](../blob/master/3-pos-textuais/3-pos-textuais/instituto-brasileiro-de-informacao-em-ciencia-e-tecnologia-abnt.csl), e se for necessário atualizar a sua versão, será necessário baixar uma nova definição no repositório do Zotero. Ele está sendo mantido na mesma pasta dos elementos e documentos relacionados com as referências bibliográficas
+
 
 # Motivo da utilização
 Realizar ajustes relacionado com a formatação do alterar a formatação dos capítulos, seções, subseções e demais níveis do documento no corpo do documento.
