@@ -33,6 +33,21 @@ Bem vindos a wiki do projeto template-dissertacao-ppgi-ufrj!
 
 Lista contendo informações de todos os pacotes utilizados no template, com seus motivos e detalhes da utilização no template
 
+#### Pacotes usados para atender a formatação ABNT do template
+
+Pacotes que foram utilizados para atender alguma norma do manual
+
+* [[chngcntr|pacote-chngcntr]]: Ajusta contagem das Figuras, Tabelas e Equações
+* [[copyrightbox|pacote-copyrightbox]]: Adiciona as fontes das imagens
+* [[fancyhdr|pacote-fancyhdr]]: Move a paginação para a parte superior direita
+* [[geometry|pacote-geometry]]: Usado para definir as margens do documento
+* [[pdfpages|pacote-pdfpages]]: Usado para incluir paginas pdf no documento (ficha catalográfica)
+* [[quoting|pacote-quoting]]: Usado para recuar um bloco de texto
+* [[setspace|pacote-setspace]]: Usado para definir espaçamento no texto
+* [[titletoc|pacote-titletoc]]: Pacote para formatar sumário, lista de figuras e tabelas
+* [[titlesec|pacote-titlesec]]: Pacote para formatar os títulos e seções no texto
+* [[citation-style-language|Pacote-citation-style-language]]: Pacote para formatar as citações e referência bibliográficas no estilo IBICT
+
 #### Pacotes básicos do LaTeX (utilizados na maioria dos textos)
 
 Pacotes de uso genérico, que são comumente utilizados por vários templates LaTeX
@@ -54,18 +69,3 @@ Pacotes de uso genérico, que são comumente utilizados por vários templates La
 * [[arydshln|pacote-arydshln]]: Usado para personalizar elementos em tabelas, como \cdashline (linha pontinlhada)
 * [[amsmath|pacote-amsmath]]: Usado nas referencias de equações, através do comando \eqref
 * [[hypersetup|pacote-hypersetup]]: Criar links internos e externos do documento
-
-#### Pacotes usados para atender a formatação ABNT do template
-
-Pacotes que foram utilizados para atender alguma norma do manual
-
-* [[chngcntr|pacote-chngcntr]]: Ajusta contagem das Figuras, Tabelas e Equações
-* [[copyrightbox|pacote-copyrightbox]]: Adiciona as fontes das imagens
-* [[fancyhdr|pacote-fancyhdr]]: Move a paginação para a parte superior direita
-* [[geometry|pacote-geometry]]: Usado para definir as margens do documento
-* [[pdfpages|pacote-pdfpages]]: Usado para incluir paginas pdf no documento (ficha catalográfica)
-* [[quoting|pacote-quoting]]: Usado para recuar um bloco de texto
-* [[setspace|pacote-setspace]]: Usado para definir espaçamento no texto
-* [[titletoc|pacote-titletoc]]: Pacote para formatar sumário, lista de figuras e tabelas
-* [[titlesec|pacote-titlesec]]: Pacote para formatar os títulos e seções no texto
-* [[citation-style-language|Pacote-citation-style-language]]: Pacote para formatar as citações e referência bibliográficas no estilo IBICT
