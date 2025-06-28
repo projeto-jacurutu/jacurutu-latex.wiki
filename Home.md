@@ -37,6 +37,7 @@ Lista contendo informações de todos os pacotes utilizados no template, com seu
 
 Pacotes de uso genérico, que são comumente utilizados por vários templates LaTeX
 
+* [[babel|pacote-babel]]: Usado por diversos pacotes para tradução de termos
 * [[color|pacote-color]]: Define nomenclaturas de cores que podem ser utilizadas em diversos pacotes
 * [[microtype|pacote-microtype]]: Usado na melhoria de justificação (alinhamento) de texto
 * [[float|pacote-float]]: Necessario para posicionar as figuras e tabelas de forma flutuante
@@ -58,7 +59,6 @@ Pacotes de uso genérico, que são comumente utilizados por vários templates La
 
 Pacotes que foram utilizados para atender alguma norma do manual
 
-* [[babel|pacote-babel]]: Usado por diversos pacotes para tradução de termos
 * [[chngcntr|pacote-chngcntr]]: Ajusta contagem das Figuras, Tabelas e Equações
 * [[copyrightbox|pacote-copyrightbox]]: Adiciona as fontes das imagens
 * [[fancyhdr|pacote-fancyhdr]]: Move a paginação para a parte superior direita
