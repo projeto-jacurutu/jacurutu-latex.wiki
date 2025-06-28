@@ -8,7 +8,11 @@ Pacote tem por objetivo utilizar a linguagem de formatações de referencias bib
 > Uma vez configurado, não é necessário realizar ajustes no texto. Essa ajuste já virá configurado por padrão
 
 > [!IMPORTANT]
-> A pedido da equipe da biblioteca do NCE, foi utilizado o modelo IBICT Completo, mantido pelo Instituto de Tecnologia do Brasil, que possui uma formatação unificada para os diversos tipos de documentos, e está dentro das normas ABNT de referências bibliográficas.
+> A pedido da equipe da biblioteca do NCE, foi utilizado o estilo Instituto Brasileiro de Informação em Ciência e Tecnologia  - ABNT (autoria completa), mantido pelo IBICT e seu estilo esta disponível em [Instituto Brasileiro de Informação em Ciência e Tecnologia - ABNT (autoria completa)](https://www.zotero.org/styles/instituto-brasileiro-de-informacao-em-ciencia-e-tecnologia-abnt). 
+
+> [!NOTE]
+> Esse possui uma formatação unificada para os diversos tipos de documentos, e está dentro das normas ABNT de referências bibliográficas.
+
 
 # Motivo da utilização
 Realizar ajustes relacionado com a formatação do alterar a formatação dos capítulos, seções, subseções e demais níveis do documento no corpo do documento.
