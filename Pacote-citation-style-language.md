@@ -11,14 +11,10 @@ Pacote tem por objetivo utilizar a linguagem de formatações de referencias bib
 > Para utilizar esse pacote é necessário gerar o PDF do documento através da ferramenta LuaLaTeX ao invés de utilizar o PdfLaTeX. Essa configuração pode ser feita tanto em uma distribuição LaTeX loca (como a TexLive), quanto no Overleaf.
 
 > [!IMPORTANT]
-> A pedido da equipe da biblioteca do NCE, foi utilizado o estilo Instituto Brasileiro de Informação em Ciência e Tecnologia  - ABNT (autoria completa), mantido pelo IBICT e seu estilo esta disponível em [Instituto Brasileiro de Informação em Ciência e Tecnologia - ABNT (autoria completa)](https://www.zotero.org/styles?q=id%3Ainstituto-brasileiro-de-informacao-em-ciencia-e-tecnologia-abnt). 
-
-> [!NOTE]
-> Esse possui uma formatação unificada para os diversos tipos de documentos, e está dentro das normas ABNT de referências bibliográficas.
+> A pedido da equipe da biblioteca do NCE, foi utilizado o estilo Instituto Brasileiro de Informação em Ciência e Tecnologia  - ABNT (autoria completa), mantido pelo IBICT e seu estilo esta disponível em [Instituto Brasileiro de Informação em Ciência e Tecnologia - ABNT (autoria completa)](https://www.zotero.org/styles?q=id%3Ainstituto-brasileiro-de-informacao-em-ciencia-e-tecnologia-abnt). Esse possui uma formatação unificada para os diversos tipos de documentos, e está dentro das normas ABNT de referências bibliográficas.
 
 > [!IMPORTANT]
 > O estilo utilizado precisou ser adicionado no template. Ele está sendo mantido na pasta de elementos pós-textuais em: [`3-pos-textuais/3-pos-textuais/instituto-brasileiro-de-informacao-em-ciencia-e-tecnologia-abnt.csl`](../blob/master/3-pos-textuais/3-pos-textuais/instituto-brasileiro-de-informacao-em-ciencia-e-tecnologia-abnt.csl), e se for necessário atualizar a sua versão, será necessário baixar uma nova definição no repositório do Zotero. Ele está sendo mantido na mesma pasta dos elementos e documentos relacionados com as referências bibliográficas
-
 
 # Motivo da utilização
 Os estilos em CSL estão mais atualizados e permitem uma atualização simplificado para etilos de citação e referências bibliográficas.
