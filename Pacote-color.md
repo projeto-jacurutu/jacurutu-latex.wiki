@@ -1,5 +1,5 @@
 # Informações importantes
-Pacote tem por objetivo prover cores para textos, desenhos e etc. Outros pacotes LaTeX se apoiam em seus padrões e constantes para também prover recursos de cores (como por exemplo o hyperef).
+Pacote tem por objetivo prover cores para textos, desenhos e etc. Outros pacotes LaTeX se apoiam em seus padrões e constantes para também prover recursos de cores (como por exemplo o hyperref).
 
 * Página do pacote: https://ctan.org/pkg/color
 * Manual do pacote: http://mirrors.ctan.org/macros/latex/required/graphics/color.pdf
