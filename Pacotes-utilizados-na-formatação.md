@@ -32,7 +32,6 @@ Pacotes de uso genérico, que são comumente utilizados por vários templates La
 * [[microtype|pacote-microtype]]: Usado na melhoria de justificação (alinhamento) de texto
 * [[float|pacote-float]]: Necessario para posicionar as figuras e tabelas de forma flutuante
 * [[fontenc|pacote-fontenc]]: Utilizado com códigos fontes
-* [[inputenc|pacote-inputenc]]: Define o encode utilizado no documento
 * [[graphicx|pacote-graphicx]]: Permite adicionar figuras nos formato gif, jpeg, entre outros
 * [[svg|pacote-svg]]: Permite adicionar figuras no formato svg
 * [[opensans|pacote-opensans]]: Pacote da fonte utilizada no texto
