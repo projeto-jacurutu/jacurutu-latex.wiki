@@ -36,7 +36,6 @@ Pacotes de uso genérico, que são comumente utilizados por vários templates La
 * [[svg|pacote-svg]]: Permite adicionar figuras no formato svg
 * [[opensans|pacote-opensans]]: Pacote da fonte utilizada no texto
 * [[lscape|pacote-lscape]]: Permite colocar um conteudo em formato paisagem (rotacionar)
-* [[adjustbox|pacote-adjustbox]]: 
 * [[url|pacote-url]]: Usado para formatar URLs no texto
 * [[enumitem|pacote-enumitem]]: Permite alterar a formatação das listas enumeradas 
 * [[booktabs|pacote-booktabs]]: Usado para personalizar elementos em tabelas, como \toprule e \midrule
