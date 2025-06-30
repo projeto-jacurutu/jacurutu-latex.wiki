@@ -42,4 +42,4 @@ Pacotes de uso genérico, que são comumente utilizados por vários templates La
 * [[booktabs|pacote-booktabs]]: Usado para personalizar elementos em tabelas, como \toprule e \midrule
 * [[arydshln|pacote-arydshln]]: Usado para personalizar elementos em tabelas, como \cdashline (linha pontinlhada)
 * [[amsmath|pacote-amsmath]]: Usado nas referencias de equações, através do comando \eqref
-* [[hypersetup|pacote-hypersetup]]: Criar links internos e externos do documento
+* [[hyperref|pacote-hyperref]]: Criar links internos e externos do documento
