@@ -2,7 +2,7 @@
 
 Foram utilizados comandos nativos e diversos pacotes para formatar o template da forma mais simples e sem utilizar macros complicadas. Seguem os principais comandos e pacotes utilizados para atender os padrões no manual, e para de uso comum em documentos LaTeX, bem como detalhamento de suas utilizações no template.
 
-## Formatações utilizando comandos nativos
+## Formatações utilizando comandos nativos para atender o manual do SIBI
 
 * [[Informação das Fontes nas tabelas|Fontes-nas-tabelas]]
 * [[Configurações dos níveis do sumário|Níveis-sumario]]
