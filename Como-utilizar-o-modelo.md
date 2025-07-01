@@ -10,5 +10,20 @@ Pacotes instalados diretamente do gerenciador de pacotes do sistema operacional
     * Texlive-full 2023.20240207-1
     * Inkscape 1.2.2ubuntu12
 ## No Overleaf
+
+### Como ter acesso ao template
+
 ### Configuração necessária
+
+A parte de citações e bibliografia utilizando o [Pacote Citation Style Language](Pacote-citation-style-language) so funciona utilizando o gerador de documento LoaLaTeX. no Para executar o template, poderá ser necessário definir que a ferramenta de geração do documento seja o LuaLaTeX ao invés da configuração padrão do PdfLaTeX. 
+
+Caso a parte de bibliografia não esteja sendo gerada, será necessário executar os seguintes passos no projeto que se está trabalhando:
+
+1 - No projeto do Overleaf, abrir o menu de configurações do projeto, que fica localizado na parte superior, no lado esquerdo da tela:
+![Tela1](https://github.com/user-attachments/assets/10787da3-1f02-431c-85b6-dd5b66bd22b9)
+
+2 - No campo de "Compilador", escolher a opção LuaLaTex. Como por padrão, no overleaf não é necessário salvar essa configiração.
+![tela2](https://github.com/user-attachments/assets/8fc0afc5-0f71-434a-b450-848aaf4819ab)
+
 ### Modelo disponível no Overleaf
+
