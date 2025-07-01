@@ -23,5 +23,5 @@ A configuração foi feita no arquivo inicial de configurações: [`config/confi
 
 ## Um exemplo de uso
 ```tex
-Também foi criado um DOI para identificar univocamente essa implementação. A ferramenta Zenodo \cite{zenodo} foi utilizada para essa finalidade. O DOI criado foi o \textbf{10.5281/zenodo.15048153} \footnote{A última versão da implementação do trabalho pode ser acessada em: \url{https://doi.org/10.5281/zenodo.15048153}}.
+Também foi criado um DOI para identificar univocamente essa implementação, e pode ser acessada em: \url{https://doi.org/10.5281/zenodo.15048153}}.
 ```
