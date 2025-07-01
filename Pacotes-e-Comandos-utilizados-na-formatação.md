@@ -31,7 +31,7 @@ Pacotes de uso genérico, que são comumente utilizados por vários templates La
 * [[color|pacote-color]]: Define nomenclaturas de cores que podem ser utilizadas em diversos pacotes
 * [[microtype|pacote-microtype]]: Usado na melhoria de justificação (alinhamento) de texto
 * [[float|pacote-float]]: Necessario para posicionar as figuras e tabelas de forma flutuante
-* [[graphicx|pacote-graphicx]]: Permite adicionar figuras nos formato gif, jpeg, entre outros
+* [[graphicx|pacote-graphicx]]: Permite adicionar figuras nos formato gif, jpeg, pdf, entre outros
 * [[svg|pacote-svg]]: Permite adicionar figuras no formato svg
 * [[opensans|pacote-opensans]]: Pacote da fonte utilizada no texto
 * [[lscape|pacote-lscape]]: Permite colocar um conteudo em formato paisagem (rotacionar)
