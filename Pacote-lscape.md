@@ -7,7 +7,7 @@ Pacote tem por objetivo colocar uma página em modo paisagem (orientação horiz
 > Uma vez configurado, não é necessário realizar outros ajustes para funcionar. Essa ajuste já virá configurado por padrão.
 
 # Motivo da utilização
-O principal motivos da utilização é facilitar a rotação de páginas por usuários que utilizem o template.
+O principal motivos da utilização é facilitar a rotação de páginas, por usuários que utilizem o template.
 
 # Onde foi utilizado no template
 A configuração foi feita no arquivo inicial de configurações: [`config/configuracao.tex`](../blob/master/config/configuracoes.tex) e não precisa realizar configurações no texto. Um exemplo da utilização, pode ser visto em uma tabela da seção de resultados: [`2-textos/resultados.tex`](../blob/master/2-textos/resultados.tex).
