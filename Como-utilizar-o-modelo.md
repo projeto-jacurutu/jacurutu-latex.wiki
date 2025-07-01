@@ -1,13 +1,15 @@
 # Como utilizar esse modelo
 ## Diretamente em um Sistema Operacional Linux
-### Dependências
-* Texlive-full 2023.20240207-1
-* Pacote LaTeX sgv
-    * Inkscape 1.2.2ubuntu12
+### Softwares utilizados e suas dependências
+* Texlive-full 2023.20240207-1 - Distribuição LaTeX utilizada
+* Texmaker 5.1.3 - Editor de LaTex utilizado
+* Pacote LaTeX SVG - Para gerar a imagem da capa a partir de uma imagem vetorial
+    * Inkscape 1.2.2ubuntu12 - Necessário para o pacote LaTeX SVG
 ### Ambiente testado
 Pacotes instalados diretamente do gerenciador de pacotes do sistema operacional
 * Linux Mint 22.1 Cinnamon
     * Texlive-full 2023.20240207-1
+    * Texmaker 5.1.3
     * Inkscape 1.2.2ubuntu12
 ## No Overleaf
 
