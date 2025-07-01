@@ -15,6 +15,8 @@ Pacotes instalados diretamente do gerenciador de pacotes do sistema operacional
 
 ### Como ter acesso ao template
 
+Como o template não foi adicionado à galeria do Overleaf (estou tentando adicionar), por enquanto ele pode ser acessado pelo link de leitura do próprio overleaf: [Link do projeto no Overleaf](https://pt.overleaf.com/read/skzgbqxcvjhc#8a7eea)
+
 ### Configuração necessária
 
 A parte de citações e bibliografia utilizando o [Pacote Citation Style Language](Pacote-citation-style-language) so funciona utilizando o gerador de documento LuaLaTeX. no Para executar o template, poderá ser necessário definir que a ferramenta de geração do documento seja o LuaLaTeX ao invés da configuração padrão do PdfLaTeX. 
