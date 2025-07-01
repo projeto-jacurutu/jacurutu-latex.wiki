@@ -38,5 +38,5 @@ A configuração foi feita no arquivo inicial de configurações: [`config/confi
 ```
 
 > [!IMPORTANT]
-> Durante a configuração da formatação do link, foi utilizada uma funcionalidade do pacote hyperref, que permite definir um título para o documenmto. Nessa configuração, foram utilizados os comandos \makeatletter e \makeatother, que definem um trecho da LaTeX, onde é possível utilizar variáveis. E nesse caso, foi utilizada a variável @title, que replica o nome do trabalho para o nome do arquivo pdf que será gerado. 
+> Durante a configuração da formatação do link, foi utilizada uma funcionalidade do pacote hyperref, que permite definir um título para o documenmto. Nessa configuração, foram utilizados os comandos \makeatletter e \makeatother, que definem um trecho da LaTeX, onde é possível utilizar variáveis. E nesse caso, foi utilizada a variável @title, que replica o nome do trabalho para o nome do arquivo pdf que será gerado. A variável @title é definida no arquivo de configuração de informações gerais do texto, em: [`config/informacoes_gerais.tex`](../blob/master/config/informacoes_gerais.tex)
 
