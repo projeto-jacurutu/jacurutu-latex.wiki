@@ -38,6 +38,6 @@ Pacotes de uso genérico, que são comumente utilizados por vários templates La
 * [[url|pacote-url]]: Usado para formatar URLs no texto
 * [[enumitem|pacote-enumitem]]: Permite alterar a formatação das listas enumeradas 
 * [[booktabs|pacote-booktabs]]: Usado para personalizar elementos em tabelas, como \toprule e \midrule
-* [[arydshln|pacote-arydshln]]: Usado para personalizar elementos em tabelas, como \cdashline (linha pontinlhada)
+* [[arydshln|pacote-arydshln]]: Usado para personalizar elementos em tabelas, como \cdashline (linha pontilhada)
 * [[amsmath|pacote-amsmath]]: Usado nas referencias de equações, através do comando \eqref
 * [[hyperref|pacote-hyperref]]: Criar links internos no documento
