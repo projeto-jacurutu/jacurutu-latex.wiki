@@ -43,7 +43,18 @@ Pacotes instalados diretamente do gerenciador de pacotes do sistema operacional
 
 ## Criando uma cópia do template no Overleaf
 
-Acessar o template no Overleaf: [Link do projeto no Overleaf](https://pt.overleaf.com/read/skzgbqxcvjhc#8a7eea)
+1 - Se autenticar no Overleaf com o seu usuário;
+
+2 - Acessar o template através do link: [Link do projeto no Overleaf](https://pt.overleaf.com/read/skzgbqxcvjhc#8a7eea)
+
+3 - No projeto do Overleaf, abrir o menu de configurações do projeto, que fica localizado na parte superior, no lado esquerdo da tela:
+
+![Tela1](https://github.com/user-attachments/assets/10787da3-1f02-431c-85b6-dd5b66bd22b9)
+
+4 - Ao estar logado será apresentada a opção Copiar projeto. Clicar nessa opção:
+
+![tela3](https://github.com/user-attachments/assets/6cb33933-b7f1-43b4-90fb-3ab2adfb9562)
+
 
 ## Configuração necessária
 
