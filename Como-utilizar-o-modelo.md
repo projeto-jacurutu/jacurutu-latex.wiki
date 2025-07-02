@@ -3,17 +3,20 @@
 
 Como o template não foi adicionado à galeria do Overleaf (estou tentando adicionar), por enquanto ele pode ser acessado pelo link de leitura do próprio overleaf: [Link do projeto no Overleaf](https://pt.overleaf.com/read/skzgbqxcvjhc#8a7eea)
 
-## obtendo através do projeto no github
+## Obtendo através do projeto no github
 
 ### Clonando o projeto
 Dessa forma você terá acesso a última versão do projeto
-https://github.com/sauloaalmeida/template-dissertacao-ppgi-ufrj.git
+
+```
+git clone https://github.com/sauloaalmeida/template-dissertacao-ppgi-ufrj.git
+```
 
 ### Baixando o último release disponibilizado
 Para isso, basta acessar a página de release do projeto, e baixar a última versão disponível https://github.com/sauloaalmeida/template-dissertacao-ppgi-ufrj/releases
 
 
-git clone 
+
 
 # Diretamente em um Sistema Operacional Linux
 ## Softwares utilizados e suas dependências
