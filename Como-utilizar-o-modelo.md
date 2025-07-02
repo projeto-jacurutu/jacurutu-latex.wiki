@@ -26,7 +26,7 @@ git clone https://github.com/sauloaalmeida/template-dissertacao-ppgi-ufrj.git
 Para isso, basta acessar a página de release do projeto, e baixar a última versão disponível https://github.com/sauloaalmeida/template-dissertacao-ppgi-ufrj/releases
 
 
-# Utiklizando diretamente em um Sistema Operacional Linux
+# Utilizando diretamente em um Sistema Operacional Linux
 ## Softwares utilizados e suas dependências
 * Texlive-full 2023.20240207-1 - Distribuição LaTeX utilizada
 * Texmaker 5.1.3 - Editor de LaTex utilizado
