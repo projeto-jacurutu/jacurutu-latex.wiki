@@ -4,9 +4,12 @@
 1 - Como o template não foi adicionado à galeria do Overleaf (estou tentando adicionar), sem estar Logado no Overleaf, acesse o [Link do projeto somente leitura no Overleaf](https://pt.overleaf.com/read/skzgbqxcvjhc#8a7eea);
 
 2 - Acessar o "Menu", no canto superior esquerdo do projeto;
+
 ![tela1](https://github.com/user-attachments/assets/d02a088e-d28d-4eb2-adac-f9bed95b8789)
 
+
 3 - Baixar o item "Fonte".
+
 ![tela2](https://github.com/user-attachments/assets/297c0ae5-48f7-4dfb-b234-87ff25114dd6)
 
 
