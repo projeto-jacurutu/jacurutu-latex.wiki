@@ -25,7 +25,7 @@ git clone https://github.com/sauloaalmeida/template-dissertacao-ppgi-ufrj.git
 ### Baixando o último release disponibilizado
 Para isso, basta acessar a página de release do projeto, e baixar a última versão disponível https://github.com/sauloaalmeida/template-dissertacao-ppgi-ufrj/releases
 
-# Utilizando no Overleaf
+# Utilizando diretamente do Overleaf
 
 ## Criando uma cópia do template no Overleaf
 
