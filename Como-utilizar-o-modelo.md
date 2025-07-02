@@ -49,7 +49,7 @@ Pacotes instalados diretamente do gerenciador de pacotes do sistema operacional
 
 3 - No projeto do Overleaf, abrir o menu de configurações do projeto, que fica localizado na parte superior, no lado esquerdo da tela:
 
-![Tela1](https://github.com/user-attachments/assets/10787da3-1f02-431c-85b6-dd5b66bd22b9)
+![tela1](https://github.com/user-attachments/assets/d02a088e-d28d-4eb2-adac-f9bed95b8789)
 
 4 - Ao estar logado será apresentada a opção Copiar projeto. Clicar nessa opção:
 
