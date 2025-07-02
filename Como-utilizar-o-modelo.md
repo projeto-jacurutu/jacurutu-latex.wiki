@@ -25,20 +25,6 @@ git clone https://github.com/sauloaalmeida/template-dissertacao-ppgi-ufrj.git
 ### Baixando o último release disponibilizado
 Para isso, basta acessar a página de release do projeto, e baixar a última versão disponível https://github.com/sauloaalmeida/template-dissertacao-ppgi-ufrj/releases
 
-
-# Utilizando diretamente em um Sistema Operacional Linux
-## Softwares utilizados e suas dependências
-* Texlive-full 2023.20240207-1 - Distribuição LaTeX utilizada
-* Texmaker 5.1.3 - Editor de LaTex utilizado
-* Pacote LaTeX SVG - Para gerar a imagem da capa a partir de uma imagem vetorial
-    * Inkscape 1.2.2ubuntu12 - Necessário para o pacote LaTeX SVG
-## Ambiente testado
-Pacotes instalados diretamente do gerenciador de pacotes do sistema operacional
-* Linux Mint 22.1 Cinnamon
-    * Texlive-full 2023.20240207-1
-    * Texmaker 5.1.3
-    * Inkscape 1.2.2ubuntu12
-
 # Utilizando no Overleaf
 
 ## Criando uma cópia do template no Overleaf
@@ -70,5 +56,15 @@ Caso a parte de bibliografia não esteja sendo gerada, será necessário executa
 
 ![tela2](https://github.com/user-attachments/assets/8fc0afc5-0f71-434a-b450-848aaf4819ab)
 
-## Modelo disponível no Overleaf
-
+# Utilizando diretamente em um Sistema Operacional Linux
+## Softwares utilizados e suas dependências
+* Texlive-full 2023.20240207-1 - Distribuição LaTeX utilizada
+* Texmaker 5.1.3 - Editor de LaTex utilizado
+* Pacote LaTeX SVG - Para gerar a imagem da capa a partir de uma imagem vetorial
+    * Inkscape 1.2.2ubuntu12 - Necessário para o pacote LaTeX SVG
+## Ambiente testado
+Pacotes instalados diretamente do gerenciador de pacotes do sistema operacional
+* Linux Mint 22.1 Cinnamon
+    * Texlive-full 2023.20240207-1
+    * Texmaker 5.1.3
+    * Inkscape 1.2.2ubuntu12
