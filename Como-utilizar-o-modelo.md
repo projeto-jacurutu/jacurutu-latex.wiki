@@ -1,7 +1,9 @@
 # Como obter o template
 ## Baixando uma cópia do overleaf
 
-Como o template não foi adicionado à galeria do Overleaf (estou tentando adicionar), por enquanto ele pode ser acessado pelo link de leitura do próprio overleaf: [Link do projeto no Overleaf](https://pt.overleaf.com/read/skzgbqxcvjhc#8a7eea)
+1 - Como o template não foi adicionado à galeria do Overleaf (estou tentando adicionar), por enquanto ele pode ser acessado pelo link de leitura do próprio overleaf: [Link do projeto no Overleaf](https://pt.overleaf.com/read/skzgbqxcvjhc#8a7eea)
+2 - Acessar o "Menu", no canto superior esquerdo do projeto
+3 - Baixar o item "Fonte"
 
 ## Obtendo através do projeto no github
 
