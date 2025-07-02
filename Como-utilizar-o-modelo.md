@@ -8,7 +8,7 @@ Como o template não foi adicionado à galeria do Overleaf (estou tentando adici
 ### Clonando o projeto
 Dessa forma você terá acesso a última versão do projeto
 
-```
+```ssh
 git clone https://github.com/sauloaalmeida/template-dissertacao-ppgi-ufrj.git
 ```
 
