@@ -37,15 +37,15 @@ Esses são os principais arquivos existentes no template, juntamente com sua des
 | [`1-pre-textuais/lista_tabelas.tex`](../blob/master/1-pre-textuais/lista_tabelas.tex) | Não | É um elemento opcional (mas fortemente recomendado), mas se for escolhido para ser utilizado, será criado automaticamente a partir das tabelas inseridas no texto. Não deve ser customizado. |
 | [`1-pre-textuais/lista_siglas.tex`](../blob/master/1-pre-textuais/lista_siglas.tex) | Sim | É um elemento opcional, mas se for escolhido para ser utilizado, deve ser customizado diretamente no arquivo |
 | [`1-pre-textuais/sumario.tex`](../blob/master/1-pre-textuais/sumario.tex) | Não | É um elemento obrigatório, mas será criado automaticamente a partir das Seções definidas no texto. Não deve ser customizado. |
-| [`2-textos/conclusao.tex`](../blob/master/2-textos/conclusao.tex) | Não | |
-| [`2-textos/desenvolvimento_trabalho.tex`](../blob/master/2-textos/desenvolvimento_trabalho.tex) | Não | |
-| [`2-textos/experimentos.tex`](../blob/master/2-textos/experimentos.tex) | Não | |
-| [`2-textos/introducao.tex`](../blob/master/2-textos/introducao.tex) | Não | |
-| [`2-textos/metodologia.tex`](../blob/master/2-textos/metodologia.tex) | Não | |
-| [`2-textos/proposta_de_pesquisa.tex`](../blob/master/2-textos/proposta_de_pesquisa.tex) | Não | |
-| [`2-textos/referencial_teorico.tex`](../blob/master/2-textos/referencial_teorico.tex) | Não | |
-| [`2-textos/resultados.tex`](../blob/master/2-textos/resultados.tex) | Não | |
-| [`2-textos/trabalhos_relacionados.tex`](../blob/master/2-textos/trabalhos_relacionados.tex) | Não | |
+| [`2-textos/introducao.tex`](../blob/master/2-textos/introducao.tex) | Sim | É indicada como item necessário no manual do SIBI (na Seção 3.2.2 PARTE TEXTUAL), e deve ser alterada para comportar a introdução do seu trabalho. Tem uma estrutura de exemplo, que costuma ser utilizada em trabalhos acadêmicos. |
+| [`2-textos/referencial_teorico.tex`](../blob/master/2-textos/referencial_teorico.tex) | Sim | É um elemento  parte do traindicada como item necessário no manual do SIBI (na Seção 3.2.2 PARTE TEXTUAL), e deve ser alterada para comportar a introdução do seu trabalho. Tem uma estrutura de exemplo, que costuma ser utilizada em trabalhos acadêmicos. |
+| [`2-textos/trabalhos_relacionados.tex`](../blob/master/2-textos/trabalhos_relacionados.tex) | Sim | |
+| [`2-textos/proposta_de_pesquisa.tex`](../blob/master/2-textos/proposta_de_pesquisa.tex) | Sim | |
+| [`2-textos/desenvolvimento_trabalho.tex`](../blob/master/2-textos/desenvolvimento_trabalho.tex) | Sim | É indicada como item necessário no manual do SIBI (na Seção 3.2.2 PARTE TEXTUAL), e deve ser alterada para comportar a introdução do seu trabalho. Tem uma estrutura de exemplo, que costuma ser utilizada em trabalhos acadêmicos. |
+| [`2-textos/metodologia.tex`](../blob/master/2-textos/metodologia.tex) | Sim | |
+| [`2-textos/experimentos.tex`](../blob/master/2-textos/experimentos.tex) | Sim | |
+| [`2-textos/resultados.tex`](../blob/master/2-textos/resultados.tex) | Sim | |
+| [`2-textos/conclusao.tex`](../blob/master/2-textos/conclusao.tex) | Sim | É indicada como item necessário no manual do SIBI (na Seção 3.2.2 PARTE TEXTUAL), e deve ser alterada para comportar a introdução do seu trabalho. Tem uma estrutura de exemplo, que costuma ser utilizada em trabalhos acadêmicos. |
 | [`3-pos-textuaisinstituto-brasileiro-de-informacao-em-ciencia-e-tecnologia-abnt.csl`](../blob/master/3-pos-textuaisinstituto-brasileiro-de-informacao-em-ciencia-e-tecnologia-abnt.csl) | Não | |
 | [`3-pos-textuaisreferencias_bibliograficas.bib`](../blob/master/3-pos-textuaisreferencias_bibliograficas.bib) | Não | |
 | [`3-pos-textuaisreferencias.tex`](../blob/master/3-pos-textuaisreferencias.tex) | Não | |
