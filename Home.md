@@ -2,7 +2,7 @@
 
 Bem vindos a wiki do projeto template-dissertacao-ppgi-ufrj!
 
-As principais informações necessárias para o entendimento desse tempate são: 
+Além dessa [Página inicial](Home), as principais informações necessárias para o entendimento desse template são: [informações sobre como utilizar o modelo, tanto no Overleaf, quanto localmente](Como-utilizar-o-modelo); [O detalhamento sobre quais os pacotes e comandos utilizados na formatação do template](Pacotes-e-Comandos-utilizados-na-formatação); [A explicação da estrutura do template](Estrutura-do-template) e [alguns materiais de referência relevantes](Materiais-de-referência)
 
 O menu lateral também contem o link para essas informações.
 
