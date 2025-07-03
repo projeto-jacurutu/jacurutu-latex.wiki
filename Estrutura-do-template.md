@@ -26,12 +26,12 @@ Esses são os principais arquivos existentes no template, juntamente com sua des
 | [`documento.tex`](../blob/master/) | Não | É o principal arquivo LaTeX e espinha dorsal do projeto. Se não for alterado, terá a mesma estrutura do modelo, mas elementos de texto podem/devem ser incluídos ou removidos através desse documento |
 | [`1-pre-textuais/capa.tex`](../blob/master/1-pre-textuais/capa.tex) | Não | É um elemento obrigatório, e pode ser customizado pelo arquivo de configuração de [`config/informacoes_gerais.tex`](../blob/master/config/informacoes_gerais.tex), não precisa ser alterado diretamente. |
 | [`1-pre-textuais/folha_rosto.tex`](../blob/master/1-pre-textuais/folha_rosto.tex) | Não | É um elemento obrigatório, e pode ser customizado pelo arquivo de configuração de [`config/informacoes_gerais.tex`](../blob/master/config/informacoes_gerais.tex), não precisa ser alterado diretamente. |
+| [`1-pre-textuais/ficha_catalografica.tex`](../blob/master/1-pre-textuais/ficha_catalografica.tex) | Não | É um elemento obrigatório, e pode ser customizado pelo arquivo de metadados [`metadados/ficha_catalografica.pdf`](../blob/master/metadados/ficha_catalografica.pdf), não precisa ser alterado diretamente. |
 | [`1-pre-textuais/folha_aprovacao.tex`](../blob/master/1-pre-textuais/folha_aprovacao.tex) | Não | É um elemento obrigatório, e pode ser customizado pelo arquivo de configuração de [`config/informacoes_gerais.tex`](../blob/master/config/informacoes_gerais.tex), não precisa ser alterado diretamente. |
-| [`1-pre-textuais/abstract.tex`](../blob/master/1-pre-textuais/abstract.tex) | Sim | É um elemento obrigatório |
+| [`1-pre-textuais/abstract.tex`](../blob/master/1-pre-textuais/abstract.tex) | Sim | É um elemento obrigatório, e pode ser customizado pelo arquivo de configuração de [`metadata/informacoes_gerais.tex`](../blob/master/config/informacoes_gerais.tex), não precisa ser alterado diretamente.|
 | [`1-pre-textuais/agradecimentos.tex`](../blob/master/1-pre-textuais/agradecimentos.tex) | Não | |
 | [`1-pre-textuais/dedicatoria.tex`](../blob/master/1-pre-textuais/dedicatoria.tex) | Não | |
 | [`1-pre-textuais/epigrafe.tex`](../blob/master/1-pre-textuais/epigrafe.tex) | Não | |
-| [`1-pre-textuais/ficha_catalografica.tex`](../blob/master/1-pre-textuais/ficha_catalografica.tex) | Não | |
 | [`1-pre-textuais/lista_figuras.tex`](../blob/master/1-pre-textuais/lista_figuras.tex) | Não | |
 | [`1-pre-textuais/lista_siglas.tex`](../blob/master/1-pre-textuais/lista_siglas.tex) | Não | |
 | [`1-pre-textuais/lista_tabelas.tex`](../blob/master/1-pre-textuais/lista_tabelas.tex) | Não | |
@@ -54,3 +54,4 @@ Esses são os principais arquivos existentes no template, juntamente com sua des
 | [`figuras/metodologia.png`](../blob/master/figuras/metodologia.png) | Não | |
 | [`figuras/mlapplications.png`](../blob/master/figuras/mlapplications.png) | Não | |
 | [`figuras/template/logo_capa.svg`](../blob/master/figuras/template/logo_capa.svg) | Não | |
+| [`metadados/ficha_catalografica.pdf`](../blob/master/metadados/ficha_catalografica.pdf) | Sim | |
