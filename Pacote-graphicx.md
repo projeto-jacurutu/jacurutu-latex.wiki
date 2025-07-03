@@ -8,7 +8,7 @@ Pacote tem por objetivo adicionar mais recursos para o o pacote graphic. É poss
 > Uma vez configurado, não é necessário realizar ajustes para a sua utilização. Essa ajuste já virá configurado por padrão.
 
 > [!NOTE]
-> Também foi configurado os diretórios onde são esperados que sejam encontrados as imagens, e com isso, ao utilizar a imagem, basta colocar o nome do arquivo. Também não é necessário informar a extensão arquivo. Essa ajuste já virá configurado por padrão para os diretórios figuras e figuras/template. Essa configuração também afeta o  [Pacote-svg](Pacote svg)
+> Também foi configurado os diretórios onde são esperados que sejam encontrados as imagens, e com isso, ao utilizar a imagem, basta colocar o nome do arquivo. Também não é necessário informar a extensão arquivo. Essa ajuste já virá configurado por padrão para os diretórios figuras e figuras/template. Essa configuração também afeta o Pacote svg.
 
 # Motivo da utilização
 Para permitir melhores recursos para o comando /includgraphics.
