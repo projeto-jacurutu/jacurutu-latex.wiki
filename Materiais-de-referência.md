@@ -1,8 +1,8 @@
 # Materiais de referência da SIBI
 
 * Link da pagina da SIBI: https://www.sibi.ufrj.br
-* Link da página do MANUAL PARA ELABORAÇÃO E NORMALIZAÇÃO DE TRABALHOS ACADÊMICOS: https://www.sibi.ufrj.br/index.php/inicio/700-atualizacao-do-manual-de-trabalhos-academicos-da-ufrj
-* Link do MANUAL PARA ELABORAÇÃO E NORMALIZAÇÃO DE TRABALHOS ACADÊMICOS: https://drive.google.com/file/d/1IfNy51_qMf8cXEabOlm1U6zMXcH10FWL/view?usp=sharing
+* Link da página do Manual para elaboração e normalização de trabalhos acadêmicos do SIBI: https://www.sibi.ufrj.br/index.php/inicio/700-atualizacao-do-manual-de-trabalhos-academicos-da-ufrj
+* Link do Manual para elaboração e normalização de trabalhos acadêmicos do SIBI: https://drive.google.com/file/d/1IfNy51_qMf8cXEabOlm1U6zMXcH10FWL/view?usp=sharing
 * Link da página de criação da ficha catalográfica: https://fichacatalografica.sibi.ufrj.br/
 
 # Materiais de referência LaTeX
