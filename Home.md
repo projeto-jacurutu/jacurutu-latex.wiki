@@ -6,7 +6,15 @@ Além dessa [Página inicial](Home), as principais informações necessárias pa
 
 O menu lateral também contem o link para essas informações.
 
-Template aberto latex para dissertação do PPGI da UFRJ, aderente ao padrão estabelecido no manual de trabalhos acadêmicos da UFRJ estabalecido pelo SIBI (https://www.sibi.ufrj.br/index.php/inicio/700-atualizacao-do-manual-de-trabalhos-academicos-da-ufrj) , e o manual está disponível em: [Manual da padronização](https://drive.google.com/file/d/1IfNy51_qMf8cXEabOlm1U6zMXcH10FWL/view?usp=sharing).
+## Principais objetivos
+
+Por que um novo template para o PPGI?
+
+O Template se diferencia dos outros templates existentes por dois motivos relavantes:
+
+1 - Apesar de existirem diversos templates do PPGI, todos estavam defasados, Esse template está atualizado com as últimas regras solicitadas pelo SIBI e por aderente ao padrão estabelecido no manual de trabalhos acadêmicos da UFRJ estabalecido pelo SIBI (https://www.sibi.ufrj.br/index.php/inicio/700-atualizacao-do-manual-de-trabalhos-academicos-da-ufrj), e o manual está disponível em: [Manual da padronização](https://drive.google.com/file/d/1IfNy51_qMf8cXEabOlm1U6zMXcH10FWL/view?usp=sharing);
+
+2 - Por ser um template LaTeX aberto, dissertação do PPGI da UFRJ, com objetivo de facilitar a utilização e a manutenção.
 
 ## Ideia do projeto
 
