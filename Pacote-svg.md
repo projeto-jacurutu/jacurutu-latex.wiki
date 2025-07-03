@@ -7,6 +7,9 @@ Pacote tem por objetivo permitir que imagens do tipo svg sejam adicionadas no do
 > [!NOTE]
 > Uma vez configurado, não é necessário realizar ajustes para a sua utilização. Essa ajuste já virá configurado por padrão.
 
+> [!NOTE]
+> No pacote graphicx, foi configurado os diretórios onde são esperados que sejam encontrados as imagens, e com isso, ao utilizar a imagem, basta colocar o nome do arquivo. Também não é necessário informar a extensão arquivo. Essa ajuste já virá configurado por padrão para os diretórios figuras e figuras/template.
+
 > [!IMPORTANT]
 > O pacote executa o trabalho em duas etapas, primeiro ele cria um arquivo pdf, a partir do svg informado. Para isso é necessário ter o software inskscape instalado, e que possa ser utilizado por linha de comando. E ao final esse pdf é o que na prática será adicionado ao documento.
 
