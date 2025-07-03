@@ -2,6 +2,10 @@
 
 Bem vindos a wiki do projeto template-dissertacao-ppgi-ufrj!
 
+As principais informações necessárias para o entendimento desse tempate são: 
+
+O menu lateral também contem o link para essas informações.
+
 Template aberto latex para dissertação do PPGI da UFRJ, aderente ao padrão estabelecido no manual de trabalhos acadêmicos da UFRJ estabalecido pelo SIBI (https://www.sibi.ufrj.br/index.php/inicio/700-atualizacao-do-manual-de-trabalhos-academicos-da-ufrj) , e o manual está disponível em: [Manual da padronização](https://drive.google.com/file/d/1IfNy51_qMf8cXEabOlm1U6zMXcH10FWL/view?usp=sharing).
 
 ## Ideia do projeto
