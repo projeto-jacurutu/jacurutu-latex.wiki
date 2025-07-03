@@ -16,7 +16,7 @@ O Template se diferencia dos outros templates existentes por três motivos relav
 
 2 - Por ser um template LaTeX aberto, dissertação do PPGI da UFRJ, com objetivo de facilitar a utilização e a manutenção;
 
-3 - Por ja ter sido construído desde o início em um formato de controle de mudanças, para tonar esse processo manutenível.
+3 - Por já ter sido construído desde o início em um formato de controle de mudanças, com issues e releases, na tentativa de tonar esse processo manutenível.
 
 ## Ideia do projeto
 
