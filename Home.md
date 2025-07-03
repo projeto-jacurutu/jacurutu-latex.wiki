@@ -14,7 +14,7 @@ O Template se diferencia dos outros templates existentes por três motivos relav
 
 1 - Apesar de existirem diversos templates do PPGI, todos (que encontrei) estavam defasados. Esse template foi validado pela está equipe da biblioteca do NCE. Está atualizado com as últimas regras estabelecido no manual de trabalhos acadêmicos da UFRJ estabelecido pelo SIBI (https://www.sibi.ufrj.br/index.php/inicio/700-atualizacao-do-manual-de-trabalhos-academicos-da-ufrj), e o manual está disponível em: [Manual da padronização](https://drive.google.com/file/d/1IfNy51_qMf8cXEabOlm1U6zMXcH10FWL/view?usp=sharing);
 
-2 - Por ser um template LaTeX dissertação do PPGI da UFRJ aberto, de uso e manutenção simplificado. Sua adaptação para trabalhos de graduação e doutorado é bem simples;
+2 - Por ser um template LaTeX dissertação do PPGI da UFRJ aberto, de uso e manutenção simplificado. Como a formatação e estrutura do texto dos trabalhos de mestrado, doutorado e graduação são parecidas e com o template possui em formato aberto, a adaptação é viável e bem simplificada;
 
 3 - Por já ter sido construído desde o início em um formato de controle de mudanças, baseados na utilização de [issues](../issues) e [releases](../releases), na tentativa de tonar esse processo manutenível.
 
