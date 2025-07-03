@@ -41,7 +41,7 @@ Dentre as maneiras possíveis para colaborar com o projeto, podemos destacar:
 ### Reportar o problemas existentes no formato 
 
 1. Avaliar o formato atual do texto gerado pelo projeto (pode ser olhando o arquivo [`documento.pdf`](documento.pdf), na raiz do repositório);
-1. Verificar se ja existe uma [um ticket](../issues) aberto, fechado ou em execução para entender sua abertura é válida;
+1. Verificar se ja existe uma [um ticket](../issues?q=is:issue) aberto, fechado ou em execução para entender sua abertura é válida;
 1. Caso não exista, [abrir um issue](../issues) para que o problema possa ser endereçado.
 
 ### Resolver alguma das issues abertas 
