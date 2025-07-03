@@ -9,7 +9,7 @@ Esses são os diretórios existentes no template, juntamente com sua descrição
 | [`1-pre-textuais`](../blob/master/1-pre-textuais)     |  Diretório que contém os elementos pré textuais do documento, como capa, folhas de rosto e aprovação, epígrafe, etc. |
 | [`2-textos`](../blob/master/2-textos)                 |  Diretório que contém os elementos principais do texto, como introdução, desenvolvimento, conclusão, etc. |
 | [`3-pos-textuais`](../blob/master/3-pos-textuais)     |  Diretório que contém os elementos pós textuais do documento, como referências bibliográficas, anexos, glossário, etc. |
-| [`config`](../blob/master/config)                     |  Diretório que contém os arquivos de consiguração utilizados no template. |
+| [`config`](../blob/master/config)                     |  Diretório que contém os arquivos de configuração utilizados no template. |
 | [`figuras`](../blob/master/figuras)                   |  Diretório que contém os arquivos de imagem do projeto do usuário que utiliza o template.|
 | [`figuras/template`](../blob/master/figuras/template) |  Diretório que contém os arquivos de imagem do próprio template. Atualmente só contém o logo utilizado na capa. |
 | [`metadados`](../blob/master/metadados)               |  Diretório que contém arquivos que podem ser incluídos no texto, como a ficha catalográfica, anexos e apéndices.|
@@ -20,15 +20,15 @@ Esses são os principais arquivos existentes no template, juntamente com sua des
 
 | Diretório | Precisa alterar? | Descrição/Objetivo |
 |---------  | :--------------: |---------------     |
-| [`documento.tex`](../blob/master/) | Não | |
-| [`1-pre-textuais/abstract.tex`](../blob/master/1-pre-textuais/abstract.tex) | Não | |
+| [`documento.tex`](../blob/master/) | Não | É o principal arquivo LaTeX e espinha dorsal do projeto. Se não for alterado, terá a mesma estrutura do modelo, mas elementos de texto podem/devem ser incluídos ou removidos através desse documento |
+| [`1-pre-textuais/capa.tex`](../blob/master/1-pre-textuais/capa.tex) | Não | É um elemento obrigatório, e pode ser customizado pelo arquivo de configuração de [`config/informacoes_gerais.tex`](../blob/master/config/informacoes_gerais.tex), não precisa ser alterado diretamente. |
+| [`1-pre-textuais/folha_rosto.tex`](../blob/master/1-pre-textuais/folha_rosto.tex) | Não | É um elemento obrigatório, e pode ser customizado pelo arquivo de configuração de [`config/informacoes_gerais.tex`](../blob/master/config/informacoes_gerais.tex), não precisa ser alterado diretamente. |
+| [`1-pre-textuais/folha_aprovacao.tex`](../blob/master/1-pre-textuais/folha_aprovacao.tex) | Não | É um elemento obrigatório, e pode ser customizado pelo arquivo de configuração de [`config/informacoes_gerais.tex`](../blob/master/config/informacoes_gerais.tex), não precisa ser alterado diretamente. |
+| [`1-pre-textuais/abstract.tex`](../blob/master/1-pre-textuais/abstract.tex) | Sim | É um elemento obrigatório |
 | [`1-pre-textuais/agradecimentos.tex`](../blob/master/1-pre-textuais/agradecimentos.tex) | Não | |
-| [`1-pre-textuais/capa.tex`](../blob/master/1-pre-textuais/capa.tex) | Não | |
 | [`1-pre-textuais/dedicatoria.tex`](../blob/master/1-pre-textuais/dedicatoria.tex) | Não | |
 | [`1-pre-textuais/epigrafe.tex`](../blob/master/1-pre-textuais/epigrafe.tex) | Não | |
 | [`1-pre-textuais/ficha_catalografica.tex`](../blob/master/1-pre-textuais/ficha_catalografica.tex) | Não | |
-| [`1-pre-textuais/folha_aprovacao.tex`](../blob/master/1-pre-textuais/folha_aprovacao.tex) | Não | |
-| [`1-pre-textuais/folha_rosto.tex`](../blob/master/1-pre-textuais/folha_rosto.tex) | Não | |
 | [`1-pre-textuais/lista_figuras.tex`](../blob/master/1-pre-textuais/lista_figuras.tex) | Não | |
 | [`1-pre-textuais/lista_siglas.tex`](../blob/master/1-pre-textuais/lista_siglas.tex) | Não | |
 | [`1-pre-textuais/lista_tabelas.tex`](../blob/master/1-pre-textuais/lista_tabelas.tex) | Não | |
