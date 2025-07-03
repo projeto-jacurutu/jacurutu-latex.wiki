@@ -18,7 +18,7 @@ A configuração foi feita no arquivo inicial de configurações: [`config/confi
 Declaração do pacote
 
 ```tex
-\usepackage{floar}
+\usepackage{float}
 ```
 
 Exemplo de utilização
