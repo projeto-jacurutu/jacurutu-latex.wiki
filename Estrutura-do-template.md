@@ -23,20 +23,20 @@ Esses são os principais arquivos existentes no template, juntamente com sua des
 
 | Diretório | Precisa alterar? | Descrição/Objetivo |
 |---------  | :--------------: |---------------     |
-| [`documento.tex`](../blob/master/) | Não | É o principal arquivo LaTeX e espinha dorsal do projeto. Se não for alterado, terá a mesma estrutura do modelo, mas elementos de texto podem/devem ser incluídos ou removidos através desse documento |
+| [`documento.tex`](../blob/master/) | Não | É o principal arquivo LaTeX e espinha dorsal do projeto. Se não for alterado, terá a mesma estrutura do modelo, mas elementos de texto podem/devem ser incluídos ou removidos através desse documento. Esse é o documento LaTeX do projeto que deve ser compilado. |
 | [`1-pre-textuais/capa.tex`](../blob/master/1-pre-textuais/capa.tex) | Não | É um elemento obrigatório, e pode ser customizado pelo arquivo de configuração de [`config/informacoes_gerais.tex`](../blob/master/config/informacoes_gerais.tex), não precisa ser alterado diretamente. |
 | [`1-pre-textuais/folha_rosto.tex`](../blob/master/1-pre-textuais/folha_rosto.tex) | Não | É um elemento obrigatório, e pode ser customizado pelo arquivo de configuração de [`config/informacoes_gerais.tex`](../blob/master/config/informacoes_gerais.tex), não precisa ser alterado diretamente. |
 | [`1-pre-textuais/ficha_catalografica.tex`](../blob/master/1-pre-textuais/ficha_catalografica.tex) | Não | É um elemento obrigatório, e pode ser customizado substituindo o arquivo [`metadados/ficha_catalografica.pdf`](../blob/master/metadados/ficha_catalografica.pdf), disponível na pasta de [`metadados`](../blob/master/metadados). Sendo assim, não precisa ser alterado diretamente. |
 | [`1-pre-textuais/folha_aprovacao.tex`](../blob/master/1-pre-textuais/folha_aprovacao.tex) | Não | É um elemento obrigatório, e pode ser customizado pelo arquivo de configuração de [`config/informacoes_gerais.tex`](../blob/master/config/informacoes_gerais.tex), não precisa ser alterado diretamente. |
-| [`1-pre-textuais/abstract.tex`](../blob/master/1-pre-textuais/abstract.tex) | Sim | É um elemento obrigatório, e pode ser customizado pelo arquivo de configuração de [`metadata/informacoes_gerais.tex`](../blob/master/config/informacoes_gerais.tex), não precisa ser alterado diretamente.|
-| [`1-pre-textuais/agradecimentos.tex`](../blob/master/1-pre-textuais/agradecimentos.tex) | Não | |
-| [`1-pre-textuais/dedicatoria.tex`](../blob/master/1-pre-textuais/dedicatoria.tex) | Não | |
-| [`1-pre-textuais/epigrafe.tex`](../blob/master/1-pre-textuais/epigrafe.tex) | Não | |
-| [`1-pre-textuais/lista_figuras.tex`](../blob/master/1-pre-textuais/lista_figuras.tex) | Não | |
-| [`1-pre-textuais/lista_siglas.tex`](../blob/master/1-pre-textuais/lista_siglas.tex) | Não | |
-| [`1-pre-textuais/lista_tabelas.tex`](../blob/master/1-pre-textuais/lista_tabelas.tex) | Não | |
-| [`1-pre-textuais/resumo.tex`](../blob/master/1-pre-textuais/resumo.tex) | Não | |
-| [`1-pre-textuais/sumario.tex`](../blob/master/1-pre-textuais/sumario.tex) | Não | |
+| [`1-pre-textuais/dedicatoria.tex`](../blob/master/1-pre-textuais/dedicatoria.tex) | Sim | É um elemento opcional, mas se for escolhido para ser utilizado, deve ser customizado com a dedicatória do trabalho |
+| [`1-pre-textuais/agradecimentos.tex`](../blob/master/1-pre-textuais/agradecimentos.tex) | Sim | É um elemento opcional, mas se for escolhido para ser utilizado, deve ser customizado com o agradecimento do trabalho |
+| [`1-pre-textuais/epigrafe.tex`](../blob/master/1-pre-textuais/epigrafe.tex) | Sim | É um elemento opcional, mas se for escolhido para ser utilizado, deve ser customizado com a epígrafe do trabalho |
+| [`1-pre-textuais/resumo.tex`](../blob/master/1-pre-textuais/resumo.tex) | Sim  | É um elemento obrigatório, e deve ser customizado diretamente no arquivo. |
+| [`1-pre-textuais/abstract.tex`](../blob/master/1-pre-textuais/abstract.tex) | Sim | É um elemento obrigatório, e deve ser customizado diretamente no arquivo. |
+| [`1-pre-textuais/lista_figuras.tex`](../blob/master/1-pre-textuais/lista_figuras.tex) | Não | É um elemento opcional (mas fortemente recomendado), mas se for escolhido para ser utilizado, será criado automaticamente a partir das figuras inseridas no texto. Não deve ser customizado. |
+| [`1-pre-textuais/lista_tabelas.tex`](../blob/master/1-pre-textuais/lista_tabelas.tex) | Não | É um elemento opcional (mas fortemente recomendado), mas se for escolhido para ser utilizado, será criado automaticamente a partir das tabelas inseridas no texto. Não deve ser customizado. |
+| [`1-pre-textuais/lista_siglas.tex`](../blob/master/1-pre-textuais/lista_siglas.tex) | Sim | É um elemento opcional, mas se for escolhido para ser utilizado, deve ser customizado diretamente no arquivo |
+| [`1-pre-textuais/sumario.tex`](../blob/master/1-pre-textuais/sumario.tex) | Não | É um elemento obrigatório, mas será criado automaticamente a partir das Seções definidas no texto. Não deve ser customizado. |
 | [`2-textos/conclusao.tex`](../blob/master/2-textos/conclusao.tex) | Não | |
 | [`2-textos/desenvolvimento_trabalho.tex`](../blob/master/2-textos/desenvolvimento_trabalho.tex) | Não | |
 | [`2-textos/experimentos.tex`](../blob/master/2-textos/experimentos.tex) | Não | |
