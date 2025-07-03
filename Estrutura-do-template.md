@@ -19,7 +19,7 @@ Esses são os diretórios existentes no template, juntamente com sua descrição
 Esses são os principais arquivos existentes no template, juntamente com sua descrição/objetivos e se tem necessidade ou não de serem alterados.
 
 > [!IMPORTANT]
-> O detalhamento sobre quais os arquivos obrigatórios e opcionais do documento, estão disponíveis no [Manual para elaboração e normalização de trabalhos acadêmicos do SIBI](https://drive.google.com/file/d/1IfNy51_qMf8cXEabOlm1U6zMXcH10FWL/view?usp=sharing), nas Seções 3 ESTRUTURA DO TRABALHO ACADÊMICO; 3.1.1 Capa; 3.2.1.1 Elementos essenciais, 3.2.1.2 Elementos opcionais e 3.2.3 PARTE PÓS-TEXTUAL 
+> O detalhamento sobre quais os arquivos obrigatórios e opcionais do documento, estão disponíveis no [Manual para elaboração e normalização de trabalhos acadêmicos do SIBI](https://drive.google.com/file/d/1IfNy51_qMf8cXEabOlm1U6zMXcH10FWL/view?usp=sharing), nas Seções: 3 ESTRUTURA DO TRABALHO ACADÊMICO; 3.1.1 Capa; 3.2.1.1 Elementos essenciais, 3.2.1.2 Elementos opcionais e 3.2.3 PARTE PÓS-TEXTUAL 
 
 | Diretório | Precisa alterar? | Descrição/Objetivo |
 |---------  | :--------------: |---------------     |
