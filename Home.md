@@ -42,7 +42,7 @@ Dentre as maneiras possíveis para colaborar com o projeto, podemos destacar:
 
 1. Avaliar o formato atual do texto gerado pelo projeto (pode ser olhando o arquivo [`documento.pdf`](documento.pdf), na raiz do repositório);
 1. Verificar se ja existe uma issue aberta ou em execução para solucionar o problema;
-1. Caso não exista, [abrir um issue](issues) para que o problema possa ser endereçado.
+1. Caso não exista, [abrir um issue](../issues) para que o problema possa ser endereçado.
 
 ### Resolver alguma das issues abertas 
 
