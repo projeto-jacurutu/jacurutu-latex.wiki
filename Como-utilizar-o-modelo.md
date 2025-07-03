@@ -44,7 +44,7 @@ Para isso, basta acessar a página de release do projeto, e baixar a última ver
 
 ## Configuração necessária
 
-A parte de citações e bibliografia utilizando o [Pacote Citation Style Language](Pacote-citation-style-language) so funciona utilizando o gerador de documento LuaLaTeX. no Para executar o template, poderá ser necessário definir que a ferramenta de geração do documento seja o LuaLaTeX ao invés da configuração padrão do PdfLaTeX. 
+A parte de citações e bibliografia utilizando o [Pacote Citation Style Language](Pacote-citation-style-language) so funciona utilizando o gerador de documento LuaLaTeX. no Para executar o template. É esperado que essa configuralçao esteja feita ao copiar o projeto pelo Overleaf, mas se tiver baixado o template, e esteja inserindo em um projeto em branco, poderá ser necessário definir que a ferramenta de geração do documento seja o LuaLaTeX ao invés da configuração padrão do PdfLaTeX. 
 
 Caso a parte de bibliografia não esteja sendo gerada, será necessário executar os seguintes passos no projeto que se está trabalhando:
 
