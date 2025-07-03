@@ -15,3 +15,39 @@ Esses são os diretórios existentes no template, juntamente com sua descrição
 | [`metadados`](../blob/master/metadados)               |  Diretório que contém arquivos que podem ser incluídos no texto, como a ficha catalográfica, anexos e apéndices.|
 
 # Principais arquivos
+
+Esses são os principais arquivos existentes no template, juntamente com sua descrição/objetivos e se tem necessidade ou não de serem alterados.
+
+| Diretório | Precisa alterar? | Descrição/Objetivo |
+|---------  | :--------------: |---------------     |
+| [`documento.tex`](../blob/master/) | Não | |
+| [`1-pre-textuais/abstract.tex`](../blob/master/1-pre-textuais/abstract.tex) | Não | |
+| [`1-pre-textuais/agradecimentos.tex`](../blob/master/1-pre-textuais/agradecimentos.tex) | Não | |
+| [`1-pre-textuais/capa.tex`](../blob/master/1-pre-textuais/capa.tex) | Não | |
+| [`1-pre-textuais/dedicatoria.tex`](../blob/master/1-pre-textuais/dedicatoria.tex) | Não | |
+| [`1-pre-textuais/epigrafe.tex`](../blob/master/1-pre-textuais/epigrafe.tex) | Não | |
+| [`1-pre-textuais/ficha_catalografica.tex`](../blob/master/1-pre-textuais/ficha_catalografica.tex) | Não | |
+| [`1-pre-textuais/folha_aprovacao.tex`](../blob/master/1-pre-textuais/folha_aprovacao.tex) | Não | |
+| [`1-pre-textuais/folha_rosto.tex`](../blob/master/1-pre-textuais/folha_rosto.tex) | Não | |
+| [`1-pre-textuais/lista_figuras.tex`](../blob/master/1-pre-textuais/lista_figuras.tex) | Não | |
+| [`1-pre-textuais/lista_siglas.tex`](../blob/master/1-pre-textuais/lista_siglas.tex) | Não | |
+| [`1-pre-textuais/lista_tabelas.tex`](../blob/master/1-pre-textuais/lista_tabelas.tex) | Não | |
+| [`1-pre-textuais/resumo.tex`](../blob/master/1-pre-textuais/resumo.tex) | Não | |
+| [`1-pre-textuais/sumario.tex`](../blob/master/1-pre-textuais/sumario.tex) | Não | |
+| [`2-textos/conclusao.tex`](../blob/master/2-textos/conclusao.tex) | Não | |
+| [`2-textos/desenvolvimento_trabalho.tex`](../blob/master/2-textos/desenvolvimento_trabalho.tex) | Não | |
+| [`2-textos/experimentos.tex`](../blob/master/2-textos/experimentos.tex) | Não | |
+| [`2-textos/introducao.tex`](../blob/master/2-textos/introducao.tex) | Não | |
+| [`2-textos/metodologia.tex`](../blob/master/2-textos/metodologia.tex) | Não | |
+| [`2-textos/proposta_de_pesquisa.tex`](../blob/master/2-textos/proposta_de_pesquisa.tex) | Não | |
+| [`2-textos/referencial_teorico.tex`](../blob/master/2-textos/referencial_teorico.tex) | Não | |
+| [`2-textos/resultados.tex`](../blob/master/2-textos/resultados.tex) | Não | |
+| [`2-textos/trabalhos_relacionados.tex`](../blob/master/2-textos/trabalhos_relacionados.tex) | Não | |
+| [`3-pos-textuaisinstituto-brasileiro-de-informacao-em-ciencia-e-tecnologia-abnt.csl`](../blob/master/3-pos-textuaisinstituto-brasileiro-de-informacao-em-ciencia-e-tecnologia-abnt.csl) | Não | |
+| [`3-pos-textuaisreferencias_bibliograficas.bib`](../blob/master/3-pos-textuaisreferencias_bibliograficas.bib) | Não | |
+| [`3-pos-textuaisreferencias.tex`](../blob/master/3-pos-textuaisreferencias.tex) | Não | |
+| [`config/config/configuracoes.tex`](../blob/master/config/config/configuracoes.tex) | Não | |
+| [`config/informacoes_gerais.tex`](../blob/master/config/informacoes_gerais.tex) | Não | |
+| [`figuras/metodologia.png`](../blob/master/figuras/metodologia.png) | Não | |
+| [`figuras/mlapplications.png`](../blob/master/figuras/mlapplications.png) | Não | |
+| [`figuras/template/logo_capa.svg`](../blob/master/figuras/template/logo_capa.svg) | Não | |
