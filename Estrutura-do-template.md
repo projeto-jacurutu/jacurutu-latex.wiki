@@ -18,6 +18,9 @@ Esses são os diretórios existentes no template, juntamente com sua descrição
 
 Esses são os principais arquivos existentes no template, juntamente com sua descrição/objetivos e se tem necessidade ou não de serem alterados.
 
+> [INPORTANT]
+> O detalhamento sobre quais os arquivos obrigatórios e opcionais do documento, estão disponíveis no manual do SIBI, nas Seções 3 ESTRUTURA DO TRABALHO ACADÊMICO; 3.1.1 Capa; 3.2.1.1 Elementos essenciais, 3.2.1.2 Elementos opcionais e 3.2.3 PARTE PÓS-TEXTUAL 
+
 | Diretório | Precisa alterar? | Descrição/Objetivo |
 |---------  | :--------------: |---------------     |
 | [`documento.tex`](../blob/master/) | Não | É o principal arquivo LaTeX e espinha dorsal do projeto. Se não for alterado, terá a mesma estrutura do modelo, mas elementos de texto podem/devem ser incluídos ou removidos através desse documento |
