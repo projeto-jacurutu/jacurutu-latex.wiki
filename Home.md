@@ -16,7 +16,7 @@ O Template se diferencia dos outros templates existentes por três motivos relav
 
 2 - Por ser um template LaTeX dissertação do PPGI da UFRJ aberto, de uso e manutenção simplificado. Como a formatação e estrutura do texto dos trabalhos de mestrado, doutorado e graduação são parecidas e com o template possui em formato aberto, a adaptação é viável e bem simplificada;
 
-3 - Por já ter sido construído desde o início em um formato de controle de mudanças, baseados na utilização de [issues](../issues) e [releases](../releases), na tentativa de tonar esse processo manutenível.
+3 - Por já ter sido construído desde o início em um formato de controle de mudanças, baseados na utilização de [issues](../issues) e [releases](../releases), na tentativa de tornar esse processo manutenível.
 
 ## Ideia do projeto
 
