@@ -5,6 +5,7 @@ Pacote utilizado para cria o índice do documento, que é um elemento opcional.
 
 > [!NOTE]
 > Uma vez configurado, não é necessário realizar ajustes no texto. Essa ajuste já virá configurado por padrão
+
 > [!IMPORTANT]
 > O seu funcionamento é automático depende da realização de marcações no corpo do texto.
 
