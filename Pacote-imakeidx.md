@@ -28,5 +28,8 @@ A configuração foi feita no arquivo inicial de configurações: [`config/confi
 
 ## Exemplo de uso
 ```tex
-Como apresentado em \cite{mohri2018foundations}, com o resultado do desenvolvimento das tecnologias web, das redes sociais\index{redes sociais} e dispositivos móveis\index{dispositivos móveis}, ocorreu uma verdadeira explosão no crescimento dos dados\index{dados}. 
+Como apresentado em \cite{mohri2018foundations}, com o resultado do desenvolvimento 
+das tecnologias web, das redes sociais\index{redes sociais} e 
+dispositivos móveis\index{dispositivos móveis}, 
+ocorreu uma verdadeira explosão no crescimento dos dados\index{dados}. 
 ```
