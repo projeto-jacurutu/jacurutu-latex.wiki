@@ -20,12 +20,13 @@ Configura o indice do documento, se for utilizado. Sua configuração padrão n�
 A configuração foi feita no arquivo inicial de configurações: [`config/configuracao.tex`](../blob/master/config/configuracoes.tex) e exemplos de sua utilização podem ser vistos em [`2-textos/introducao.tex`](../blob/master/2-textos/introducao.tex), [`2-textos/metodologia.tex`](../blob/master/2-textos/metodologia.tex), [`2-textos/desenvolvimento_trabalho.tex`](../blob/master/2-textos/desenvolvimento_trabalho.tex), [`2-textos/proposta_de_pesquisa.tex`](../blob/master/2-textos/proposta_de_pesquisa.tex) e em [`2-textos/experimentos.tex`](../blob/master/2-textos/experimentos.tex)
 
 # Utilização básica
-## Durante sua confguração, em [`config/configuracao.tex`](../blob/master/config/configuracoes.tex)
+## Durante sua confguração
+```tex
 \usepackage{imakeidx} % Pacote para criar o índice
 \makeindex[columns=3] % Configura quantidade de colunas do índice
 ```
 
-#Exemplo de uso
+##Exemplo de uso
 ```tex
 Como apresentado em \cite{mohri2018foundations}, com o resultado do desenvolvimento das tecnologias web, das redes sociais\index{redes sociais} e dispositivos móveis\index{dispositivos móveis}, ocorreu uma verdadeira explosão no crescimento dos dados\index{dados}. 
 ```
