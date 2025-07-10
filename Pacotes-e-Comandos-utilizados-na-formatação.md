@@ -22,6 +22,7 @@ Pacotes que foram utilizados para atender alguma norma do manual
 * [[titletoc|pacote-titletoc]]: Pacote para formatar sumário, lista de figuras e tabelas
 * [[titlesec|pacote-titlesec]]: Pacote para formatar os títulos e seções no texto
 * [[citation-style-language|Pacote-citation-style-language]]: Pacote para formatar as citações e referência bibliográficas no estilo IBICT
+* [[imakeidk|Pacote-imakeidx]]: Pacote para criar o indice do texto (opcional)
 
 ## Pacotes básicos do LaTeX (utilizados na maioria dos textos)
 
