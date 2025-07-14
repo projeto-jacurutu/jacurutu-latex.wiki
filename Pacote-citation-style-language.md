@@ -10,6 +10,9 @@ Pacote tem por objetivo utilizar a linguagem de formatações de referencias bib
 > [!IMPORTANT]
 > Para utilizar esse pacote é necessário gerar o PDF do documento através da ferramenta LuaTeX ao invés de utilizar o PdfTeX. Essa configuração pode ser feita tanto em uma distribuição LaTeX local (como a TexLive), quanto no Overleaf.
 
+> [!CAUTION]
+> O pacote CSL é muito restritivo quanto ao formato das entradas de bibliografia feitos no arquivo bib. Caso o pacote não consiga resolver um erro, ele não inmprime as referencias bibliograficas do documento. É preciso identificar qual a(s) entrada(s) com problema(s) e realizar a correção, para que a impressão das referências volte a funcionar.
+
 > [!IMPORTANT]
 > A pedido da equipe da biblioteca do NCE, foi utilizado o estilo Instituto Brasileiro de Informação em Ciência e Tecnologia  - ABNT (autoria completa), mantido pelo IBICT e seu estilo esta disponível em [Instituto Brasileiro de Informação em Ciência e Tecnologia - ABNT (autoria completa)](https://www.zotero.org/styles?q=id%3Ainstituto-brasileiro-de-informacao-em-ciencia-e-tecnologia-abnt). Esse possui uma formatação unificada para os diversos tipos de documentos, e está dentro das normas ABNT de referências bibliográficas.
 
