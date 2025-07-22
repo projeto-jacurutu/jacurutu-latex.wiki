@@ -61,4 +61,4 @@ Algumas coisas que podem ser melhoradas seriam:
 
 A melhor forma de colaborar é assumindo algum dos issues do projeto, e para isso basta:
 
-1. Submeter através de um push, um novo pull request com a solução implementada. O nome da branch do pull request deve referenciar o número da issue que está sendo tratada. Ex: 1-Ajustes_titulo_sumario
+1. Submeter através de um push, um novo [Pull Request](../pulls) com a solução implementada. O nome da branch do pull request deve referenciar o número da issue que está sendo tratada. Ex: 1-Ajustes_titulo_sumario
