@@ -44,6 +44,19 @@ Dentre as maneiras possíveis para colaborar com o projeto, podemos destacar:
 1. Verificar se ja existe uma [um ticket](../issues?q=is:issue) aberto, fechado ou em execução, bem como qual o contexto dele, para entender sua abertura de uma nova issue/ticket é válida;
 1. Caso não exista, [abrir um issue/ticket](../issues/new?q=is:issue) para que o problema possa ser endereçado.
 
+### Melhorar a documentação do projeto
+
+[Abrir um issue/ticket](../issues/new?q=is:issue) e registrar melhorar de alguma forma a documentação do projeto
+
+### Sugerir uma maneira mais simples, para fazer algo que o template já faz
+
+Informar através de [uma issue/ticket](../issues/new?q=is:issue)e um [Pull Request](../pulls), com uma sugestão mais simples ou elegante, para fazer alguma coisa que o template já faz.
+
+Algumas coisas que podem ser melhoradas seriam: 
+* Utilizar o comando /appendix para definir alguns dos elementos pós textuais (talvez com o pacote appendix do LaTeX)
+* Tornar a formatação dos elementos de (capítulo, seção, subsessção) no texto, algo mais flexível
+* Sugerir ajustes na estrutura do projeto
+
 ### Resolver alguma das issues abertas 
 
 A melhor forma de colaborar é assumindo algum dos issues do projeto, e para isso basta:
