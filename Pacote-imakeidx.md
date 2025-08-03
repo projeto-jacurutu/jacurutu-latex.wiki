@@ -4,7 +4,10 @@ Pacote utilizado para cria o índice do documento, que é um elemento opcional.
 * Manual do pacote: http://mirrors.ctan.org/macros/latex/contrib/imakeidx/imakeidx.pdf
 
 > [!NOTE]
-> Uma vez configurado, não é necessário realizar ajustes no texto. Essa ajuste já virá configurado por padrão
+> Uma vez configurado, não é necessário realizar ajustes no texto. Essa ajuste já virá configurado por padrão> 
+
+[!NOTE]
+> Uma arquivo de estilo [`config/estilo-indice.ist`](../blob/master/config/estilo-indice.tex) foi criado, para agrupar os itens do índice por letra
 
 > [!IMPORTANT]
 > O seu funcionamento é automático depende da realização de marcações usando o comando \index no corpo do texto.
@@ -23,7 +26,7 @@ A configuração foi feita no arquivo inicial de configurações: [`config/confi
 ## Durante sua confguração
 ```tex
 \usepackage{imakeidx} % Pacote para criar o índice
-\makeindex[columns=3] % Configura quantidade de colunas do índice
+\makeindex[columns=3, options= -s config/estilo-indice.ist] % Configura quantidade de colunas do índice e o arquivo de estilo usado
 ```
 
 ## Exemplo de uso
