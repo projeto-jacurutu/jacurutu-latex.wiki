@@ -1,8 +1,8 @@
 # Informações importantes
 Pacote utilizado para criar blocos de textos recuados.
 
-* Página do pacote: [https://ctan.org/pkg/quoting](https://ctan.org/pkg/quoting)
-* Manual do pacote: https://br.mirrors.cicku.me/ctan/macros/latex/contrib/quoting/quoting.pdf
+* Página do pacote: [https://ctan.org/pkg/epigraph](https://ctan.org/pkg/epigraph)
+* Manual do pacote: http://mirrors.ctan.org/macros/latex/contrib/epigraph/epigraph.pdf
 > [!NOTE]
 > Esse recurso já vem configurado e com isso não é necessário realizar configurações no texto de quem utiliza o template, a não ser que queira utilizar esse tipo de recurso em outro ponto do seu próprio texto.
 
@@ -28,7 +28,5 @@ No template foram utilizados basicamente em elementos pré-textuais:
 
 ```tex
 %Exemplo de utilização na dedicatória
-\begin{quoting}[leftmargin=6.5cm, rightmargin=1cm]
-    Dedico esse trabalho ao meus pais, por todo amor, dedicação e compreensão. Amo vocês.
-\end{quoting}
+\epigraph{\normalsize Dedico esse trabalho ao meus pais, por todo amor, dedicação e compreensão. Amo vocês.}
 ```
