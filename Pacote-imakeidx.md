@@ -1,13 +1,14 @@
 # Informações importantes
 Pacote utilizado para cria o índice do documento, que é um elemento opcional.
+
+Uma arquivo de estilo [`config/estilo-indice.ist`](../blob/master/config/estilo-indice.ist) foi criado, para agrupar os itens do índice por letra
+
+
 * Página do pacote: https://ctan.org/pkg/imakeidx
 * Manual do pacote: http://mirrors.ctan.org/macros/latex/contrib/imakeidx/imakeidx.pdf
 
 > [!NOTE]
 > Uma vez configurado, não é necessário realizar ajustes no texto. Essa ajuste já virá configurado por padrão> 
-
-[!NOTE]
-> Uma arquivo de estilo [`config/estilo-indice.ist`](../blob/master/config/estilo-indice.ist) foi criado, para agrupar os itens do índice por letra
 
 > [!IMPORTANT]
 > O seu funcionamento é automático depende da realização de marcações usando o comando \index no corpo do texto.
