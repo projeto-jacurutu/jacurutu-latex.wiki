@@ -1,5 +1,7 @@
 # Informações importantes
-Pacote utilizado para criar blocos de textos recuados.
+Pacote utilizado para criar blocos de epígrafe (citações diretas com dados informações do autor) com textos recuados. 
+
+O recurso do texto recuado também foi utilizado em outros lugares do template, como nas folhas de rosto e de aprovação.
 
 * Página do pacote: [https://ctan.org/pkg/epigraph](https://ctan.org/pkg/epigraph)
 * Manual do pacote: http://mirrors.ctan.org/macros/latex/contrib/epigraph/epigraph.pdf
