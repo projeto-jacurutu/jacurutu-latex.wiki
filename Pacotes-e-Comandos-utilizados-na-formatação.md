@@ -17,7 +17,7 @@ Pacotes que foram utilizados para atender alguma norma do manual
 * [[fancyhdr|pacote-fancyhdr]]: Move a paginação para a parte superior direita
 * [[geometry|pacote-geometry]]: Usado para definir as margens do documento
 * [[pdfpages|pacote-pdfpages]]: Usado para incluir paginas pdf no documento (ficha catalográfica)
-* [[quoting|pacote-quoting]]: Usado para recuar um bloco de texto, nas folhas de rosto, de aprovação e no epígrafe
+* [[quoting|pacote-epigraph]]: Usado para recuar um bloco de texto, nas folhas de rosto, de aprovação e no epígrafe
 * [[setspace|pacote-setspace]]: Usado para definir espaçamento entre linhas no texto
 * [[titletoc|pacote-titletoc]]: Pacote para formatar sumário, lista de figuras e tabelas
 * [[titlesec|pacote-titlesec]]: Pacote para formatar os títulos e seções no texto
