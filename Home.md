@@ -50,7 +50,7 @@ Dentre as maneiras possíveis para colaborar com o projeto, podemos destacar:
 
 ### Sugerir uma maneira mais simples, para fazer algo que o template já faz
 
-Informar através de [uma issue/ticket](../issues/new?q=is:issue)e um [Pull Request](../pulls), com uma sugestão mais simples ou elegante, para fazer alguma coisa que o template já faz.
+Informar através de [uma issue/ticket](../issues/new?q=is:issue) e um [Pull Request](../pulls), com uma sugestão mais simples ou elegante, para fazer alguma coisa que o template já faz.
 
 Algumas coisas que podem ser melhoradas seriam: 
 * Utilizar o comando /appendix para definir alguns dos elementos pós textuais (talvez com o pacote appendix do LaTeX)
