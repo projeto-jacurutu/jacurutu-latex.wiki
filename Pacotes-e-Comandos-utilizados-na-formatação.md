@@ -33,12 +33,8 @@ Pacotes de uso genérico, que são comumente utilizados por vários templates La
 * [[microtype|pacote-microtype]]: Usado na melhoria de justificação (alinhamento) de texto
 * [[float|pacote-float]]: Necessario para posicionar as figuras e tabelas de forma flutuante
 * [[graphicx|pacote-graphicx]]: Permite adicionar figuras nos formato gif, jpeg, pdf, entre outros
-* [[svg|pacote-svg]]: Permite adicionar figuras no formato svg
 * [[opensans|pacote-opensans]]: Pacote da fonte utilizada no texto
-* [[lscape|pacote-lscape]]: Permite colocar um conteudo em formato paisagem (rotacionar)
 * [[url|pacote-url]]: Usado para formatar URLs no texto
 * [[enumitem|pacote-enumitem]]: Permite alterar a formatação das listas enumeradas 
-* [[booktabs|pacote-booktabs]]: Usado para personalizar elementos em tabelas, como \toprule e \midrule
-* [[arydshln|pacote-arydshln]]: Usado para personalizar elementos em tabelas, como \cdashline (linha pontilhada)
 * [[amsmath|pacote-amsmath]]: Usado nas referencias de equações, através do comando \eqref
 * [[hyperref|pacote-hyperref]]: Criar links internos no documento
