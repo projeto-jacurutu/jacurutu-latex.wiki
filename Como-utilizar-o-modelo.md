@@ -1,6 +1,6 @@
 - [Utilizando diretamente do Overleaf](#utilizando-diretamente-do-overleaf)
   * [Criando uma cópia do template no Overleaf](#criando-uma-cópia-do-template-no-overleaf)
-  * [Configuração necessária](#configura--o-necessária)
+  * [Configuração necessária](#configuração-necessária)
 - [Utilizando diretamente em um Sistema Operacional Linux](#utilizando-diretamente-em-um-sistema-operacional-linux)
   * [Softwares utilizados e suas dependências](#softwares-utilizados-e-suas-dependências)
   * [Ambiente testado](#ambiente-testado)
