@@ -4,11 +4,11 @@
 - [Utilizando diretamente em um Sistema Operacional Linux](#utilizando-diretamente-em-um-sistema-operacional-linux)
   * [Softwares utilizados e suas dependências](#softwares-utilizados-e-suas-depend-ncias)
   * [Ambiente testado](#ambiente-testado)
-- [Como obter uma cópia do template](#como-obter-uma-c-pia-do-template)
-  * [Baixando uma cópia do overleaf](#baixando-uma-c-pia-do-overleaf)
-  * [Obtendo através do projeto no github](#obtendo-atrav-s-do-projeto-no-github)
+- [Como obter uma cópia do template](#como-obter-uma-cópia-do-template)
+  * [Baixando uma cópia do overleaf](#baixando-uma-cópia-do-overleaf)
+  * [Obtendo através do projeto no github](#obtendo-através-do-projeto-no-github)
     + [Clonando o projeto](#clonando-o-projeto)
-    + [Baixando o último release disponibilizado](#baixando-o--ltimo-release-disponibilizado)
+    + [Baixando o último release disponibilizado](#baixando-o-último-release-disponibilizado)
 
 # Utilizando diretamente do Overleaf
 
