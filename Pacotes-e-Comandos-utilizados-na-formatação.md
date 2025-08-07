@@ -21,6 +21,8 @@ Pacotes que foram utilizados para atender alguma norma do manual
 * [[setspace|pacote-setspace]]: Usado para definir espaçamento entre linhas no texto
 * [[titletoc|pacote-titletoc]]: Pacote para formatar sumário, lista de figuras e tabelas
 * [[titlesec|pacote-titlesec]]: Pacote para formatar os títulos e seções no texto
+* [[hyphenat|pacote-hyphenat]]: Pacote para evitar a hifenização (separação de sílabas) nas quebras de linhas.
+* [[ragged2e|pacote-ragged2e]]: Pacote para usar alinhamento justificado em textos.
 * [[citation-style-language|Pacote-citation-style-language]]: Pacote para formatar as citações e referência bibliográficas no estilo IBICT
 * [[imakeidk|Pacote-imakeidx]]: Pacote para criar o indice do texto (opcional)
 
