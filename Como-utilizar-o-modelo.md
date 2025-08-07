@@ -1,3 +1,15 @@
+- [Utilizando diretamente do Overleaf](#utilizando-diretamente-do-overleaf)
+  * [Criando uma cópia do template no Overleaf](#criando-uma-c-pia-do-template-no-overleaf)
+  * [Configuração necessária](#configura--o-necess-ria)
+- [Utilizando diretamente em um Sistema Operacional Linux](#utilizando-diretamente-em-um-sistema-operacional-linux)
+  * [Softwares utilizados e suas dependências](#softwares-utilizados-e-suas-depend-ncias)
+  * [Ambiente testado](#ambiente-testado)
+- [Como obter uma cópia do template](#como-obter-uma-c-pia-do-template)
+  * [Baixando uma cópia do overleaf](#baixando-uma-c-pia-do-overleaf)
+  * [Obtendo através do projeto no github](#obtendo-atrav-s-do-projeto-no-github)
+    + [Clonando o projeto](#clonando-o-projeto)
+    + [Baixando o último release disponibilizado](#baixando-o--ltimo-release-disponibilizado)
+
 # Utilizando diretamente do Overleaf
 
 ## Criando uma cópia do template no Overleaf
