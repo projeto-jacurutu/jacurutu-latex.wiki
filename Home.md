@@ -12,7 +12,7 @@ Por que um novo modelo?
 
 O Modelo se diferencia dos outros modelos existentes por três motivos relavantes:
 
-1 - Apesar de existirem diversos modelos em diversos cursos e programas de pós graduação da UFRJ, todos (que encontrei) estavam defasados. Esse modelo foi construído em parceria com a equipe da biblioteca do NCE. Está atualizado com as últimas regras estabelecido no manual de trabalhos acadêmicos da UFRJ estabelecido pelo SIBI (https://www.sibi.ufrj.br/index.php/inicio/700-atualizacao-do-manual-de-trabalhos-academicos-da-ufrj), e o manual está disponível em: [Manual da padronização](https://drive.google.com/file/d/1IfNy51_qMf8cXEabOlm1U6zMXcH10FWL/view?usp=sharing);
+1 - Apesar de existirem diversos modelos em diversos cursos de graduação e programas de pós graduação na UFRJ, todos (que encontrei) estavam defasados. Esse modelo foi construído em parceria com a equipe da biblioteca do NCE. Está atualizado com as últimas regras estabelecido no manual de trabalhos acadêmicos da UFRJ estabelecido pelo SIBI (https://www.sibi.ufrj.br/index.php/inicio/700-atualizacao-do-manual-de-trabalhos-academicos-da-ufrj), e o manual está disponível em: [Manual da padronização](https://drive.google.com/file/d/1IfNy51_qMf8cXEabOlm1U6zMXcH10FWL/view?usp=sharing);
 
 2 - Por ser um modelo LaTeX para trabalhos acadêmicos da UFRJ aberto, de uso e manutenção simplificado. Como a formatação e estrutura do texto dos trabalhos de mestrado, doutorado e graduação são parecidas e com o modelo possui em formato aberto, a adaptação é viável e bem simplificada;
 
