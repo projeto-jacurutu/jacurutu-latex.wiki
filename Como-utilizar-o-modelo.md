@@ -77,4 +77,4 @@ git clone https://github.com/sauloaalmeida/modelo-guiado-trabalhos-academicos-uf
 ```
 
 ### Baixando o último release disponibilizado
-Para isso, basta acessar a página de releases do projeto, e baixar a última versão disponível
+Para isso, basta acessar a página de [releases](../releases) do projeto, e baixar a última versão disponível
