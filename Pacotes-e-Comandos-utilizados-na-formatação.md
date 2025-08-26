@@ -1,6 +1,6 @@
 # Formatações
 
-Foram utilizados comandos nativos e diversos pacotes para formatar o template da forma mais simples e sem utilizar macros complicadas. Seguem os principais comandos e pacotes utilizados para atender os padrões no manual, e para de uso comum em documentos LaTeX, bem como detalhamento de suas utilizações no template.
+Foram utilizados comandos nativos e diversos pacotes para formatar o modelo da forma mais simples e sem utilizar macros complicadas. Seguem os principais comandos e pacotes utilizados para atender os padrões no manual, e para de uso comum em documentos LaTeX, bem como detalhamento de suas utilizações no modelo.
 
 ## Formatações utilizando comandos nativos para atender o manual do SIBI
 
@@ -28,7 +28,7 @@ Pacotes que foram utilizados para atender alguma norma do manual
 
 ## Pacotes básicos do LaTeX (utilizados na maioria dos textos)
 
-Pacotes de uso genérico, que são comumente utilizados por vários templates LaTeX
+Pacotes de uso genérico, que são comumente utilizados em documentos LaTeX
 
 * [[babel|pacote-babel]]: Usado por diversos pacotes para tradução de termos
 * [[color|pacote-color]]: Define nomenclaturas de cores que podem ser utilizadas em diversos pacotes
