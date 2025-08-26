@@ -1,10 +1,10 @@
 - [Utilizando diretamente do Overleaf](#utilizando-diretamente-do-overleaf)
-  * [Criando uma cópia do template no Overleaf](#criando-uma-cópia-do-template-no-overleaf)
+  * [Criando uma cópia do modelo no Overleaf](#criando-uma-cópia-do-modelo-no-overleaf)
   * [Configuração necessária](#configuração-necessária)
 - [Utilizando diretamente em um Sistema Operacional Linux](#utilizando-diretamente-em-um-sistema-operacional-linux)
   * [Softwares utilizados e suas dependências](#softwares-utilizados-e-suas-dependências)
   * [Ambiente testado](#ambiente-testado)
-- [Como obter uma cópia do template](#como-obter-uma-cópia-do-template)
+- [Como obter uma cópia do modelo](#como-obter-uma-cópia-do-modelo)
   * [Baixando uma cópia do overleaf](#baixando-uma-cópia-do-overleaf)
   * [Obtendo através do projeto no github](#obtendo-através-do-projeto-no-github)
     + [Clonando o projeto](#clonando-o-projeto)
@@ -12,11 +12,11 @@
 
 # Utilizando diretamente do Overleaf
 
-## Criando uma cópia do template no Overleaf
+## Criando uma cópia do modelo no Overleaf
 
 1 - Se autenticar no Overleaf com o seu usuário;
 
-2 - Acessar o template através do link: [Link do projeto no Overleaf](https://pt.overleaf.com/read/skzgbqxcvjhc#8a7eea)
+2 - Acessar o modelo através do link: [Link do projeto no Overleaf](https://pt.overleaf.com/read/skzgbqxcvjhc#8a7eea)
 
 3 - No projeto do Overleaf, abrir o menu de configurações do projeto, que fica localizado na parte superior, no lado esquerdo da tela:
 
@@ -29,7 +29,7 @@
 
 ## Configuração necessária
 
-A parte de citações e bibliografia utilizando o [Pacote Citation Style Language](Pacote-citation-style-language) so funciona utilizando o gerador de documento LuaLaTeX. no Para executar o template. É esperado que essa configuralçao esteja feita ao copiar o projeto pelo Overleaf, mas se tiver baixado o template, e esteja inserindo em um projeto em branco, poderá ser necessário definir que a ferramenta de geração do documento seja o LuaLaTeX ao invés da configuração padrão do PdfLaTeX. 
+A parte de citações e bibliografia utilizando o [Pacote Citation Style Language](Pacote-citation-style-language) so funciona utilizando o gerador de documento LuaLaTeX. no Para executar o modelo. É esperado que essa configuralçao esteja feita ao copiar o projeto pelo Overleaf, mas se tiver baixado o modelo, e esteja inserindo em um projeto em branco, poderá ser necessário definir que a ferramenta de geração do documento seja o LuaLaTeX ao invés da configuração padrão do PdfLaTeX. 
 
 Caso a parte de bibliografia não esteja sendo gerada, será necessário executar os seguintes passos no projeto que se está trabalhando:
 
@@ -52,10 +52,10 @@ Pacotes instalados diretamente do gerenciador de pacotes do sistema operacional
     * Texlive-full 2023.20240207-1
     * Texmaker 5.1.3
 
-# Como obter uma cópia do template
+# Como obter uma cópia do modelo
 ## Baixando uma cópia do overleaf
 
-1 - Como o template não foi adicionado à galeria do Overleaf (estou tentando adicionar), sem estar Logado no Overleaf, acesse o [Link do projeto somente leitura no Overleaf](https://pt.overleaf.com/read/skzgbqxcvjhc#8a7eea);
+1 - Como o modelo não foi adicionado à galeria do Overleaf (estou tentando adicionar), sem estar Logado no Overleaf, acesse o [Link do projeto somente leitura no Overleaf](https://pt.overleaf.com/read/skzgbqxcvjhc#8a7eea);
 
 2 - Acessar o "Menu", no canto superior esquerdo do projeto;
 
@@ -73,8 +73,8 @@ Pacotes instalados diretamente do gerenciador de pacotes do sistema operacional
 Dessa forma você terá acesso a última versão do projeto
 
 ```shell
-git clone https://github.com/sauloaalmeida/template-dissertacao-ppgi-ufrj.git
+git clone https://github.com/sauloaalmeida/modelo-guiado-trabalhos-academicos-ufrj.git
 ```
 
 ### Baixando o último release disponibilizado
-Para isso, basta acessar a página de release do projeto, e baixar a última versão disponível https://github.com/sauloaalmeida/template-dissertacao-ppgi-ufrj/releases
+Para isso, basta acessar a página de releases do projeto, e baixar a última versão disponível
