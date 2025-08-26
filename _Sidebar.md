@@ -1,5 +1,5 @@
 * [Página inicial](Home)
 * [Como utilizar o modelo](Como-utilizar-o-modelo)
-* [Pacotes e comandos utilizados na formatação do template](Pacotes-e-Comandos-utilizados-na-formatação)
-* [Estrutura do template](Estrutura-do-template)
+* [Pacotes e comandos utilizados na formatação do modelo](Pacotes-e-Comandos-utilizados-na-formatação)
+* [Estrutura do modelo](Estrutura-do-modelo)
 * [Materiais de referência](Materiais-de-referência)
