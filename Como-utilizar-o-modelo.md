@@ -73,7 +73,7 @@ Pacotes instalados diretamente do gerenciador de pacotes do sistema operacional
 Dessa forma você terá acesso a última versão do projeto
 
 ```shell
-git clone https://github.com/sauloaalmeida/modelo-guiado-trabalhos-academicos-ufrj.git
+git clone https://github.com/sauloaalmeida/modelo-guiado-trabalho-academico-ufrj.git
 ```
 
 ### Baixando o último release disponibilizado
