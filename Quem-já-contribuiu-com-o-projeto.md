@@ -1,4 +1,4 @@
-## Participantes bo projeto
+## Participantes do projeto
 
 Pessoas que colaboraram diretamente durante alguma etapa do projeto.
 
