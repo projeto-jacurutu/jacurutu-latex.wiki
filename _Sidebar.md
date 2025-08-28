@@ -6,4 +6,4 @@
 * [Pacotes e comandos utilizados na formatação do modelo](Pacotes-e-Comandos-utilizados-na-formatação)
 * [Estrutura do modelo](Estrutura-do-modelo)
 * [Materiais de referência](Materiais-de-referência)
-* [Contribuições do projeto](Contribuições-do-projeto)
+* [Quem já contribuiu com o projeto](Quem-j%C3%A1-contribuiu-com-o-projeto)
