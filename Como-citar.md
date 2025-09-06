@@ -7,3 +7,12 @@ ALMEIDA, Saulo Andrade; RIBEIRO, Tatiana de Sousa; SILVA, Mônica Ferreira da; M
 _**Obs: Exemplo do formato da data de acesso:** 27 abr. 2025._
 
 ## Citação bibtex
+
+```
+@software{Projeto_Jacurutu,
+   author = {Almeida, Saulo Andrade and Ribeiro, Tatiana de Sousa and da Silva, Mônica Ferreira and Marinho, Élton Carneiro},
+   license = {Apache-2.0},
+   title = {{Projeto Jacurutu: um modelo guiado para elaboração de trabalhos acadêmicos da UFRJ}},
+   url = {https://github.com/sauloaalmeida/modelo-guiado-trabalho-academico-ufrj}
+}
+```
