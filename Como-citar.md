@@ -12,7 +12,9 @@ _**Obs: Exemplo do formato da data de acesso:** 27 abr. 2025._
 @software{Projeto_Jacurutu,
    author = {Almeida, Saulo Andrade and Ribeiro, Tatiana de Sousa and da Silva, Mônica Ferreira and Marinho, Élton Carneiro},
    license = {Apache-2.0},
-   title = {{Projeto Jacurutu: um modelo guiado para elaboração de trabalhos acadêmicos da UFRJ}},
-   url = {https://github.com/sauloaalmeida/modelo-guiado-trabalho-academico-ufrj}
+   title = {Projeto Jacurutu: um modelo guiado para elaboração de trabalhos acadêmicos da UFRJ},
+   url = {https://github.com/sauloaalmeida/modelo-guiado-trabalho-academico-ufrj},
+   year={2015},
+   urldate = {2025-12-16}
 }
 ```
