@@ -1,13 +1,8 @@
-Caso deseje citar o projeto, pode usar alguma desses formatos de citação:
-
-## Citação texto plano
-
-ALMEIDA, Saulo Andrade; RIBEIRO, Tatiana de Sousa; SILVA, Mônica Ferreira da; MARINHO, Élton Carneiro. Projeto Jacurutu: um modelo guiado para elaboração de trabalhos acadêmicos da UFRJ. Rio de Janeiro, 2025. DOI:10.5281/zenodo.16969842. Disponível em: https://doi.org/10.5281/zenodo.16969842. Acesso em: DD mês. YYYY.
-
-_**Obs: Exemplo do formato da data de acesso:** 27 abr. 2025._
+Se julgar que esse modelo foi importante durante produção do seu trabalho e quiser ajudar em sua divulgação, uma citação para esse modelo pode ser feita na seção de metodologia do seu trabalho. Para isso, pode ser utilizada algum desses formatos de citação:
 
 ## Citação bibtex
 
+Uma citação em formato bibtex é a maneira mais simples para citar esse modelo. Basta adicionar a entrada bibitex que segue, no arquivo: 3-pos-textuais/referencias_bibliograficas.bib, ajustando o valor campo urldate para a data de acesso do arquivo no formato ano/mes/dia. Ex.: urldate = {2025/08/31}
 ```
 @software{Projeto_Jacurutu,
    author = {Almeida, Saulo Andrade and Ribeiro, Tatiana de Sousa and da Silva, Mônica Ferreira and Marinho, Élton Carneiro},
@@ -19,3 +14,9 @@ _**Obs: Exemplo do formato da data de acesso:** 27 abr. 2025._
    urldate = {YYYY-MM-DD}
 }
 ```
+
+## Citação texto plano
+
+ALMEIDA, Saulo Andrade; RIBEIRO, Tatiana de Sousa; SILVA, Mônica Ferreira da; MARINHO, Élton Carneiro. Projeto Jacurutu: um modelo guiado para elaboração de trabalhos acadêmicos da UFRJ. Rio de Janeiro, 2025. DOI:10.5281/zenodo.16969842. Disponível em: https://doi.org/10.5281/zenodo.16969842. Acesso em: DD mês. YYYY.
+
+_**Obs: Exemplo do formato da data de acesso:** 27 abr. 2025._
