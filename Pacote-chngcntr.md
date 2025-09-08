@@ -8,7 +8,7 @@ Pacote tem por objetivo alterar o comportamento dos contadores de elementos do d
 > Uma vez configurado, não é necessário realizar ajustes no texto. Essa ajuste já virá configurado por padrão
 
 > [!NOTE]
-> Apesar do pacote estar descontinuado, ele atende a demanda do template
+> Apesar do pacote estar descontinuado, ele atende a demanda do modelo
 
 
 # Motivo da utilização
@@ -20,7 +20,7 @@ O _document class_ **report** tem dois comportamentos que não são desejados co
 * Seção 3.2.1.2.5 - Lista de ilustrações, do Manual (Edição 8), página 27
 * Seção 3.2.1.2.6 - Lista de tabelas, do Manual (Edição 8), página 27
 
-# Onde foi utilizado no template
+# Onde foi utilizado no modelo
 A configuração foi feita no arquivo inicial de configurações: [`config/configuracao.tex`](../blob/master/config/configuracoes.tex) e não precisa realizar configurações no texto.
 
 # Utilização básica
