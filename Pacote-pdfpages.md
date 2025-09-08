@@ -17,7 +17,7 @@ Esse recurso também poderá ser utilizado durante outros momentos no texto (a d
 # Seção atendida do manual
 * Anexo C - Ficha Catalográfica, do Manual (Edição 8), página 117
 
-# Onde foi utilizado no template
+# Onde foi utilizado no modelo
 A configuração foi feita no arquivo inicial de configurações: [`config/configuracao.tex`](../blob/master/config/configuracoes.tex) e não precisa realizar configurações no texto.
 
 Para adicionaa sua ficha catalográfica, basta substituir a existente na pasta metadados: [`metadados/ficha_catalografica.pdf`](../blob/master/metadados/ficha_catalografica.pdf)
