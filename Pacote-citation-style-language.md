@@ -17,7 +17,7 @@ Pacote tem por objetivo utilizar a linguagem de formatações de referencias bib
 > A pedido da equipe da biblioteca do NCE, foi utilizado o estilo Instituto Brasileiro de Informação em Ciência e Tecnologia  - ABNT (autoria completa), mantido pelo IBICT e seu estilo esta disponível em [Instituto Brasileiro de Informação em Ciência e Tecnologia - ABNT (autoria completa)](https://www.zotero.org/styles?q=id%3Ainstituto-brasileiro-de-informacao-em-ciencia-e-tecnologia-abnt). Esse possui uma formatação unificada para os diversos tipos de documentos, e está dentro das normas ABNT de referências bibliográficas.
 
 > [!IMPORTANT]
-> O estilo utilizado precisou ser adicionado no template. Ele está sendo mantido na pasta de elementos pós-textuais em: [`3-pos-textuais/3-pos-textuais/instituto-brasileiro-de-informacao-em-ciencia-e-tecnologia-abnt.csl`](../blob/master/3-pos-textuais/3-pos-textuais/instituto-brasileiro-de-informacao-em-ciencia-e-tecnologia-abnt.csl), e se for necessário atualizar a sua versão, será necessário baixar uma nova definição no repositório do Zotero. Ele está sendo mantido na mesma pasta dos elementos e documentos relacionados com as referências bibliográficas
+> O estilo utilizado precisou ser adicionado no modelo. Ele está sendo mantido na pasta de elementos pós-textuais em: [`3-pos-textuais/3-pos-textuais/instituto-brasileiro-de-informacao-em-ciencia-e-tecnologia-abnt.csl`](../blob/master/3-pos-textuais/3-pos-textuais/instituto-brasileiro-de-informacao-em-ciencia-e-tecnologia-abnt.csl), e se for necessário atualizar a sua versão, será necessário baixar uma nova definição no repositório do Zotero. Ele está sendo mantido na mesma pasta dos elementos e documentos relacionados com as referências bibliográficas
 
 # Motivo da utilização
 Os estilos em CSL estão mais atualizados e permitem uma atualização simplificado para etilos de citação e referências bibliográficas.
@@ -26,7 +26,7 @@ Os estilos em CSL estão mais atualizados e permitem uma atualização simplific
 * Seção 3.2.3.1 - Referências, do Manual (Edição 8), página 29
 * Todo o Capítulo 4 - REGRAS GERAIS DE APRESENTAÇÃO DAS CITAÇÕES E DAS REFERÊNCIAS, (Edição 8), página 32
 
-# Onde foi utilizado no template
+# Onde foi utilizado no modelo
 A configuração foi feita no arquivo inicial de configurações: [`config/configuracao.tex`](../blob/master/config/configuracoes.tex) .
 
 # Utilização básica
