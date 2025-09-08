@@ -2,7 +2,7 @@
 
 Bem vindos a wiki do projeto modelo-guiado-trabalho-academico-ufrj
 
-Além dessa [Página inicial](Home), as principais informações necessárias para o entendimento desse modelo são: [informações sobre como utilizar o modelo, tanto no Overleaf, quanto localmente](Como-utilizar-o-modelo); [o detalhamento sobre quais os pacotes e comandos utilizados na formatação do modelo](Pacotes-e-Comandos-utilizados-na-formatação); [A explicação da estrutura do modelo](Estrutura-do-modelo) e [alguns materiais de referência relevantes](Materiais-de-referência)
+Além dessa [Página inicial](Home), as principais informações necessárias para o entendimento desse modelo são: [informações sobre como utilizar o modelo, tanto no Overleaf, quanto localmente](Como-utilizar-o-modelo); [Como citar o projeto](Como-citar); [o detalhamento sobre quais os pacotes e comandos utilizados na formatação do modelo](Pacotes-e-Comandos-utilizados-na-formatação); [A explicação da estrutura do modelo](Estrutura-do-modelo), [alguns materiais de referência relevantes](Materiais-de-referência) e [informações sobre quem já contribuiu com o projeto](Quem-j%C3%A1-contribuiu-com-o-projeto)
 
 O menu lateral também contem atalhos para os links dessas informações.
 
