@@ -10,7 +10,7 @@ Diminui em "2" a contagem das páginas do texto. Essa diminuição tem por objet
 * 3.2.1.1.1 Folha de rosto, , do Manual (Edição 8), página 23
 * Exemplo do próprio Manual (Edição 8), página 7
 
-# Onde foi utilizado no template
+# Onde foi utilizado no modelo
 A configuração foi feita no arquivo inicial de configurações: [`config/configuracao.tex`](../blob/master/config/configuracoes.tex) e não precisa realizar configurações no texto.
 
 # Utilização básica
