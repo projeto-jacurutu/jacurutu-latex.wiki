@@ -10,7 +10,7 @@ Pacote tem por objetivo disponibilizar da melhor forma possível, URLs no texto 
 # Motivo da utilização
 Os principais motivos da utilização é ter uma melhor apresentação no texto para URLs, bem como criar links com endereços externos.
 
-# Onde foi utilizado no template
+# Onde foi utilizado no modelo
 A configuração foi feita no arquivo inicial de configurações: [`config/configuracao.tex`](../blob/master/config/configuracoes.tex) e não precisa realizar configurações no texto. Um exemplo de uso pode ser encontrado em [`2-textos/metodologia.tex`](../blob/master/2-textos/metodologia.tex).
 
 # Utilização básica
