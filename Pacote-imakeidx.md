@@ -20,7 +20,7 @@ Configura o indice do documento, se for utilizado. Sua configuração padrão n�
 # Seção atendida do manual
 * Seção 3.2.3.5 Índice , do Manual (Edição 8), página 31
 
-# Onde foi utilizado no template
+# Onde foi utilizado no modelo
 A configuração foi feita no arquivo inicial de configurações: [`config/configuracao.tex`](../blob/master/config/configuracoes.tex) e exemplos de sua utilização podem ser vistos em [`2-textos/introducao.tex`](../blob/master/2-textos/introducao.tex), [`2-textos/metodologia.tex`](../blob/master/2-textos/metodologia.tex), [`2-textos/desenvolvimento_trabalho.tex`](../blob/master/2-textos/desenvolvimento_trabalho.tex), [`2-textos/proposta_de_pesquisa.tex`](../blob/master/2-textos/proposta_de_pesquisa.tex) e em [`2-textos/experimentos.tex`](../blob/master/2-textos/experimentos.tex)
 
 # Utilização básica
