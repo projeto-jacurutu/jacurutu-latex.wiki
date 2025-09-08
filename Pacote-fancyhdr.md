@@ -13,7 +13,7 @@ Alterar o posicionamento padrão da numeração das páginas, da parte inferior 
 # Seção atendida do manual
 * Seção 2.7 PAGINAÇÃO, do Manual (Edição 8), página 18
 
-# Onde foi utilizado no template
+# Onde foi utilizado no modelo
 A configuração foi feita no arquivo inicial de configurações: [`config/configuracao.tex`](../blob/master/config/configuracoes.tex) e não precisa realizar configurações no texto.
 
 # Utilização básica
