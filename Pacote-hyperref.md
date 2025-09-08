@@ -13,7 +13,7 @@ Pacote tem por objetivo disponibilizar os links internos entre itens do LaTeX, c
 # Motivo da utilização
 Habilitar os links internos, entre os diversos tipos de item no documento, para facilitar a navegação durante sua utilização em formato digital .
 
-# Onde foi utilizado no template
+# Onde foi utilizado no modelo
 A configuração foi feita no arquivo inicial de configurações: [`config/configuracao.tex`](../blob/master/config/configuracoes.tex) e não precisa realizar configurações no texto. 
 
 # Utilização básica
