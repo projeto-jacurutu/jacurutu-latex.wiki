@@ -11,7 +11,7 @@ Configura o espaçamento entre linhas padrão do texto para 1,5. Também configu
 # Seção atendida do manual
 * Seção 2.4 ESPAÇAMENTO, do Manual (Edição 8), página 14
 
-# Onde foi utilizado no template
+# Onde foi utilizado no modelo
 A configuração foi feita no arquivo inicial de configurações: [`config/configuracao.tex`](../blob/master/config/configuracoes.tex) e nos arquivos [`1-pre-textuais/abstract.tex`](../blob/master/1-pre-textuais/abstract.tex) e [`1-pre-textuais/resumo.tex`](../blob/master/1-pre-textuais/resumo.tex). 
 
 # Utilização básica
