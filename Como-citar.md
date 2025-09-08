@@ -5,11 +5,10 @@ Se julgar que esse modelo foi importante durante produção do seu trabalho e qu
 Uma citação em formato bibtex é a maneira mais simples para citar esse modelo. Basta adicionar a entrada bibitex que segue, no arquivo: 3-pos-textuais/referencias_bibliograficas.bib, ajustando o valor campo urldate para a data de acesso do arquivo no formato ano/mes/dia. Ex.: urldate = {2025/08/31}
 ```
 @software{Projeto_Jacurutu,
-   author = {Almeida, Saulo Andrade and Ribeiro, Tatiana de Sousa and da Silva, Mônica Ferreira and Marinho, Élton Carneiro},
-   license = {Apache-2.0},
-   title = {Projeto Jacurutu: um modelo guiado para elaboração de trabalhos acadêmicos da UFRJ},
-   doi = {10.5281/zenodo.16969842}
-   url = {https://doi.org/10.5281/zenodo.16969842},
+   author={Almeida, Saulo Andrade and Ribeiro, Tatiana de Sousa and da Silva, Mônica Ferreira and Marinho, Élton Carneiro},
+   title={Projeto Jacurutu: um modelo guiado para elaboração de trabalhos acadêmicos da UFRJ},
+   doi={10.5281/zenodo.16969842},
+   url={https://doi.org/10.5281/zenodo.16969842},
    year={2015},
    urldate = {YYYY-MM-DD}
 }
