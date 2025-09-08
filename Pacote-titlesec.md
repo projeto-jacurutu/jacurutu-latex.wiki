@@ -20,7 +20,7 @@ Realizar ajustes relacionado com a formatação do alterar a formatação dos ca
 * Seção 3.2.1.1.5 - Sumário, do Manual (Edição 8), página 25
 * Exemplo do próprio Manual (Edição 8), página 7
 
-# Onde foi utilizado no template
+# Onde foi utilizado no modelo
 A configuração foi feita no arquivo inicial de configurações: [`config/configuracao.tex`](../blob/master/config/configuracoes.tex) .
 
 # Utilização básica
