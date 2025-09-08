@@ -10,7 +10,7 @@ Pacote tem por objetivo permitir customizações de sufixos, prefixos, tipo da n
 # Motivo da utilização
 Os principais motivos da utilização é permitir a customização de listagens no documento. Um exemplo poderia ser utilizado ao listar as questões de pesquisa do trabalho.
 
-# Onde foi utilizado no template
+# Onde foi utilizado no modelo
 A configuração foi feita no arquivo inicial de configurações: [`config/configuracao.tex`](../blob/master/config/configuracoes.tex) e não precisa realizar configurações no texto. Um exemplo de utilização pode ser visto em: [`2-textos/proposta_de_pesquisa.tex`](../blob/master/2-textos/proposta_de_pesquisa.tex)
 
 # Utilização básica
