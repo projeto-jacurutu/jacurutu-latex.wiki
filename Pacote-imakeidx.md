@@ -8,7 +8,7 @@ Uma arquivo de estilo [`config/estilo-indice.ist`](../blob/master/config/estilo-
 * Manual do pacote: http://mirrors.ctan.org/macros/latex/contrib/imakeidx/imakeidx.pdf
 
 > [!NOTE]
-> Uma vez configurado, não é necessário realizar ajustes no texto. Essa ajuste já virá configurado por padrão> 
+> Uma vez configurado, não é necessário realizar ajustes no texto. Essa ajuste já virá configurado por padrão 
 
 > [!IMPORTANT]
 > O seu funcionamento é automático depende da realização de marcações usando o comando \index no corpo do texto.
