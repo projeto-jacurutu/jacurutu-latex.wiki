@@ -16,7 +16,7 @@ Uma citação em formato bibtex é a maneira mais simples para citar esse modelo
 
 Em seguida basta citar o projeto, utilizando o comando \cite do LaTeX:
 ```
-Esse trabalho utilizou o modelo de trabalho acadêmico mantido no projeto Projeto Jacurutu \footnote{A última versão do modelo para trabalhos acadêmicos do Projeto Jacuruto pode ser acessada em: \url{https://doi.org/10.5281/zenodo.16969842}}.
+Esse trabalho utilizou o modelo de trabalho acadêmico mantido no Projeto Jacurutu \cite{Projeto_Jacurutu}\footnote{A última versão do modelo para trabalhos acadêmicos do Projeto Jacuruto pode ser acessada em: \url{https://doi.org/10.5281/zenodo.16969842}}.
 ```
 
 ## Citação texto plano
