@@ -10,7 +10,7 @@ Pacote tem por objetivo disponibilizar recursos relacionados com fórmulas matem
 # Motivo da utilização
 Os principais motivos da utilização é permitir a citação de formulas matemáticas através do comando \eqref.
 
-# Onde foi utilizado no template
+# Onde foi utilizado no modelo
 A configuração foi feita no arquivo inicial de configurações: [`config/configuracao.tex`](../blob/master/config/configuracoes.tex) e não precisa realizar configurações no texto. Alguns exemplos de utilização podem ser vistos seção de experimentos : [`2-textos/experimentos .tex`](../blob/master/2-textos/experimentos .tex) e na seção de resultados : [`2-textos/resultados.tex`](../blob/master/2-textos/resultados.tex).
 
 # Utilização básica
