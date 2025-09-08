@@ -15,6 +15,11 @@ Uma citação em formato bibtex é a maneira mais simples para citar esse modelo
 }
 ```
 
+Em seguida basta citar o projeto, utilizando o comando \cite do LaTeX:
+```
+O modelo de trabalho acadêmico mantido no projeto Projeto Jacurutu \cite{Projeto_Jacurutu}, foi o modelo utilizado durante a criação desse trabalho.
+```
+
 ## Citação texto plano
 
 ALMEIDA, Saulo Andrade; RIBEIRO, Tatiana de Sousa; SILVA, Mônica Ferreira da; MARINHO, Élton Carneiro. Projeto Jacurutu: um modelo guiado para elaboração de trabalhos acadêmicos da UFRJ. Rio de Janeiro, 2025. DOI:10.5281/zenodo.16969842. Disponível em: https://doi.org/10.5281/zenodo.16969842. Acesso em: DD mês. YYYY.
