@@ -10,7 +10,7 @@ Pacote tem por objetivo internacionalizar um documento. Sua utilização normalm
 # Motivo da utilização
 Os principais motivos da utilização do pacote são para a internacionalização do documento, bem como de comandos nativos e de outros pacotes que utilizam babel no processo de internacionalização, quando na ajuda com a separação de sílabas do texto (hifenização).
 
-# Onde foi utilizado no template
+# Onde foi utilizado no modelo
 A configuração foi feita no arquivo inicial de configurações: [`config/configuracao.tex`](../blob/master/config/configuracoes.tex) e não precisa realizar configurações no texto.
 
 # Utilização básica
