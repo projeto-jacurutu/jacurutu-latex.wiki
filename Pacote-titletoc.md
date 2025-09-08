@@ -16,7 +16,7 @@ O objetivo do uso desse pacote é permitir realizar ajustes relacionado com a fo
 * Seção 3.2.1.1.5 - Sumário, do Manual (Edição 8), página 25
 * Exemplo do próprio Manual (Edição 8), página 7
 
-# Onde foi utilizado no template
+# Onde foi utilizado no modelo
 A configuração foi feita no arquivo inicial de configurações: [`config/configuracao.tex`](../blob/master/config/configuracoes.tex) e no próprio arquivo [`1-pre-textuais/sumario.tex`](../blob/master/1-pre-textuais/sumario) e não precisa realizar configurações extras no texto.
 
 # Utilização básica
