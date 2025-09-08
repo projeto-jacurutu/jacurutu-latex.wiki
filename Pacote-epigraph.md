@@ -1,12 +1,12 @@
 # Informações importantes
 Pacote utilizado para criar blocos de epígrafe (citações diretas com dados informações do autor) com textos recuados. 
 
-O recurso do texto recuado também foi utilizado em outros lugares do template, como nas folhas de rosto e de aprovação.
+O recurso do texto recuado também foi utilizado em outros lugares do modelo, como nas folhas de rosto e de aprovação.
 
 * Página do pacote: [https://ctan.org/pkg/epigraph](https://ctan.org/pkg/epigraph)
 * Manual do pacote: http://mirrors.ctan.org/macros/latex/contrib/epigraph/epigraph.pdf
 > [!NOTE]
-> Esse recurso já vem configurado e com isso não é necessário realizar configurações no texto de quem utiliza o template, a não ser que queira utilizar esse tipo de recurso em outro ponto do seu próprio texto.
+> Esse recurso já vem configurado e com isso não é necessário realizar configurações no texto de quem utiliza o modelo, a não ser que queira utilizar esse tipo de recurso em outro ponto do seu próprio texto.
 
 # Motivo da utilização
 Para atender a formatação de textos recuados em estilo de bloco.
@@ -18,8 +18,8 @@ Para atender a formatação de textos recuados em estilo de bloco.
 * Seção 3.2.1.2.2 - Dedicatória, do Manual (Edição 8), página 26
 * Seção 3.2.1.2.4 - Epígrafe, do Manual (Edição 8), 27
 
-# Onde foi utilizado no template
-No template foram utilizados basicamente em elementos pré-textuais: 
+# Onde foi utilizado no modelo
+No modelo foram utilizados basicamente em elementos pré-textuais: 
 
 * [`1-pre-textuais/dedicatoria.tex`](../blob/master/1-pre-textuais/dedicatoria.tex); 
 * [`1-pre-textuais/epigrafe.tex`](../blob/master/1-pre-textuais/epigrafe.tex); 
