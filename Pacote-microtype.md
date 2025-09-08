@@ -10,7 +10,7 @@ Pacote tem por objetivo melhorar a typografia do LaTeX com as ferramentas pdfTeX
 # Motivo da utilização
 Os principais motivos da utilização é melhorar a tipografia do texto.
 
-# Onde foi utilizado no template
+# Onde foi utilizado no modelo
 A configuração foi feita no arquivo inicial de configurações: [`config/configuracao.tex`](../blob/master/config/configuracoes.tex) e não precisa realizar configurações no texto.
 
 # Utilização básica
