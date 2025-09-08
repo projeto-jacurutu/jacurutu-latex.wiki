@@ -10,7 +10,7 @@ Pacote tem por objetivo prover cores para textos, desenhos e etc. Outros pacotes
 # Motivo da utilização
 Os principais motivos da utilização é disponibilizar constantes de cores para serem utilizados no documento.
 
-# Onde foi utilizado no template
+# Onde foi utilizado no modelo
 A configuração foi feita no arquivo inicial de configurações: [`config/configuracao.tex`](../blob/master/config/configuracoes.tex) e não precisa realizar configurações no texto.
 
 # Utilização básica
