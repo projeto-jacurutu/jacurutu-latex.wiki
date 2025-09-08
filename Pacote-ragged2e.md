@@ -4,14 +4,14 @@ Pacote utilizado para realizar alinhamentos mais elaborados de texto, incluindo 
 * Página do pacote: [https://ctan.org/pkg/hyphenat
 * Manual do pacote: http://mirrors.ctan.org/macros/latex/contrib/ragged2e/ragged2e.pdf
 > [!NOTE]
-> Esse recurso já vem configurado e com isso não é necessário realizar configurações no texto de quem utiliza o template, a não ser que queira utilizar esse tipo de recurso em outro ponto do seu próprio texto.
+> Esse recurso já vem configurado e com isso não é necessário realizar configurações no texto de quem utiliza o modelo, a não ser que queira utilizar esse tipo de recurso em outro ponto do seu próprio texto.
 
 > [!NOTE]
 > Pode ser configurado para ser utilizado em todo o texto, em blocos definidos pelos comandos \begin{justify} e \end{justify}, ou apenas em um trecho de textos específico através do comando \justifying.
 
 
 # Motivo da utilização
-Para atender a formatação do texto das folhas de rosto e de aprovação do template, conforme exemplos do anexo do manual.
+Para atender a formatação do texto das folhas de rosto e de aprovação do modelo, conforme exemplos do anexo do manual.
 
 # Seção atendida do manual
 
@@ -21,8 +21,8 @@ Para atender a formatação do texto das folhas de rosto e de aprovação do tem
 * ANEXO D- FOLHA DE APROVAÇÃO, do Manual (Edição 8), 118
 
 
-# Onde foi utilizado no template
-No template foram utilizados nas elementos pré-textuais das folhas de rosto e de aprovação: 
+# Onde foi utilizado no modelo
+No modelo foram utilizados nas elementos pré-textuais das folhas de rosto e de aprovação: 
 
 * [`1-pre-textuais/folha_aprovacao.tex`](../blob/master/1-pre-textuais/folha_aprovacao.tex); 
 * [`1-pre-textuais/folha_rosto.tex`](../blob/master/1-pre-textuais/folha_rosto.tex);
