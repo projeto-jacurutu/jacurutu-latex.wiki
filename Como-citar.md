@@ -2,7 +2,7 @@ Se julgar que esse modelo foi importante durante produção do seu trabalho e qu
 
 ## Citação bibtex
 
-Uma citação em formato bibtex é a maneira mais simples para citar esse modelo. Basta adicionar a entrada bibitex que segue, no arquivo: 3-pos-textuais/referencias_bibliograficas.bib, ajustando o valor campo urldate para a data de acesso do arquivo no formato ano/mes/dia. Ex.: urldate = {2025/08/31}
+Uma citação em formato bibtex é a maneira mais simples para citar esse modelo. Basta adicionar a entrada bibitex que segue, no arquivo: [3-pos-textuais/referencias_bibliograficas.bib](../blob/master/3-pos-textuais/referencias_bibliograficas.bib), ajustando o valor campo urldate para a data de acesso do arquivo no formato ano/mes/dia. Ex.: urldate = {2025/08/31}
 ```
 @software{Projeto_Jacurutu,
    author={Almeida, Saulo Andrade and Ribeiro, Tatiana de Sousa and da Silva, Mônica Ferreira and Marinho, Élton Carneiro},
