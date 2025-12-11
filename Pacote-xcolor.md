@@ -16,5 +16,5 @@ A configuração foi feita no arquivo inicial de configurações: [`config/confi
 # Utilização básica
 
 ```tex
-\usepackage{color}  
+\usepackage{xcolor}  
 ```
