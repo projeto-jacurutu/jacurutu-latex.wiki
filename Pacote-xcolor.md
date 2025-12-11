@@ -1,8 +1,8 @@
 # Informações importantes
-Pacote tem por objetivo prover cores para textos, desenhos e etc. Outros pacotes LaTeX se apoiam em seus padrões e constantes para também prover recursos de cores (como por exemplo o hyperref).
+Pacote é uma extensão do pacote color, e tem por objetivo prover cores para textos, desenhos e etc. Outros pacotes LaTeX se apoiam em seus padrões e constantes para também prover recursos de cores (como por exemplo o hyperref).
 
-* Página do pacote: https://ctan.org/pkg/color
-* Manual do pacote: http://mirrors.ctan.org/macros/latex/required/graphics/color.pdf
+* Página do pacote: https://ctan.org/pkg/xcolor
+* Manual do pacote: http://mirrors.ctan.org/macros/latex/contrib/xcolor/xcolor.pdf
 
 > [!NOTE]
 > Uma vez configurado, não é necessário realizar ajustes no texto. Essa ajuste já virá configurado por padrão
