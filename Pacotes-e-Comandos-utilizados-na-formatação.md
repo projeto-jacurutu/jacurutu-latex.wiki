@@ -30,7 +30,7 @@ Pacotes que foram utilizados para atender alguma norma do manual
 Pacotes de uso genérico, que são comumente utilizados em documentos LaTeX
 
 * [[babel|pacote-babel]]: Usado por diversos pacotes para tradução de termos
-* [[color|pacote-color]]: Define nomenclaturas de cores que podem ser utilizadas em diversos pacotes
+* [[xcolor|pacote-xcolor]]: Define nomenclaturas de cores que podem ser utilizadas em diversos pacotes
 * [[microtype|pacote-microtype]]: Usado na melhoria de justificação (alinhamento) de texto
 * [[float|pacote-float]]: Necessario para posicionar as figuras e tabelas de forma flutuante
 * [[graphicx|pacote-graphicx]]: Permite adicionar figuras nos formato gif, jpeg, pdf, entre outros
