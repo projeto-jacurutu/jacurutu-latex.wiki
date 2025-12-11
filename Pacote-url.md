@@ -18,7 +18,7 @@ A configuração foi feita no arquivo inicial de configurações: [`config/confi
 ## Durante a sua configuração
 
 ```tex
-\usepackage{opensans}   
+\usepackage{url}   
 ```
 
 ## Um exemplo de uso
