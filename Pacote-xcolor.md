@@ -8,7 +8,7 @@ Pacote é uma extensão do pacote color, e tem por objetivo prover cores para te
 > Uma vez configurado, não é necessário realizar ajustes no texto. Essa ajuste já virá configurado por padrão
 
 # Motivo da utilização
-Os principais motivos da utilização é disponibilizar constantes de cores para serem utilizados no documento. No modelo, foi utilizado um recurso para definir cor de fundo da linha de cabeçalho de tabelas.
+Os principais motivos da utilização é disponibilizar constantes de cores para serem utilizados no documento. No modelo, foi utilizado o comando `\rowcolor{gray!10}` para definir cor de fundo da linha de cabeçalho de tabelas.
 
 # Onde foi utilizado no modelo
 A configuração foi feita no arquivo inicial de configurações: [`config/configuracao.tex`](../blob/master/config/configuracoes.tex) e não precisa realizar configurações no texto. Um exemplo de uso pode ser encontrado em [`2-textos/referencial_teorico.tex`](../blob/master/2-textos/referencial_teorico.tex) no comando `\rowcolor{gray!10}`.
