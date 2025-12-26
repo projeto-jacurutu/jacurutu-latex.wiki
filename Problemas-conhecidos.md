@@ -1,6 +1,6 @@
 Listagem de problemas conhecidos do projeto, e que em determinadas situações, nem chegam a ser problemas de fato, mas sim alguma configuração esquecida ou se o projeto foi inicializado de uma forma diferente do esperado.
 
-# O projeto não compila no Overleaf
+# 1 - O projeto não compila no Overleaf
 ## Possível causa: 
 A utilização do projeto Jacurutu tem se mostrado cada vez mais difícil de ser executado utilizando o plano gratúito do Overleaf. A plataforma diminuiu muito o seu tempo de compilação, e o Pacote [Citation Style Language](Pacote-citation-style-language) que perminte a execução correta do padrão de referências e de citações no texto, exige o uso do compilador LuaLaTeX, que consome mais recurso de computacional que o PDFLaTeX (padrão do Overleaf). 
 
@@ -13,7 +13,7 @@ Utilizar o projeto localmente. Pode ser em um sistema operacional windows ou lin
 Utilizar algum plano pago na plataforma Overleaf.
 
 
-# Nenhuma das citações aparecem no corpo do texto, e seção de Referências não é impressa no Overleaf
+# 2 - Nenhuma das citações aparecem no corpo do texto, e seção de Referências não é impressa no Overleaf
 ## Possível causa 1: 
 A causa mais comum para ocorrência desse problema é não estar usando o compilador LuaLaTeX, necessário pelo Pacote [Citation Style Language](Pacote-citation-style-language), que grante a formatação esperada pelo padrão do SiBI. Esse problema pode ser corrigido pela configuração do seu projeto no Overleaf. 
 ### Sugestão de solução: 
@@ -37,10 +37,10 @@ Caso existam entradas de referências, contidas no no arquivo referencias.bib (b
 ### Sugestão de solução:
 Olhar o problema conhecido [Algumas citações aparecem e outras não](#algumas-cita%C3%A7%C3%B5es-aparecem-e-outras-n%C3%A3o)
 
-# Algumas citações aparecem e outras não
+# 3 - Algumas citações aparecem e outras não
 ## Possível causa: 
 ### Sugestão de solução:
 
-# As referências aparecem com uma indentação na primeira linha de cada referência
+# 4 - As referências aparecem com uma indentação na primeira linha de cada referência
 ## Possível causa: 
 ### Sugestão de solução:
