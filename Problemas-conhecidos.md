@@ -47,4 +47,35 @@ Olhar o problema conhecido [Algumas citações aparecem e outras não](#3---algu
 ## Possível causa: 
 O problema ocorre no overleaf, pois o mesmo utiliza uma versão mais atualizada do texlive-full, que abre margem para esse tipo de configuração de alinhamento da indentação da primeira linha. Se o projeto for inicializado no Overleaf, através do modelo existente na plataforma, esse problema não irá acontecer. Caso o projeto seja copiado do repositório do github, uma configuração exra precisa ser adicionada.
 ### Sugestão de solução:
-Será necessário adicionar no arquivo de configuração `config/configuracao.tex`, especificamente na configuração do pacote Citation Style Language a seguinte configuração:
+Será necessário executar os seguintes passos no  arquivo de configuração `config/configuracao.tex`, especificamente na configuração do pacote Citation Style Language:
+
+1 - Localizar o seguinte trecho no arquivo:
+
+
+```tex
+%%%%% Configuração do estilo CSL usado na bibilografia - INICIO %%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+\usepackage[style=config/template-ibict-completo-20251112]{citation-style-language}
+\addbibresource{3-pos-textuais/referencias.bib}
+%%%%% Configuração do estilo CSL usado na bibilografia - FIM %%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+``` 
+
+2 - Adicionar a seguinte configuração extra, entr a declaração do pacote e a definição do arquivo de bib:
+```tex
+\cslsetup{
+  %remove a identacao da primeira linha da referencia
+  bib-par-indent = 0pt
+}
+``` 
+
+3 - O resultado final deve ser o seguinte:
+```tex
+%%%%% Configuração do estilo CSL usado na bibilografia - INICIO %%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+\usepackage[style=config/template-ibict-completo-20251112]{citation-style-language}
+\cslsetup{
+  %remove a identacao da primeira linha da referencia
+  bib-par-indent = 0pt
+}
+\addbibresource{3-pos-textuais/referencias.bib}
+%%%%% Configuração do estilo CSL usado na bibilografia - FIM %%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+``` 
+
