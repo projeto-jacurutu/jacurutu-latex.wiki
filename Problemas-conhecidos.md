@@ -55,7 +55,18 @@ Esse problema pode ocorrer tanto no Overleaf, quanto se o projeto for executado 
    urldate = "2025-08-31",
 }
 ```
+
+Se no meio de um conjunto de referências, algumas estiverem com algumas dessas inconsistências, isso pode impactar o funcionamento correto da apresentação das citações no corpo do texto, e da impressão das referências, na seção de Referências do projeto.
+
 ### Sugestão de solução:
+
+A sugestão de solução, é tentar seguir o padrão que existe no modelo, no arquivo referencias.bib e para isso, é recomendado: 
+
+1 - colocar a lista de atributos separados por vírgulas (com esceção da última);
+2 - remover os espaços entre o nome do atributo e o valor, deixando os dois separados apenas pelo caractere "=" ;
+3 - Delimitar todos os campos (mesmo que seja numérico ou ão tenha espaços) com chaves {};
+
+Não foi investigado quais as situações exatas que causam os problemas, mas o exemplo a seguir apresenta uma entrada que normalmente não apresentará problemas com o pacote de citações utilizado no projeto.
 
 ```tex
 @software{Projeto_Jacurutu,
@@ -67,6 +78,9 @@ Esse problema pode ocorrer tanto no Overleaf, quanto se o projeto for executado 
    urldate = {2025-08-31}
 }
 ```
+
+> [!IMPORTANT]
+> Uma sugestão para encontrar dentr todas as entradas, qual a que está dando problema, é ir removendo do arquivo .bib, parte das entradas existentes, até o projeto voltar apresentar as citações e referências, e em seguida, ir gradativamente adicionando as referências removidas, até encontrar qual a referência que está gerando a situação. 
 
 # 4 - As referências aparecem com uma indentação na primeira linha de cada referência no Overleaf
 ## Possível causa: 
