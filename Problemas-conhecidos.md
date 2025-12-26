@@ -7,9 +7,9 @@ A utilização do projeto Jacurutu tem se mostrado cada vez mais difícil de ser
 > [!IMPORTANT]
 > Atualmente o uso do projeto no Overleaf é recomendado para quem tem algum plano pago na plataforma.
 
-### Sugestão de solução: 
+### Sugestão de solução 1: 
 Utilizar o projeto localmente. Pode ser em um sistema operacional windows ou linux. 
-### Sugestão de solução: 
+### Sugestão de solução 2: 
 Utilizar algum plano pago na plataforma Overleaf.
 
 
