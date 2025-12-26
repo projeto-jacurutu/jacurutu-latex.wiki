@@ -23,6 +23,9 @@ No canto interior esquerdo, clique no ícone de configurações (uma engrenagem)
 Selecione a opção Compilador, e no campo Compilador, de seleção escolha a opção LuaLaTeX
 <img width="1085" height="621" alt="image" src="https://github.com/user-attachments/assets/43a72b85-88a0-4066-a932-394cdcd73640" />
 
+Agora basta clicar no botão para recompilar o projeto. É possível também usar as teclas de atalho '''ctrl + s''' que iniciam uma compilação ao serem utilizadas.
+<img width="939" height="638" alt="image" src="https://github.com/user-attachments/assets/35e81420-b167-4346-a8a5-5c8021321c68" />
+
 
 ## Possível causa: 
 ### Sugestão de solução:
