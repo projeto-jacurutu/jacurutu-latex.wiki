@@ -41,7 +41,32 @@ Olhar o problema conhecido [Algumas citações aparecem e outras não](#3---algu
 
 # 3 - Algumas citações aparecem e outras não
 ## Possível causa: 
+Esse problema pode ocorrer tanto no Overleaf, quanto se o projeto for executado localmente. O pacote [Citation Style Language](Pacote-citation-style-language) demanda que as entradas de referências existentes no arquivo .bib do projeto, estejam bem formatados. Idealmente, os atributos devem ser separados por vírculas (com exceção do último, que não precisa ter vírgula), e os valores preferencialmente deve estar contido dentro de chaves{}.
+
+É muito comum, obter essas descrições de referencias em formato bib, de repositórios de material acadênico, como ACM ou IEEE, que normalmente permitem oferecer as referências em formato bib. Muitas vezes essas referências já são apresentadas com algumas inconsistências, como valores entre aspas duplas, ou sem algum tipo de delimitador de valor, ou o último atributo contendo a vírgula de separação dos atributos. Como demonstrado a seguir:
+
+```tex
+@software{Projeto_Jacurutu,
+   author="Almeida, Saulo Andrade and Ribeiro, Tatiana de Sousa and da Silva, Mônica Ferreira and Marinho, Élton Carneiro",
+   title="Projeto Jacurutu: um modelo guiado para elaboração de trabalhos acadêmicos da UFRJ",
+   doi="10.5281/zenodo.16969842",
+   url="https://doi.org/10.5281/zenodo.16969842",
+   year=2025,
+   urldate = "2025-08-31",
+}
+```
 ### Sugestão de solução:
+
+```tex
+@software{Projeto_Jacurutu,
+   author={Almeida, Saulo Andrade and Ribeiro, Tatiana de Sousa and da Silva, Mônica Ferreira and Marinho, Élton Carneiro},
+   title={Projeto Jacurutu: um modelo guiado para elaboração de trabalhos acadêmicos da UFRJ},
+   doi={10.5281/zenodo.16969842},
+   url={https://doi.org/10.5281/zenodo.16969842},
+   year={2025},
+   urldate = {2025-08-31}
+}
+```
 
 # 4 - As referências aparecem com uma indentação na primeira linha de cada referência no Overleaf
 ## Possível causa: 
