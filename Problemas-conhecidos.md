@@ -17,6 +17,13 @@ Utilizar algum plano pago na plataforma Overleaf.
 ## Possível causa: 
 A causa mais comum para ocorrência desse problema é não estar usando o compilador LuaLaTeX, necessário pelo Pacote [Citation Style Language](Pacote-citation-style-language), que grante a formatação esperada pelo padrão do SiBI. Esse problema pode ser corrigido pela configuração do seu projeto no Overleaf. 
 ### Sugestão de solução: 
+No canto interior esquerdo, clique no ícone de configurações (uma engrenagem), para abrir o painel de configurações do projeto.
+<img width="438" height="654" alt="image" src="https://github.com/user-attachments/assets/2a2a6e63-639a-4b1d-acf5-9786b6619088" />
+
+Selecione a opção Compilador, e no campo Compilador, de seleção escolha a opção LuaLaTeX
+<img width="1085" height="621" alt="image" src="https://github.com/user-attachments/assets/43a72b85-88a0-4066-a932-394cdcd73640" />
+
+
 ## Possível causa: 
 ### Sugestão de solução:
 
