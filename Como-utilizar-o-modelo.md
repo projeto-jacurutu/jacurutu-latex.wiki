@@ -1,6 +1,6 @@
 - [Utilizando diretamente do Overleaf](#utilizando-diretamente-do-overleaf)
   * [Criando uma cópia do modelo no Overleaf](#criando-uma-cópia-do-modelo-no-overleaf)
-  * [Configuração do compilador LuaLaTeX](#configuração-necessária)
+  * [Configurações na plataforma Overleaf](#configurações-na-plataforma-overleaf)
 - [Utilizando diretamente em um Sistema Operacional Linux](#utilizando-diretamente-em-um-sistema-operacional-linux)
   * [Softwares utilizados e suas dependências](#softwares-utilizados-e-suas-dependências)
   * [Ambiente testado](#ambiente-testado)
@@ -34,7 +34,7 @@ Caso utilize um plano pago, é sugerido que o seu novo projeto seja criado a par
 ![tela3](https://github.com/user-attachments/assets/6cb33933-b7f1-43b4-90fb-3ab2adfb9562)
 
 
-## Configurações na poataforma Overleaf
+## Configurações na plataforma Overleaf
 Ao utilizar o projeto Jacurutu no Overleaf, criando diretamente do overleaf, nenhuma configuração extra é necessário, pois ele já é criado com os ajustes corretos. Caso o projeto seja baixado do github, e seja feito o upload em um projeto em branco no overleaf, duas configurações serão necessárias e podem ser encontradas na seção de problemas conhecidos dessa wiki: 
 
 A primeira é a configuração do compilador LuaLaTeX, e detalhes podem ser vistos no item de [Configuração do compilador LuaLaTeX no Overleaf](Problemas-conhecidos#sugest%C3%A3o-de-solu%C3%A7%C3%A3o)
