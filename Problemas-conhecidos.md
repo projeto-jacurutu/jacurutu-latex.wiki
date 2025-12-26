@@ -1,5 +1,24 @@
 Listagem de problemas conhecidos do projeto, e que em determinadas situações, nem chegam a ser problemas de fato, mas sim alguma configuração esquecida ou se o projeto foi inicializado de uma forma diferente do esperado.
 
+- [1 - O projeto não compila no Overleaf](#1---o-projeto-n-o-compila-no-overleaf)
+  * [Possível causa:](#poss-vel-causa-)
+    + [Sugestão de solução 1:](#sugest-o-de-solu--o-1-)
+    + [Sugestão de solução 2:](#sugest-o-de-solu--o-2-)
+- [2 - Nenhuma das citações aparecem no corpo do texto, e seção de Referências não é impressa no Overleaf](#2---nenhuma-das-cita--es-aparecem-no-corpo-do-texto--e-se--o-de-refer-ncias-n-o---impressa-no-overleaf)
+  * [Possível causa 1:](#poss-vel-causa-1-)
+    + [Sugestão de solução:](#sugest-o-de-solu--o-)
+  * [Possível causa 2:](#poss-vel-causa-2-)
+    + [Sugestão de solução:](#sugest-o-de-solu--o--1)
+  * [Possível causa 3:](#poss-vel-causa-3-)
+    + [Sugestão de solução:](#sugest-o-de-solu--o--2)
+- [3 - Algumas citações aparecem e outras não](#3---algumas-cita--es-aparecem-e-outras-n-o)
+  * [Possível causa:](#poss-vel-causa--1)
+    + [Sugestão de solução:](#sugest-o-de-solu--o--3)
+- [4 - As referências aparecem com uma indentação na primeira linha de cada referência no Overleaf](#4---as-refer-ncias-aparecem-com-uma-indenta--o-na-primeira-linha-de-cada-refer-ncia-no-overleaf)
+  * [Possível causa:](#poss-vel-causa--2)
+    + [Sugestão de solução:](#sugest-o-de-solu--o--4)
+
+
 # 1 - O projeto não compila no Overleaf
 ## Possível causa: 
 A utilização do projeto Jacurutu tem se mostrado cada vez mais difícil de ser executado utilizando o plano gratúito do Overleaf. A plataforma diminuiu muito o seu tempo de compilação, e o Pacote [Citation Style Language](Pacote-citation-style-language) que perminte a execução correta do padrão de referências e de citações no texto, exige o uso do compilador LuaLaTeX, que consome mais recurso de computacional que o PDFLaTeX (padrão do Overleaf). 
