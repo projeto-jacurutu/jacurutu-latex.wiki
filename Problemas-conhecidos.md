@@ -14,7 +14,7 @@ Utilizar algum plano pago na plataforma Overleaf.
 
 
 # Nenhuma das citações aparecem no corpo do texto, e seção de Referências não é impressa no Overleaf
-## Possível causa: 
+## Possível causa 1: 
 A causa mais comum para ocorrência desse problema é não estar usando o compilador LuaLaTeX, necessário pelo Pacote [Citation Style Language](Pacote-citation-style-language), que grante a formatação esperada pelo padrão do SiBI. Esse problema pode ser corrigido pela configuração do seu projeto no Overleaf. 
 ### Sugestão de solução: 
 No canto interior esquerdo, clique no ícone de configurações (uma engrenagem), para abrir o painel de configurações do projeto.
@@ -26,9 +26,10 @@ Selecione a opção Compilador, e no campo Compilador, de seleção escolha a op
 Agora basta clicar no botão para recompilar o projeto. É possível também usar as teclas de atalho `ctrl + s` que iniciam uma compilação ao serem utilizadas.
 <img width="939" height="638" alt="image" src="https://github.com/user-attachments/assets/35e81420-b167-4346-a8a5-5c8021321c68" />
 
-
-## Possível causa: 
+## Possível causa 2: 
+Caso existam entradas de referências, contidas no no arquivo referencias.bib (bibtex) estejam em formato errado, pode ser que parte ou todas as referências não sejam impressas. 
 ### Sugestão de solução:
+Olhar o problema conhecido [Algumas citações aparecem e outras não](#Algumas-citações-aparecem-e-outras não)
 
 # Algumas citações aparecem e outras não
 ## Possível causa: 
