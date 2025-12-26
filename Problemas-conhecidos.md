@@ -5,7 +5,7 @@ Listagem de problemas conhecidos do projeto, e que em determinadas situações, 
 
 [1 - O projeto não compila no Overleaf](#1---o-projeto-n%C3%A3o-compila-no-overleaf)
 
-[2 - Nenhuma das citações aparecem no corpo do texto, e seção de Referências não é impressa no Overleaf]()
+[2 - Nenhuma das citações aparecem no corpo do texto, e seção de Referências não é impressa no Overleaf](#2---nenhuma-das-cita%C3%A7%C3%B5es-aparecem-no-corpo-do-texto-e-se%C3%A7%C3%A3o-de-refer%C3%AAncias-n%C3%A3o-%C3%A9-impressa-no-overleaf)
 
 [3 - Algumas citações aparecem e outras não](#3---algumas-cita--es-aparecem-e-outras-n-o)
 
