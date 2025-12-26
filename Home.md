@@ -6,7 +6,7 @@
 
 Bem vindos a wiki do Projeto Jacurutu - Um modelo guiado para trabalhos acadêmicos da UFRJ
 
-Além dessa [Página inicial](Home), as principais informações necessárias para o entendimento desse modelo são: [informações sobre como utilizar o modelo, tanto no Overleaf, quanto localmente](Como-utilizar-o-modelo); [Como citar o projeto](Como-citar); [o detalhamento sobre quais os pacotes e comandos utilizados na formatação do modelo](Pacotes-e-Comandos-utilizados-na-formatação); A explicação da [estrutura do modelo](Estrutura-do-modelo), uma listagem contendo os [problemas conhecidos](Problemas-conhecidos), alguns [materiais de referência relevantes](Materiais-de-referência) e [informações sobre quem já contribuiu com o projeto](Quem-j%C3%A1-contribuiu-com-o-projeto)
+Além dessa [Página inicial](Home), as principais informações necessárias para o entendimento desse modelo são: informações sobre [como utilizar o modelo](Como-utilizar-o-modelo), tanto no Overleaf, quanto localmente]; Uma indicação sobre [como citar o projeto](Como-citar); Um detalhamento sobre quais os [pacotes e comandos utilizados na formatação](Pacotes-e-Comandos-utilizados-na-formatação) do modelo]; A explicação da [estrutura do modelo](Estrutura-do-modelo), uma listagem contendo os [problemas conhecidos](Problemas-conhecidos), alguns [materiais de referência relevantes](Materiais-de-referência) e informações sobre [quem já contribuiu com o projeto](Quem-j%C3%A1-contribuiu-com-o-projeto)
 
 O menu lateral também contem atalhos para os links dessas informações.
 
