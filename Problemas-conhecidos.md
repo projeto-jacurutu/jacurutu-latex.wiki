@@ -45,4 +45,6 @@ Olhar o problema conhecido [Algumas citações aparecem e outras não](#3---algu
 
 # 4 - As referências aparecem com uma indentação na primeira linha de cada referência no Overleaf
 ## Possível causa: 
+O problema ocorre no overleaf, pois o mesmo utiliza uma versão mais atualizada do texlive-full, que abre margem para esse tipo de configuração de alinhamento da indentação da primeira linha. Se o projeto for inicializado no Overleaf, através do modelo existente na plataforma, esse problema não irá acontecer. Caso o projeto seja copiado do repositório do github, uma configuração exra precisa ser adicionada.
 ### Sugestão de solução:
+Será necessário adicionar no arquivo de configuração `config/configuracao.tex`, especificamente na configuração do pacote Citation Style Language a seguinte configuração:
