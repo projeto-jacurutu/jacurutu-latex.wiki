@@ -27,6 +27,12 @@ Agora basta clicar no botão para recompilar o projeto. É possível também usa
 <img width="939" height="638" alt="image" src="https://github.com/user-attachments/assets/35e81420-b167-4346-a8a5-5c8021321c68" />
 
 ## Possível causa 2: 
+Essa situação pode ocorrer, se o projeto Jaacurutu for criado no overleaf, sem ser pela cópia do modelo existente na plataforma overleaf. Um passo a passo para essa criação a partir da cópia do modelo do overleaf está disponivel na seção dessa wiki. 
+Caso o projeto seja copiado diretamente do github e criado como um projeto em branco na wiki, esse problema da configuração do compilador deverá acontecer, pois o Overleaf configura o PDFLaTeX como o conpilador padrão, ao criar um novo projeto.
+### Sugestão de solução:
+Basta criar um novo projeto, baseado na seção de [Como utilizar o modelo criando uma cópia do overleaf](Como-utilizar-o-modelo#criando-uma-c%C3%B3pia-do-modelo-no-overleaf) nessa wiki do projeto, e todas a configurações necessárias do overleaf já virão ajustadas por padrão.
+
+## Possível causa 3: 
 Caso existam entradas de referências, contidas no no arquivo referencias.bib (bibtex) estejam em formato errado, pode ser que parte ou todas as referências não sejam impressas. 
 ### Sugestão de solução:
 Olhar o problema conhecido [Algumas citações aparecem e outras não](#algumas-cita%C3%A7%C3%B5es-aparecem-e-outras-n%C3%A3o)
