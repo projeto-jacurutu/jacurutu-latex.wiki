@@ -5,5 +5,6 @@
 * [Como citar](Como-citar)
 * [Pacotes e comandos utilizados na formatação do modelo](Pacotes-e-Comandos-utilizados-na-formatação)
 * [Estrutura do modelo](Estrutura-do-modelo)
+* [Problemas conhecidos](Problemas-conhecidos)
 * [Materiais de referência](Materiais-de-referência)
 * [Quem já contribuiu com o projeto](Quem-j%C3%A1-contribuiu-com-o-projeto)
