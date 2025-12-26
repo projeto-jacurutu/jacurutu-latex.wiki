@@ -38,18 +38,6 @@ Caso utilize um plano pago, é sugerido que o seu novo projeto seja criado a par
 Ao utilizar o projeto Jacurutu no Overleaf, criando diretamente do overleaf, nenhuma configuração extra é necessário, pois ele já é criado com os ajustes corretos. Caso o projeto seja baixado do github, e seja feito o upload em um projeto em branco no overleaf, duas configurações serão necessárias e podem ser encontradas na seção de problemas conhecidos dessa wiki: 
 
 A primeira é a configuração do compilador LuaLaTeX, e detalhes podem ser vistos no item de [Configuração do compilador LuaLaTeX no Overleaf](Problemas-conhecidos#sugest%C3%A3o-de-solu%C3%A7%C3%A3o)
-A parte de citações e bibliografia utilizando o [Pacote Citation Style Language](Pacote-citation-style-language) so funciona utilizando o gerador de documento LuaLaTeX. no Para executar o modelo. É esperado que essa configuralçao esteja feita ao copiar o projeto pelo Overleaf, mas se tiver baixado o modelo, e esteja inserindo em um projeto em branco, poderá ser necessário definir que a ferramenta de geração do documento seja o LuaLaTeX ao invés da configuração padrão do PdfLaTeX. 
-
-Caso a parte de bibliografia não esteja sendo gerada, será necessário executar os seguintes passos no projeto que se está trabalhando:
-
-1 - No projeto do Overleaf, abrir o menu de configurações do projeto, que fica localizado na parte superior, no lado esquerdo da tela:
-
-![Tela1](https://github.com/user-attachments/assets/10787da3-1f02-431c-85b6-dd5b66bd22b9)
-
-2 - No campo de "Compilador", escolher a opção LuaLaTex. Como por padrão, no overleaf não é necessário salvar essa configuração.
-
-![tela2](https://github.com/user-attachments/assets/8fc0afc5-0f71-434a-b450-848aaf4819ab)
-
 # Utilizando diretamente em um Sistema Operacional Linux
 ## Softwares utilizados e suas dependências
 * Texlive-full 2023.20240207-1 - Distribuição LaTeX utilizada
