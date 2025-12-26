@@ -35,7 +35,7 @@ Basta criar um novo projeto, baseado na seção de [Como utilizar o modelo crian
 ## Possível causa 3: 
 Caso existam entradas de referências, contidas no no arquivo referencias.bib (bibtex) estejam em formato errado, pode ser que parte ou todas as referências não sejam impressas. 
 ### Sugestão de solução:
-Olhar o problema conhecido [Algumas citações aparecem e outras não](#algumas-cita%C3%A7%C3%B5es-aparecem-e-outras-n%C3%A3o)
+Olhar o problema conhecido [Algumas citações aparecem e outras não](#3---algumas-cita%C3%A7%C3%B5es-aparecem-e-outras-n%C3%A3o)
 
 # 3 - Algumas citações aparecem e outras não
 ## Possível causa: 
