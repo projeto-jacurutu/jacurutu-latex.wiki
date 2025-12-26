@@ -4,8 +4,11 @@ Listagem de problemas conhecidos do projeto, e que em determinadas situações, 
 # Conteúdo
 
 [1 - O projeto não compila no Overleaf](#1---o-projeto-n-o-compila-no-overleaf)
+
 [2 - Nenhuma das citações aparecem no corpo do texto, e seção de Referências não é impressa no Overleaf](#1---o-projeto-n%C3%A3o-compila-no-overleaf)
+
 [3 - Algumas citações aparecem e outras não](#3---algumas-cita--es-aparecem-e-outras-n-o)
+
 [4 - As referências aparecem com uma indentação na primeira linha de cada referência no Overleaf](#4---as-refer-ncias-aparecem-com-uma-indenta--o-na-primeira-linha-de-cada-refer-ncia-no-overleaf)
 
 
