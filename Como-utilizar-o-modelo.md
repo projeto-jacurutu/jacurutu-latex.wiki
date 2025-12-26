@@ -16,9 +16,10 @@
 
 A utilização do projeto Jacurutu tem se mostrado cada vez mais difícil de ser executado utilizando o plano gratúito do Overleaf. A plataforma diminuiu muito o seu tempo de compilação, e o pacote que perminte a execução correta do padrão de referências e de citações no texto (o pacote [Citation Style Language](Pacote-citation-style-language)) exige o uso do compilador LuaLaTeX, que consome mais recurso de computacional que o PDFLaTeX (padrão do Overleaf). 
 
-Atualmente o uso do projeto no Overleaf é recomendado para quem tem algum plano pago na plataforma.
+> [!IMPORTANT]
+> Atualmente o uso do projeto no Overleaf é recomendado para quem tem algum plano pago na plataforma.
 
-Caso esse seja seu cenário, é sugerido que o projeto seja copiado a partir do próprio modelo já existente no overleaf. seguindo os passos abaixo.
+Caso utilize um plano pago, é sugerido que o seu novo projeto seja criado a partir de uma copiado  modelo já existente no Overleaf, seguindo os passos abaixo.
 
 1 - Se autenticar no Overleaf com o seu usuário;
 
