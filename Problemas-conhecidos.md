@@ -9,7 +9,7 @@ Listagem de problemas conhecidos do projeto, e que em determinadas situações, 
 
 [3 - Algumas citações aparecem e outras não](#3---algumas-cita%C3%A7%C3%B5es-aparecem-e-outras-n%C3%A3o)
 
-[4 - As referências aparecem com uma indentação na primeira linha de cada referência no Overleaf](#4---as-refer-ncias-aparecem-com-uma-indenta--o-na-primeira-linha-de-cada-refer-ncia-no-overleaf)
+[4 - As referências aparecem com uma indentação na primeira linha de cada referência no Overleaf](#4---as-refer%C3%AAncias-aparecem-com-uma-indenta%C3%A7%C3%A3o-na-primeira-linha-de-cada-refer%C3%AAncia-no-overleaf)
 
 
 # 1 - O projeto não compila no Overleaf
