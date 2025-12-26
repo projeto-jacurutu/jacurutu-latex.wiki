@@ -39,7 +39,7 @@ Ao utilizar o projeto Jacurutu no Overleaf, criando diretamente do overleaf, nen
 
 A primeira é a configuração do compilador LuaLaTeX, e detalhes podem ser vistos no item de [Configuração do compilador LuaLaTeX no Overleaf](Problemas-conhecidos#sugest%C3%A3o-de-solu%C3%A7%C3%A3o)
 
-A segunda configuração que pode ser necessária (também caso o projeto seja baixado diretamente do github ao invés do modelo do Overleaf), é para corrigir a indentação que ocorre na primeira linha de cada referência, apresentada na seção Referências do projeto. Esse problema pode ser corrigido, seguindo a orientação existente na página de Promebas conhecidos, no item [Rerefências aparecem cum uma intentação na primeira linha de cada referência](Problemas-conhecidos#4---as-refer%C3%AAncias-aparecem-com-uma-indenta%C3%A7%C3%A3o-na-primeira-linha-de-cada-refer%C3%AAncia).
+A segunda configuração que pode ser necessária (também caso o projeto seja baixado diretamente do github ao invés do modelo do Overleaf), é para corrigir a indentação que ocorre na primeira linha de cada referência, apresentada na seção Referências do projeto. Esse problema pode ser corrigido, seguindo a orientação existente na página de Promebas conhecidos, no item [Rerefências aparecem cum uma intentação na primeira linha de cada referência no Overleaf](Problemas-conhecidos#4---as-refer%C3%AAncias-aparecem-com-uma-indenta%C3%A7%C3%A3o-na-primeira-linha-de-cada-refer%C3%AAncia-no-overleaf).
 
 # Utilizando diretamente em um Sistema Operacional Linux
 ## Softwares utilizados e suas dependências
