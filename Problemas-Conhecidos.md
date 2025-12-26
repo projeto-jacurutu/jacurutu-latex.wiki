@@ -1,0 +1,1 @@
+Listagem de problemas conhecidos do projeto, e que em determinadas situações, nem chegam a ser problemas de fato, mas sim alguma configuração esquecida ou se o projeto foi inicializado de uma forma diferente do esperado.
