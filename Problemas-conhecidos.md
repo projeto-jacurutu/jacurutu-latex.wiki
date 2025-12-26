@@ -2,7 +2,15 @@ Listagem de problemas conhecidos do projeto, e que em determinadas situações, 
 
 # O projeto não compila no Overleaf
 ## Possível causa: 
+A utilização do projeto Jacurutu tem se mostrado cada vez mais difícil de ser executado utilizando o plano gratúito do Overleaf. A plataforma diminuiu muito o seu tempo de compilação, e o Pacote [Citation Style Language](Pacote-citation-style-language) que perminte a execução correta do padrão de referências e de citações no texto, exige o uso do compilador LuaLaTeX, que consome mais recurso de computacional que o PDFLaTeX (padrão do Overleaf). 
+
+> [!IMPORTANT]
+> Atualmente o uso do projeto no Overleaf é recomendado para quem tem algum plano pago na plataforma.
+
 ### Sugestão de solução: 
+Utilizar o projeto localmente. Pode ser em um sistema operacional windows ou linux. 
+### Sugestão de solução: 
+Utilizar algum plano pago na plataforma Overleaf.
 
 
 # Nenhuma das citações aparecem no corpo do texto, e seção de Referências não é impressa
