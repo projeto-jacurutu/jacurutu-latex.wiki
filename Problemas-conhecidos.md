@@ -67,7 +67,7 @@ Será necessário executar os seguintes passos no  arquivo de configuração `co
 }
 ``` 
 
-3 - O resultado final deve ser o seguinte:
+3 - O resultado final da configiração deve ser como apresentado a seguir:
 ```tex
 %%%%% Configuração do estilo CSL usado na bibilografia - INICIO %%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
 \usepackage[style=config/template-ibict-completo-20251112]{citation-style-language}
