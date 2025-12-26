@@ -29,7 +29,7 @@ Agora basta clicar no botão para recompilar o projeto. É possível também usa
 ## Possível causa 2: 
 Caso existam entradas de referências, contidas no no arquivo referencias.bib (bibtex) estejam em formato errado, pode ser que parte ou todas as referências não sejam impressas. 
 ### Sugestão de solução:
-Olhar o problema conhecido [Algumas citações aparecem e outras não](#Algumas-citações-aparecem-e-outras não)
+Olhar o problema conhecido [Algumas citações aparecem e outras não](#algumas-cita%C3%A7%C3%B5es-aparecem-e-outras-n%C3%A3o)
 
 # Algumas citações aparecem e outras não
 ## Possível causa: 
