@@ -14,6 +14,12 @@
 
 ## Criando uma cópia do modelo no Overleaf
 
+A utilização do projeto Jacurutu tem se mostrado cada vez mais difícil de ser executado utilizando o plano gratúito do Overleaf. A plataforma diminuiu muito o seu tempo de compilação, e o pacote que perminte a execução correta do padrão de referências e de citações no texto (o pacote [SCL](Pacote-scl)) exige o uso do compilador LuaLaTeX, que consome mais recurso de computacional que o PDFLaTeX (padrão do Overleaf). 
+
+Atualmente o uso do projeto no Overleaf é recomendado para quem tem algum plano pago na plataforma.
+
+Caso esse seja seu cenário, é sugerido que o projeto seja copiado a partir do próprio modelo já existente no overleaf. seguindo os passos abaixo.
+
 1 - Se autenticar no Overleaf com o seu usuário;
 
 2 - Acessar o modelo através do link: [Link do projeto no Overleaf](https://pt.overleaf.com/read/skzgbqxcvjhc#8a7eea)
