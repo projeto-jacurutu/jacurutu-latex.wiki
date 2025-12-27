@@ -36,7 +36,7 @@ Seguem algumas sugestões podem ajudar a alcançar esse objetivo de simplicidade
 1. Utilizar pacotes de latex já existentes para conseguir que as formatações desejadas. Por exemplo, para escrever uma epígrafe no formato estabelecido no manual, bastou utilizar o pacote epigraph já existente. 
 
 ### Semântica do modelo
-É desejado que o esqueleto do modelo, possa ir além da formatação apenas do texto. É possível indicar boas práticas na semântica esperadas em um texto acadêmico, como: as principais seções e subseções esperadas bem como as indicações sobre qual seria o conteúdo esperado para cada uma delas.  
+Além de ser aderente ao padão de formatação sugerido pelo SiBI da UFTJ, o modelo tenta apresentar um conteúdo guiado, que também ajude com a semântica do trabalho acadêmico. É possível indicar boas práticas na semântica esperadas em um texto acadêmico, como: as principais seções e subseções esperadas bem como as indicações sobre qual seria o conteúdo esperado para cada uma delas.  
 
 ## Como colaborar
 
