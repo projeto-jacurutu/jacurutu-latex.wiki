@@ -40,3 +40,4 @@ Pacotes de uso genérico, que são comumente utilizados em documentos LaTeX
 * [[enumitem|pacote-enumitem]]: Permite alterar a formatação das listas enumeradas 
 * [[amsmath|pacote-amsmath]]: Usado nas referencias de equações, através do comando \eqref
 * [[hyperref|pacote-hyperref]]: Criar links internos no documento
+* [[longtable|pacote-longtable]]: Criar tabelas que se adaptam com quebras de página
