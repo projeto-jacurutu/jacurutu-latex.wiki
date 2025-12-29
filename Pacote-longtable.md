@@ -1,7 +1,7 @@
 # Informações importantes
 Pacote tem por objetivo permitir tabelas preparadas para quebra de página.
 
-* Página do pacote: https://ctan.org/logtable
+* Página do pacote: https://ctan.org/longtable
 * Manual do pacote: http://mirrors.ctan.org/macros/latex/contrib/float/float.pdf
 
 > [!NOTE]
