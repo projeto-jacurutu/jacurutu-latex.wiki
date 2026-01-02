@@ -120,6 +120,5 @@ Exemplo de utilização
 	One & abcdef ghjijklmn & 123.456778 \\
 	One & abcdef ghjijklmn & 123.456778 \\
 	One & abcdef ghjijklmn & 123.456778 \\
-        One & abcdef ghjijklmn & 123.456778 \\
 \end{longtable}
 ```
