@@ -11,7 +11,7 @@ Pacote tem por objetivo permitir tabelas preparadas para quebra de página.
 Para permitir melhores adaptação das tabelas com tamanho mair que uma página.
 
 # Onde foi utilizado no modelo
-A configuração foi feita no arquivo inicial de configurações: [`config/configuracao.tex`](../blob/master/config/configuracoes.tex) e um exemplo de uso está disponível no Apêndice-A
+A configuração foi feita no arquivo inicial de configurações: [`config/configuracao.tex`](../blob/master/config/configuracoes.tex) e um exemplo de uso está disponível no [`3-pos-textuais/apendice-a.tex`](../blob/master/3-pos-textuais/apendice-a.tex)
 
 # Utilização básica
 
