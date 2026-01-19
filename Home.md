@@ -48,7 +48,7 @@ O tópico [Como citar ](Como-citar) da wiki do projeto, apresenta de forma mais 
 
 ### Reportar o problemas existentes no formato 
 
-1. Avaliar o formato atual do texto gerado pelo projeto (pode ser olhando o arquivo [`documento.pdf`](documento.pdf), na raiz do repositório);
+1. Avaliar o formato atual do texto gerado pelo projeto (pode ser olhando o arquivo [`documento.pdf`](../blob/master/documento.pdf), na raiz do repositório);
 1. Verificar se ja existe uma [um ticket](../issues?q=is:issue) aberto, fechado ou em execução, bem como qual o contexto dele, para entender sua abertura de uma nova issue/ticket é válida;
 1. Caso não exista, [abrir um issue/ticket](../issues/new?q=is:issue) para que o problema possa ser endereçado.
 
