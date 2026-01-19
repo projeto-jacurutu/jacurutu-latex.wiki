@@ -46,14 +46,14 @@ A segunda configuração que pode ser necessária (também caso o projeto seja b
 
 # Utilizando diretamente em um Sistema Operacional Windows
 ## Softwares utilizados e suas dependências windows
-* Miketex 2023.20240207-1 (Portable) - Distribuição LaTeX utilizada
-* Texmaker 5.1.3 (Portable) - Editor de LaTex utilizado
+* MikTeX 24.1 (Portable) - Distribuição LaTeX utilizada
+* TeXstudio 4.9.0 (Portable) - Editor de LaTex utilizado
 
 ## Ambiente testado windows
 Pacotes instalados em versões portable, onde é possível fazer a instalação e utilizar sem ser administrador do sistema
 * Windows 11
-    * Miketex 2023.20240207-1 (Portable)
-    * Texmaker 5.1.3 (Portable)
+    * MikTeX 24.1 (Portable)
+    * TeXstudio 4.9.0 (Portable)
 
 # Utilizando diretamente em um Sistema Operacional Linux
 ## Softwares utilizados e suas dependências
