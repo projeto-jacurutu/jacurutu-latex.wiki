@@ -1,11 +1,11 @@
 ## Participantes do projeto
 
-Pessoas que colaboraram diretamente durante alguma etapa do projeto.
+Pessoas que colaboraram diretamente da concepção e amadurecimento do projeto.
 
-* Élton Carneiro Marinho
-* Mônica Ferreira da Silva
 * Saulo Andrade Almeida
 * Tatiana de Souza Ribeiro
+* Mônica Ferreira da Silva
+* Élton Carneiro Marinho
 
 
 Desenvolvedores que colaboraram diretamente no desenvolvimento do projeto.
