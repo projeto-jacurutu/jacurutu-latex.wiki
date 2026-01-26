@@ -8,9 +8,10 @@ Pessoas que colaboraram diretamente da concepção e amadurecimento do projeto.
 * Élton Carneiro Marinho
 
 
+## Desenvolvedores
 Desenvolvedores que colaboraram diretamente no desenvolvimento do projeto.
 * Saulo Andrade Almeida - [@sauloaalmeida](https://www.github.com/sauloaalmeida)
-* Leonardo veiga
+* Leonardo Veiga - [@LeoVAF](https://www.github.com/LeoVAF)
 
 
 ## Agradecimentos
