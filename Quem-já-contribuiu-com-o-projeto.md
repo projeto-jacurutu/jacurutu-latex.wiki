@@ -9,7 +9,7 @@ Pessoas que colaboraram diretamente da concepção e amadurecimento do projeto.
 
 
 Desenvolvedores que colaboraram diretamente no desenvolvimento do projeto.
-* Saulo Andrade Almeida @sauloaalmeida
+* Saulo Andrade Almeida
 * Leonardo veiga
 
 
