@@ -8,6 +8,11 @@ Pessoas que colaboraram diretamente durante alguma etapa do projeto.
 * Tatiana de Souza Ribeiro
 
 
+Desenvolvedores que colaboraram diretamente no desenvolvimento do projeto.
+* Saulo Andrade Almeida
+* Leo
+
+
 ## Agradecimentos
 
 Para pessoas que avaliaram, ou incentivaram de alguma forma o projeto.
