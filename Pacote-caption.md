@@ -1,5 +1,5 @@
 # Informações importantes
-Pacote tem por objetivo substituir o caractere de dois ponmtos ":" pelo caractere de travessão curto "&mdash;" nos títulos das figuras e tabelas do documento.
+Pacote tem por objetivo substituir o caractere de dois ponmtos ":" pelo caractere de travessão curto "&ndash;" nos títulos das figuras e tabelas do documento.
 
 * Página do pacote: https://ctan.org/pkg/caption
 * Documentação do pacote: https://mirrors.ctan.org/macros/latex/contrib/caption/caption.pdf
