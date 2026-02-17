@@ -2,7 +2,7 @@
 Pacote tem por objetivo substituir o caractere de dois ponmtos ":" pelo caractere de travessão curto "--" nos títulos das figuras e tabelas do documento.
 
 * Página do pacote: https://ctan.org/pkg/caption
-* Implementação do pacote: https://ctan.org/tex-archive/macros/latex209/contrib/misc/indent.sty
+* Documentação do pacote: https://mirrors.ctan.org/macros/latex/contrib/caption/caption.pdf
 
 > [!NOTE]
 > Uma vez configurado, não é necessário realizar ajustes no texto. Essa ajuste já virá configurado por padrão
