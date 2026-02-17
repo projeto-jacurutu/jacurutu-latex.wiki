@@ -25,6 +25,7 @@ Pacotes que foram utilizados para atender alguma norma do manual
 * [[citation-style-language|Pacote-citation-style-language]]: Pacote para formatar as citações e referência bibliográficas no estilo IBICT
 * [[imakeidk|Pacote-imakeidx]]: Pacote para criar o indice do texto (opcional)
 * [[indent|Pacote-indent]]: Pacote para padronizar o comportamento da indentação no texto.
+* [[caption|Pacote-caption]]: Pacote para padronizar os títulos das figuras e tabelas conforme ABNT.
 
 ## Pacotes básicos do LaTeX (utilizados na maioria dos textos)
 
