@@ -61,11 +61,10 @@ Pacotes instalados em versões portable, onde é possível fazer a instalação 
 * Texmaker 5.1.3 - Editor de LaTex utilizado
 
 ## Ambientes testado
-Pacotes instalados diretamente do gerenciador de pacotes do sistema operacional
-* Linux Mint 22.1 Cinnamon
+* Linux Mint 22.1 Cinnamon - Pacotes instalados diretamente do gerenciador de pacotes do sistema operacional
     * Texlive-full 2023.20240207-1
     * Texmaker 5.1.3
-* Red Hat Enterprise Linux 8.10
+* Red Hat Enterprise Linux 8.10 - Instalação Portable
     * Texlive-full 2025 (Portable)
     * Texstudio 4.9.2 (AppImage)
 
