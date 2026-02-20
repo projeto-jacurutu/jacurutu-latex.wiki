@@ -138,7 +138,7 @@ Será necessário executar os seguintes passos no  arquivo de configuração [`c
 O ajuste da margem dos textos dos itens do sumário, precisa ser feito de forma manual, de acordo com a profundidade máxima de níveis que o seu texto possuir. 
 
 > [!IMPORTANT]
-> Para atender o padrão ABNT, o SiBI orienta que todos os números do sumário devem ser alinhados pela esquerda e todo os textos devem ser alinhados fazendo com que a margem desses textos leve em conta o espaçamento do ítem de nível mais profundo do seu trabalho.
+> Para atender o padrão ABNT 6027, o SiBI orienta que todos os números do sumário devem ser alinhados pela esquerda e todo os textos devem ser alinhados fazendo com que a margem desses textos leve em conta o espaçamento do ítem de nível mais profundo do seu trabalho.
 
 ### Sugestão de solução: 
 Utilizar o projeto localmente. Pode ser em um sistema operacional windows ou linux. 
