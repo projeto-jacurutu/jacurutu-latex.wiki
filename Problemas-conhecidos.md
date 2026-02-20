@@ -131,7 +131,7 @@ Será necessário executar os seguintes passos no  arquivo de configuração `co
 %%%%% Configuração do estilo CSL usado na bibilografia - FIM %%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
 ``` 
 
-# 5 - O texto dos itens do sumário aparecem desconfigurados em relação à sua numeração
+# 5 - O texto dos itens do sumário aparecem desalinhados em relação à sua numeração
 ## Possível causa: 
 O ajuste da margem dos textos dos itens do sumário, precisa ser feito de forma manual, de acordo com a profundidade máxima de níveis que o seu texto possuir. 
 
