@@ -99,7 +99,7 @@ Não foi investigado quais as situações exatas que causam os problemas, mas o 
 ## Possível causa: 
 O problema ocorre no overleaf, pois o mesmo utiliza uma versão mais atualizada do texlive-full, que abre margem para esse tipo de configuração de alinhamento da indentação da primeira linha. Se o projeto for inicializado no Overleaf, através do modelo existente na plataforma, esse problema não irá acontecer. Caso o projeto seja copiado do repositório do github, uma configuração exra precisa ser adicionada.
 ### Sugestão de solução:
-Será necessário executar os seguintes passos no  arquivo de configuração `config/configuracao.tex`, especificamente na configuração do pacote Citation Style Language:
+Será necessário executar os seguintes passos no  arquivo de configuração [`config/configuracoes.tex`](../blob/master/config/configuracoes.tex), especificamente na configuração do pacote Citation Style Language:
 
 1 - Localizar o seguinte trecho no arquivo:
 
@@ -140,7 +140,7 @@ O ajuste da margem dos textos dos itens do sumário, precisa ser feito de forma 
 
 ### Sugestão de solução: 
 Utilizar o projeto localmente. Pode ser em um sistema operacional windows ou linux. 
-Será necessário executar os seguintes passos no  arquivo de configuração `config/configuracao.tex`, especificamente na configuração do pacote Citation Style Language:
+Será necessário executar os seguintes passos no  arquivo de configuração [`config/configuracoes.tex`](../blob/master/config/configuracoes.tex), especificamente na configuração do pacote Citation Style Language:
 
 1 - Localizar o seguinte trecho no arquivo:
 
