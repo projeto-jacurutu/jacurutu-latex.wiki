@@ -131,3 +131,46 @@ Será necessário executar os seguintes passos no  arquivo de configuração `co
 %%%%% Configuração do estilo CSL usado na bibilografia - FIM %%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
 ``` 
 
+# 5 - O texto dos itens do sumário aparecem desconfigurados em relação à sua numeração
+## Possível causa: 
+O ajuste da margem dos textos dos itens do sumário, precisa ser feito de forma manual, de acordo com a profundidade máxima de níveis que o seu texto possuir. 
+
+> [!IMPORTANT]
+> Para atender o padrão ABNT, o SiBI orienta que todos os números do sumário devem ser alinhados pela esquerda e todo os textos devem ser alinhados fazendo com que a margem desses textos leve em conta o espaçamento do ítem de nível mais profundo do seu trabalho.
+
+### Sugestão de solução: 
+Utilizar o projeto localmente. Pode ser em um sistema operacional windows ou linux. 
+Será necessário executar os seguintes passos no  arquivo de configuração `config/configuracao.tex`, especificamente na configuração do pacote Citation Style Language:
+
+1 - Localizar o seguinte trecho no arquivo:
+
+
+```tex
+% A definição desse comando que estabelece qual o ponto de início do texto (ou seja a margem do texto) dos ítens do sumário.
+% Ajuste o valor do espaçamento para a que representa o nível de maior profundidade do seu trabalho
+% Por exemplo, se o seu trabalho possui uma subsecao de nível x.x.x (ex 1.2.3), deixe descomentado apenas a configuração de terceiro nível, de valor 32pt. O padrão desse documento são dois níveis (valor 23pt)
+% 1 - nível: \newcommand{\sumariotextmarginlenght}{13pt}
+% 2 - nível: \newcommand{\sumariotextmarginlenght}{23pt}
+% 3 - nível: \newcommand{\sumariotextmarginlenght}{32pt}
+% 4 - nível: \newcommand{\sumariotextmarginlenght}{38pt}
+% 5 - níveil: \newcommand{\sumariotextmarginlenght}{46pt}
+\newcommand{\sumariotextmarginlenght}{23pt}
+``` 
+
+2 - No exemplo vamos alterar a quantidade de níveis de dois para três níveis, e para isso será necessário substituir o valor definido no comando que define o espaçamento da margem para o nível adequado do seu documento:
+```tex
+\newcommand{\sumariotextmarginlenght}{32pt}
+``` 
+
+3 - O resultado final da configuração deve ser como apresentado a seguir:
+```tex
+% A definição desse comando que estabelece qual o ponto de início do texto (ou seja a margem do texto) dos ítens do sumário.
+% Ajuste o valor do espaçamento para a que representa o nível de maior profundidade do seu trabalho
+% Por exemplo, se o seu trabalho possui uma subsecao de nível x.x.x (ex 1.2.3), deixe descomentado apenas a configuração de terceiro nível, de valor 32pt. O padrão desse documento são dois níveis (valor 23pt)
+% 1 - nível: \newcommand{\sumariotextmarginlenght}{13pt}
+% 2 - nível: \newcommand{\sumariotextmarginlenght}{23pt}
+% 3 - nível: \newcommand{\sumariotextmarginlenght}{32pt}
+% 4 - nível: \newcommand{\sumariotextmarginlenght}{38pt}
+% 5 - níveil: \newcommand{\sumariotextmarginlenght}{46pt}
+\newcommand{\sumariotextmarginlenght}{32pt}
+``` 
