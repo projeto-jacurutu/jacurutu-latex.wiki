@@ -6,7 +6,7 @@
   * [Ambiente testado](#ambiente-testado-windows)
 - [Utilizando diretamente em um Sistema Operacional Linux](#utilizando-diretamente-em-um-sistema-operacional-linux)
   * [Softwares utilizados e suas dependências](#softwares-utilizados-e-suas-dependências)
-  * [Ambiente testado](#ambiente-testado)
+  * [Ambientes testado](#ambientes-testado)
 - [Como obter uma cópia do modelo](#como-obter-uma-cópia-do-modelo)
   * [Baixando uma cópia do overleaf](#baixando-uma-cópia-do-overleaf)
   * [Obtendo através do projeto no github](#obtendo-através-do-projeto-no-github)
@@ -60,11 +60,14 @@ Pacotes instalados em versões portable, onde é possível fazer a instalação 
 * Texlive-full 2023.20240207-1 - Distribuição LaTeX utilizada
 * Texmaker 5.1.3 - Editor de LaTex utilizado
 
-## Ambiente testado
+## Ambientes testado
 Pacotes instalados diretamente do gerenciador de pacotes do sistema operacional
 * Linux Mint 22.1 Cinnamon
     * Texlive-full 2023.20240207-1
     * Texmaker 5.1.3
+* Red Hat Enterprise Linux 8.10
+    * Texlive-full 2025 (Portable)
+    * Texstudio 4.9.2 (AppImage)
 
 # Como obter uma cópia do modelo
 ## Baixando uma cópia do overleaf
