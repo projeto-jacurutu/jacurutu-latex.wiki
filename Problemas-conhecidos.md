@@ -65,7 +65,7 @@ Esse problema pode ocorrer tanto no Overleaf, quanto se o projeto for executado 
    doi="10.5281/zenodo.16969842",
    url="https://doi.org/10.5281/zenodo.16969842",
    year=2025,
-   urldate = "2025-08-31",
+   urldate="2025-08-31",
 }
 ```
 
