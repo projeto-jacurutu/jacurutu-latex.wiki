@@ -9,7 +9,7 @@ Listagem de problemas conhecidos do projeto, e que em determinadas situações, 
 
 [3 - Algumas citações aparecem e outras não](#3---algumas-cita%C3%A7%C3%B5es-aparecem-e-outras-n%C3%A3o)
 
-[4 - As referências aparecem com uma indentação na primeira linha de cada referência no Overleaf](#4---as-refer%C3%AAncias-aparecem-com-uma-indenta%C3%A7%C3%A3o-na-primeira-linha-de-cada-refer%C3%AAncia-no-overleaf)
+[4 - Mensagem de erro: LaTeX Error: The key 'csl/bib-par-indent' is unknown and is being ignored](#4---as-refer%C3%AAncias-aparecem-com-uma-indenta%C3%A7%C3%A3o-na-primeira-linha-de-cada-refer%C3%AAncia-no-overleaf)
 
 [5 - Os textos dos itens do sumário aparecem desalinhados em relação a sua numeração](#5---o-texto-dos-itens-do-sum%C3%A1rio-aparecem-desalinhados-em-rela%C3%A7%C3%A3o-%C3%A0-sua-numera%C3%A7%C3%A3o)
 
