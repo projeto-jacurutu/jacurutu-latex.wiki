@@ -132,8 +132,8 @@ Caso a versão do LaTeX que está susando, for a 2023, basta remover essa config
 \addbibresource{3-pos-textuais/referencias.bib}
 %%%%% Configuração do estilo CSL usado na bibilografia - FIM %%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
 ``` 
-### Sugestão de solução2:
-Atualizar a distrobuição LaTeX para a verão mais nova.
+### Sugestão de solução 2: 
+Atualizar a distribuição LaTeX para a verão mais nova.
 
 # 5 - O texto dos itens do sumário aparecem desalinhados em relação à sua numeração
 ## Possível causa: 
