@@ -97,11 +97,11 @@ Não foi investigado quais as situações exatas que causam os problemas, mas o 
 > [!IMPORTANT]
 > Uma sugestão para encontrar dentr todas as entradas, qual a que está dando problema, é ir removendo do arquivo .bib, parte das entradas existentes, até o projeto voltar apresentar as citações e referências, e em seguida, ir gradativamente adicionando as referências removidas, até encontrar qual a referência que está gerando a situação. 
 
-# 4 - As referências aparecem com uma indentação na primeira linha de cada referência no Overleaf
+# 4 - Mensagem de erro: LaTeX Error: The key 'csl/bib-par-indent' is unknown and is being ignored
 ## Possível causa: 
-O problema ocorre no overleaf, pois o mesmo utiliza uma versão mais atualizada do texlive-full, que abre margem para esse tipo de configuração de alinhamento da indentação da primeira linha. Se o projeto for inicializado no Overleaf, através do modelo existente na plataforma, esse problema não irá acontecer. Caso o projeto seja copiado do repositório do github, uma configuração exra precisa ser adicionada.
+O problema ocorre na versão do livetex 2023. Por ser uma versão da distribuição, mais antiga que a que está sendo utilizada atualmente, o pacote [citation-style-language](Pacote-citation-style-language) ainda não reconhece essa configuração. Essa configuração tem por objetivo remover uma indentação que aparece no início de cada entrada das referências (elas precisam estar alinhada a esquerda da página de referências).
 ### Sugestão de solução:
-Será necessário executar os seguintes passos no  arquivo de configuração [`config/configuracoes.tex`](../blob/master/config/configuracoes.tex), especificamente na configuração do pacote Citation Style Language:
+Caso a versão do LaTeX que está susando, for a 2023, basta remover essa configuração, pois por padrão, nessa versão, o alinhamento é a esquerda e sem indentação. Será necessário executar os seguintes passos no  arquivo de configuração [`config/configuracoes.tex`](../blob/master/config/configuracoes.tex), especificamente na configuração do pacote Citation Style Language:
 
 1 - Localizar o seguinte trecho no arquivo:
 
@@ -109,11 +109,15 @@ Será necessário executar os seguintes passos no  arquivo de configuração [`c
 ```tex
 %%%%% Configuração do estilo CSL usado na bibilografia - INICIO %%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
 \usepackage[style=config/template-ibict-completo-20251112]{citation-style-language}
+\cslsetup{
+  %remove a identacao da primeira linha da referencia
+  bib-par-indent = 0pt
+}
 \addbibresource{3-pos-textuais/referencias.bib}
 %%%%% Configuração do estilo CSL usado na bibilografia - FIM %%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
 ``` 
 
-2 - Adicionar a seguinte configuração extra, entr a declaração do pacote e a definição do arquivo de bib:
+2 - Remova a seguinte configuração que fica , entre a declaração do pacote e a definição do arquivo de bib:
 ```tex
 \cslsetup{
   %remove a identacao da primeira linha da referencia
@@ -121,14 +125,10 @@ Será necessário executar os seguintes passos no  arquivo de configuração [`c
 }
 ``` 
 
-3 - O resultado final da configiração deve ser como apresentado a seguir:
+3 - O resultado final da configuração deve ser como apresentado a seguir:
 ```tex
 %%%%% Configuração do estilo CSL usado na bibilografia - INICIO %%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
 \usepackage[style=config/template-ibict-completo-20251112]{citation-style-language}
-\cslsetup{
-  %remove a identacao da primeira linha da referencia
-  bib-par-indent = 0pt
-}
 \addbibresource{3-pos-textuais/referencias.bib}
 %%%%% Configuração do estilo CSL usado na bibilografia - FIM %%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
 ``` 
