@@ -98,8 +98,12 @@ Não foi investigado quais as situações exatas que causam os problemas, mas o 
 > Uma sugestão para encontrar dentr todas as entradas, qual a que está dando problema, é ir removendo do arquivo .bib, parte das entradas existentes, até o projeto voltar apresentar as citações e referências, e em seguida, ir gradativamente adicionando as referências removidas, até encontrar qual a referência que está gerando a situação. 
 
 # 4 - Mensagem de erro: LaTeX Error: The key 'csl/bib-par-indent' is unknown and is being ignored
+
+> [!IMPORTANT]
+> Esse problema só ocorren no livetex 2023 (testao na versão linux). A versão linux do livetex 2025, e a distribição MikeTex mais recente não devem ser impactados por esse problema. Não testei se isso também ocorre ou não na versão texlive para windows.
+
 ## Possível causa: 
-O problema ocorre na versão do livetex 2023. Por ser uma versão da distribuição, mais antiga que a que está sendo utilizada atualmente, o pacote [citation-style-language](Pacote-citation-style-language) ainda não reconhece essa configuração. Essa configuração tem por objetivo remover uma indentação que aparece no início de cada entrada das referências (elas precisam estar alinhada a esquerda da página de referências).
+O problema ocorre na versão do livetex 2023. Por ser uma versão da distribuição texlive, mais antiga que a que está sendo utilizada atualmente, o pacote [citation-style-language](Pacote-citation-style-language) ainda não reconhece essa configuração. Essa configuração tem por objetivo remover uma indentação que aparece no início de cada entrada das referências (elas precisam estar alinhada a esquerda da página de referências).
 ### Sugestão de solução:
 Caso a versão do LaTeX que está susando, for a 2023, basta remover essa configuração, pois por padrão, nessa versão, o alinhamento é a esquerda e sem indentação. Será necessário executar os seguintes passos no  arquivo de configuração [`config/configuracoes.tex`](../blob/master/config/configuracoes.tex), especificamente na configuração do pacote Citation Style Language:
 
