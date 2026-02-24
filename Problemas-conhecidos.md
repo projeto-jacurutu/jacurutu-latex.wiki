@@ -104,7 +104,8 @@ Não foi investigado quais as situações exatas que causam os problemas, mas o 
 
 ## Possível causa: 
 O problema ocorre na versão do livetex 2023. Por ser uma versão da distribuição texlive, mais antiga que a que está sendo utilizada atualmente, o pacote [citation-style-language](Pacote-citation-style-language) ainda não reconhece essa configuração. Essa configuração tem por objetivo remover uma indentação que aparece no início de cada entrada das referências (elas precisam estar alinhada a esquerda da página de referências).
-### Sugestão de solução:
+
+### Sugestão de solução 1:
 Caso a versão do LaTeX que está susando, for a 2023, basta remover essa configuração, pois por padrão, nessa versão, o alinhamento é a esquerda e sem indentação. Será necessário executar os seguintes passos no  arquivo de configuração [`config/configuracoes.tex`](../blob/master/config/configuracoes.tex), especificamente na configuração do pacote Citation Style Language:
 
 1 - Localizar o seguinte trecho no arquivo:
@@ -137,7 +138,7 @@ Caso a versão do LaTeX que está susando, for a 2023, basta remover essa config
 %%%%% Configuração do estilo CSL usado na bibilografia - FIM %%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
 ``` 
 ### Sugestão de solução 2: 
-Atualizar a distribuição LaTeX para a verão mais nova.
+Atualizar a distribuição LaTeX texlive 2023, para a verão mais nova texlive 2025.
 
 # 5 - O texto dos itens do sumário aparecem desalinhados em relação à sua numeração
 ## Possível causa: 
